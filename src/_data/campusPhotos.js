@@ -8,7 +8,9 @@ const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(
 module.exports = async function () {
   const loc = yaml.load(fs.readFileSync(path.join(__dirname, "location.yml"), "utf8"));
   const dir = path.join(__dirname, "..", "assets", "img", "campus");
+  const out = path.join(__dirname, "..", "..", "_site", "assets", "img", "campus");
   fs.mkdirSync(dir, { recursive: true });
+  fs.mkdirSync(out, { recursive: true });
   const have = {};
   await Promise.all((loc.places || []).map(async (p) => {
     if (!p.photo_source) return;
@@ -24,6 +26,8 @@ module.exports = async function () {
         fs.writeFileSync(file, buf);
       } catch (e) { console.warn("[campus photos] could not copy " + p.photo_source + ": " + e.message); return; }
     }
+    // The copy step may have listed its files before this ran, so place the photo in the built site too.
+    try { fs.copyFileSync(file, path.join(out, name)); } catch (e) {}
     have[p.title] = "/assets/img/campus/" + name;
   }));
   return have;
