@@ -205,6 +205,7 @@ figure.hl{outline:4px solid var(--accent);outline-offset:3px}.ph figcaption smal
 .tr>li{display:grid;grid-template-columns:140px 1fr 1fr;gap:10px 36px;padding:24px 0;border-bottom:1px solid var(--band-line)}.tr>li[hidden]{display:none}
 .ty a{display:block;font-size:34px;line-height:1;color:#fff!important;text-decoration:none}.ty a:hover{color:var(--accent)!important}.ty span{display:block;margin-top:8px;font-size:14px;color:var(--on-dark)}
 .tn{list-style:none;margin:0;padding:0}.tn li{margin-bottom:12px}.tn li:last-child{margin-bottom:0}.tn b{display:block;color:#fff;font-size:16px}.tn span{display:block;font-size:15px;line-height:1.45;color:var(--on-dark)}
+.tm{margin:28px 0 0;text-align:center}.tm .b{margin:0}
 .tr .uf{margin-bottom:10px!important}.tr .tx{grid-column:2/-1;margin:0;align-self:center;color:var(--on-dark)}
 @media(max-width:700px){.tr>li{grid-template-columns:1fr;gap:14px}.tr .tx{grid-column:1}}
 /* header photos: tint is heavier behind the text and lighter over the photo */

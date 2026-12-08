@@ -670,6 +670,20 @@ teachers:
     title: Body Parts
   - name: Randy Smith
     title: SMART Choices for Our Generation
+- year: 2005
+  verse: 'Psalm 103:11-13'
+  adult:
+  - name: Chris Furniss
+    title: ''
+  - name: Cameron Beeler
+    title: ''
+  - name: Joseph Fordham
+    title: ''
+  - name: Shawn Moynihan
+    title: ''
+  - name: John Pople
+    title: ''
+  young_adult: []
 - year: 2003
   verse: Ps. 119:14-16
   adult:
@@ -690,6 +704,152 @@ teachers:
     title: ''
   - name: John Bilello
     title: ''
+- year: 2001
+  verse: null
+  adult:
+  - name: Sam DiLiberto
+    title: ''
+  - name: John Launchbury
+    title: ''
+  - name: Stuart Moore
+    title: ''
+  - name: Shawn Moynihan
+    title: ''
+  - name: Bruce Parker
+    title: ''
+  young_adult: []
+- year: 1999
+  verse: null
+  adult:
+  - name: Bill Farrar
+    title: ''
+  - name: Mark Drabenstott
+    title: ''
+  - name: Allan Walker
+    title: ''
+  - name: Ron Waye
+    title: ''
+  - name: Ken Wubbels
+    title: ''
+  - name: Paul Zilmer
+    title: ''
+  young_adult:
+  - name: Mike Bull
+    title: ''
+  - name: Trent Johnson
+    title: ''
+  - name: Shawn Moynihan
+    title: ''
+- year: 1985
+  verse: null
+  adult:
+  - name: Leonard Williams
+    title: ''
+  - name: Jay Johnson
+    title: ''
+  - name: Don Elliott
+    title: ''
+  - name: Glen Johnson
+    title: ''
+  - name: Tony Giordano
+    title: ''
+  young_adult: []
+- year: 1983
+  verse: null
+  adult:
+  - name: Glen Zilmer
+    title: ''
+  - name: Lyman Miner
+    title: ''
+  - name: Les Sage
+    title: ''
+  - name: Norm Sweeny
+    title: ''
+  - name: Ted Farrar
+    title: ''
+  - name: Leonard Williams
+    title: ''
+  - name: Clay McKee
+    title: ''
+  young_adult: []
+- year: 1981
+  verse: null
+  adult:
+  - name: John Peake
+    title: ''
+  - name: Allan Walker
+    title: ''
+  - name: John Warner
+    title: ''
+  - name: Tim Feagan
+    title: ''
+  - name: Paul Zilmer
+    title: ''
+  - name: Gardner Howes
+    title: ''
+  young_adult: []
+- year: 1975
+  verse: null
+  adult:
+  - name: Norman Fadelle
+    title: ''
+  - name: Edward Farrar
+    title: ''
+  - name: Herman Opitz
+    title: ''
+  - name: John S. Peake
+    title: ''
+  - name: Duane Sankey
+    title: ''
+  - name: Allen M. Walker
+    title: ''
+  - name: Ross Murray
+    title: Senior High class
+  - name: John Laban
+    title: Senior High class
+  - name: Florence Tucker
+    title: Senior High class
+  young_adult: []
+- year: 1970
+  verse: null
+  adult:
+  - name: Alex Kay
+    title: ''
+  - name: Ralph Kirwin
+    title: ''
+  - name: Carol Leichliter
+    title: ''
+  - name: Alan Smith
+    title: ''
+  - name: Norman Zilmer
+    title: ''
+  young_adult: []
+- year: 1969
+  verse: '2 Peter 1:10'
+  adult:
+  - name: Al Royle
+    title: ''
+  - name: Ian Finlay
+    title: ''
+  - name: Maurice Wubbels
+    title: ''
+  - name: Norman Zilmer
+    title: ''
+  - name: Ralph Kirwin
+    title: ''
+  young_adult: []
+- year: 1968
+  verse: null
+  adult:
+  - name: Blair Smith
+    title: Saving Truth Essential to Salvation
+  - name: Anthony Giordano
+    title: Transforming Our Minds
+  - name: Maurice Wubbels
+    title: Ecclesial Problems
+  - name: Ian Finlay
+    title: 'The Spirit''s Message to the Churches and Are We Ready to Meet Jesus?'
+  young_adult: []
 clippings:
 - id: 1968-01_new-bible-school
   title: A new Bible School is announced
