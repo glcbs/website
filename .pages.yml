@@ -125,3 +125,60 @@ content:
           - {name: ref, label: Book and number, type: string}
           - {name: title, label: Title, type: string}
           - {name: url, label: Link, type: string}
+  - name: schedule2027
+    label: 2027 schedule
+    type: file
+    path: src/_data/schedule2027.yml
+    fields:
+      - {name: title, label: Title, type: string}
+      - {name: dates, label: Dates, type: string}
+      - {name: draft, label: Show the draft notice, type: boolean}
+      - {name: draft_note, label: Draft notice text, type: text}
+      - name: days
+        label: Days
+        type: object
+        list: true
+        fields:
+          - {name: id, label: Short ID (do not change), type: string}
+          - {name: day, label: Day, type: string}
+          - {name: date, label: Date, type: string}
+          - {name: note, label: Note, type: string}
+          - name: items
+            label: Schedule lines
+            type: object
+            list: true
+            fields:
+              - {name: time, label: Time, type: string}
+              - {name: what, label: Activity, type: string}
+              - {name: detail, label: Detail (speaker, hymns, notes), type: text}
+              - {name: tag, label: Tag, type: select, options: {values: [Keynote, Talk, Memorial, Choir, Youth]}}
+              - {name: where, label: Location, type: string}
+      - name: adult_classes
+        label: Adult classes
+        type: object
+        list: true
+        fields:
+          - {name: teacher, label: Teacher, type: string}
+          - {name: from, label: From, type: string}
+          - {name: title, label: Class title, type: string}
+          - {name: about, label: About the class, type: text}
+      - name: young_adult_classes
+        label: Young Adult classes
+        type: object
+        list: true
+        fields:
+          - {name: teacher, label: Teacher, type: string}
+          - {name: from, label: From, type: string}
+          - {name: title, label: Class title, type: string}
+          - {name: about, label: About the class, type: text}
+      - {name: youth_note, label: Youth education note, type: text}
+      - name: youth_classes
+        label: Youth classes
+        type: object
+        list: true
+        fields:
+          - {name: group, label: Age group, type: string}
+          - {name: room, label: Room, type: string}
+          - {name: first, label: 1st period, type: string}
+          - {name: second, label: 2nd period, type: string}
+          - {name: third, label: 3rd period, type: string}

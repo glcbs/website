@@ -1,0 +1,623 @@
+title: GLCBS 2027 Schedule
+dates: July 3 to July 10, 2027
+draft: true
+draft_note: This is a draft. It follows the pattern of the 2026 week with the 2027 dates. Speakers, class titles, hymns and rooms will be filled in as they are confirmed.
+days:
+- id: sat1
+  day: Saturday
+  date: July 3
+  note: Arrival day
+  items:
+  - time: 1:00-5:00 pm
+    what: Registration open
+    where: Jo Switzer Cafeteria
+  - time: 5:00-6:00 pm
+    what: Dinner
+    where: Jo Switzer Cafeteria
+  - time: 6:30 pm
+    what: Evening assembly
+    detail: Start heading upstairs
+    where: Jo Switzer Young
+  - time: 6:45-8:00 pm
+    what: Keynote
+    detail: To be announced
+    tag: Keynote
+    where: Jo Switzer Young
+  - time: 8:00-10:00 pm
+    what: Evening snack and informal fellowship
+    detail: Registration re-opens; moves upstairs near Jo Switzer Young
+    where: Jo Switzer Cafeteria
+  - time: 10:30-11:00 pm
+    what: Head back to dorms
+  - time: 11:00 pm
+    what: Lights out
+- id: sun
+  day: Sunday
+  date: July 4
+  items:
+  - time: 7:00-8:00 am
+    what: Breakfast
+    where: Jo Switzer Cafeteria
+  - time: 8:00 am
+    what: Morning Bible readings
+    where: Jo Switzer Young
+  - time: 8:15 am
+    what: Morning assembly
+    detail: Start heading upstairs. Infants and toddlers to babysitting.
+    where: Jo Switzer Young
+  - time: 8:30-9:00 am
+    what: Morning assembly
+    detail: Youth teachers and children dismissed for class introductions.
+    where: Jo Switzer Young
+  - time: 9:00-10:00 am
+    what: Adult and Young Adult class introductions
+    where: Jo Switzer Young
+  - time: 10:00 am
+    what: Short break
+    detail: Children rejoin group
+  - time: 10:30 am-12:00 pm
+    what: Exhortation and memorial service
+    detail: To be announced
+    tag: Memorial
+    where: Jo Switzer Young
+  - time: 12:00-12:15 pm
+    what: Bible school picture
+    where: Library steps
+  - time: 12:15-1:15 pm
+    what: Lunch
+    detail: Junior/Youth Choir go first
+    where: Jo Switzer Cafeteria
+  - time: 1:00-1:50 pm
+    what: Junior Choir rehearsal
+    tag: Choir
+    where: Winger/Wine Hall
+  - time: 12:00-4:00 pm
+    what: Open gym
+    detail: Volleyball, basketball, racquetball
+    where: Perc Gym
+  - time: 2:00-3:00 pm
+    what: Youth activity
+    detail: Meeting outside
+    tag: Youth
+    where: Jo Switzer Young
+  - time: 3:00-4:30 pm
+    what: Cribbage tournament
+    where: Jo Switzer Young
+  - time: 5:00-6:00 pm
+    what: Dinner
+    detail: Adult Choir go first
+    where: Jo Switzer Cafeteria
+  - time: 5:30-6:30 pm
+    what: Adult Choir rehearsal
+    tag: Choir
+    where: Winger/Wine Hall
+  - time: 6:30 pm
+    what: Evening assembly
+    detail: Start heading upstairs
+    where: Jo Switzer Young
+  - time: 6:45-8:00 pm
+    what: Evening session
+    detail: To be announced
+    tag: Talk
+    where: Jo Switzer Young
+  - time: 8:00-10:00 pm
+    what: Snack, informal discussion and fellowship
+    where: Jo Switzer Cafeteria
+  - time: 8:30-9:00 pm
+    what: 6th-8th grade devotions
+    detail: To be announced
+    tag: Youth
+    where: Jo Switzer Young, 1st Floor
+  - time: 8:30-9:00 pm
+    what: 9th-12th grade devotions
+    detail: To be announced
+    tag: Youth
+    where: Jo Switzer Young, Balcony
+  - time: 10:30 pm
+    what: Head back to dorms
+  - time: 11:00 pm
+    what: Lights out
+- id: mon
+  day: Monday
+  date: July 5
+  items:
+  - time: 7:00-8:00 am
+    what: Breakfast
+    where: Jo Switzer Cafeteria
+  - time: 8:00 am
+    what: Morning Bible readings
+    where: Jo Switzer Young
+  - time: 8:15 am
+    what: Morning assembly
+    detail: Start heading upstairs. Infants and toddlers to babysitting.
+    where: Jo Switzer Young
+  - time: 8:30-9:00 am
+    what: Morning assembly and theme exhortation
+    detail: Youth ages 3-10 to musical praise (Main Lawn). "I am the Lord" Speaker to be announced
+    where: Jo Switzer Young
+  - time: 9:15-10:00 am
+    what: Class 1
+    detail: 'Adult: Bro. Nathan Badger. Young Adult: To be announced.'
+    where: Jo Switzer Young / Academic Center
+  - time: 10:15-11:00 am
+    what: Class 2
+    detail: 'Adult: Bro. Jim Sullivan. Young Adult: To be announced.'
+    where: Jo Switzer Young / Academic Center
+  - time: 11:00-11:25 am
+    what: Coffee and tea break (ages 11+)
+    detail: Snack break (ages 3-10) outside Wine Recital Hall
+    where: Jo Switzer Cafeteria
+  - time: 11:30 am-12:15 pm
+    what: Class 3
+    detail: 'Adult: Bro. Darren Tappouras. Young Adult: To be announced. Youth 3-10 to Children''s Choir.'
+    where: Jo Switzer Young / Academic Center
+  - time: 12:15-1:15 pm
+    what: Lunch
+    detail: Junior/Youth Choir go first. Parents collect children from 3rd period.
+    where: Jo Switzer Cafeteria
+  - time: 1:00-1:50 pm
+    what: Junior Choir rehearsal
+    tag: Choir
+    where: Winger/Wine Hall
+  - time: 1:00-4:45 pm
+    what: Open gym
+    detail: Volleyball, basketball, racquetball
+    where: Perc Gym
+  - time: 2:00-3:30 pm
+    what: Youth activities (ages 5-12)
+    detail: Meeting outside
+    tag: Youth
+    where: Jo Switzer Young
+  - time: 2:00-4:45 pm
+    what: Ultimate Frisbee tournament (ages 12+)
+    where: Intramural Soccer Fields
+  - time: 3:00-4:30 pm
+    what: Afternoon tea and games
+    where: Jo Switzer Cafeteria
+  - time: 5:00-6:00 pm
+    what: Dinner
+    detail: Adult Choir go first
+    where: Jo Switzer Cafeteria
+  - time: 5:30-6:30 pm
+    what: Adult Choir rehearsal
+    tag: Choir
+    where: Winger/Wine Hall
+  - time: 6:30 pm
+    what: Evening assembly
+    detail: Start heading upstairs
+    where: Jo Switzer Young
+  - time: 6:45-8:00 pm
+    what: Evening session
+    detail: To be announced
+    tag: Talk
+    where: Jo Switzer Young
+  - time: 8:00-10:00 pm
+    what: Snack, informal discussion and fellowship
+    where: Jo Switzer Cafeteria
+  - time: 8:30-9:00 pm
+    what: 6th-8th grade devotions
+    detail: To be announced
+    tag: Youth
+    where: Jo Switzer Young, 1st Floor
+  - time: 8:30-9:00 pm
+    what: 9th-12th grade devotions
+    detail: To be announced
+    tag: Youth
+    where: Jo Switzer Young, Balcony
+  - time: 10:30 pm
+    what: Head back to dorms
+  - time: 11:00 pm
+    what: Lights out
+- id: tue
+  day: Tuesday
+  date: July 6
+  items:
+  - time: 7:00-8:00 am
+    what: Breakfast
+    where: Jo Switzer Cafeteria
+  - time: 8:00 am
+    what: Morning Bible readings
+    where: Jo Switzer Young
+  - time: 8:15 am
+    what: Morning assembly
+    detail: Start heading upstairs. Infants and toddlers to babysitting.
+    where: Jo Switzer Young
+  - time: 8:30-9:00 am
+    what: Morning assembly and theme exhortation
+    detail: Youth ages 3-10 to musical praise (Main Lawn). "I have called You in righteousness" Speaker to be announced
+    where: Jo Switzer Young
+  - time: 9:15-10:00 am
+    what: Class 1
+    detail: 'Adult: Bro. Nathan Badger. Young Adult: To be announced.'
+    where: Jo Switzer Young / Academic Center
+  - time: 10:15-11:00 am
+    what: Class 2
+    detail: 'Adult: Bro. Jim Sullivan. Young Adult: To be announced.'
+    where: Jo Switzer Young / Academic Center
+  - time: 11:00-11:25 am
+    what: Coffee and tea break (ages 11+)
+    detail: Snack break (ages 3-10) outside Wine Recital Hall
+    where: Jo Switzer Cafeteria
+  - time: 11:30 am-12:15 pm
+    what: Class 3
+    detail: 'Adult: Bro. Darren Tappouras. Young Adult: To be announced. Youth 3-10 to Children''s Choir.'
+    where: Jo Switzer Young / Academic Center
+  - time: 12:15-1:15 pm
+    what: Lunch
+    detail: Junior/Youth Choir go first. Parents collect children from 3rd period.
+    where: Jo Switzer Cafeteria
+  - time: 1:00-1:50 pm
+    what: Junior Choir rehearsal
+    tag: Choir
+    where: Winger/Wine Hall
+  - time: 1:00-4:45 pm
+    what: Open gym
+    detail: Limited volleyball courts for 3-on-3
+    where: Perc Gym
+  - time: 2:00-3:00 pm
+    what: Tie-dye (all ages)
+    where: Lawn between Helman & Oakwood
+  - time: 2:30-4:45 pm
+    what: Pickleball
+    detail: Pick your partner
+    where: Tennis Courts
+  - time: 3:00-3:30 pm
+    what: Yoga
+    where: Lawn between Helman & Oakwood
+  - time: 3:00-4:30 pm
+    what: Afternoon tea and games
+    detail: May be the best day for swimming
+    where: Jo Switzer Cafeteria
+  - time: 5:00-6:00 pm
+    what: Dinner
+    detail: Adult Choir go first
+    where: Jo Switzer Cafeteria
+  - time: 5:30-6:30 pm
+    what: Adult Choir rehearsal
+    tag: Choir
+    where: Winger/Wine Hall
+  - time: 6:30 pm
+    what: Evening assembly
+    detail: Start heading upstairs
+    where: Jo Switzer Young
+  - time: 6:45-8:00 pm
+    what: Evening session
+    detail: To be announced
+    tag: Talk
+    where: Jo Switzer Young
+  - time: 8:00-10:00 pm
+    what: Snack, informal discussion and fellowship
+    where: Jo Switzer Cafeteria
+  - time: 8:30-9:00 pm
+    what: 6th-8th grade devotions
+    detail: To be announced
+    tag: Youth
+    where: Jo Switzer Young, 1st Floor
+  - time: 8:30-9:00 pm
+    what: 9th-12th grade devotions
+    detail: To be announced
+    tag: Youth
+    where: Jo Switzer Young, Balcony
+  - time: 10:30 pm
+    what: Head back to dorms
+  - time: 11:00 pm
+    what: Lights out
+- id: wed
+  day: Wednesday
+  date: July 7
+  items:
+  - time: 7:00-8:00 am
+    what: Breakfast
+    where: Jo Switzer Cafeteria
+  - time: 8:00 am
+    what: Morning Bible readings
+    where: Jo Switzer Young
+  - time: 8:15 am
+    what: Morning assembly
+    detail: Start heading upstairs. Infants and toddlers to babysitting.
+    where: Jo Switzer Young
+  - time: 8:30-9:00 am
+    what: Morning assembly and theme exhortation
+    detail: Youth ages 3-10 to musical praise (Main Lawn). "I will also hold You by the hand and watch over You" Speaker to be announced
+    where: Jo Switzer Young
+  - time: 9:15-10:00 am
+    what: Class 1
+    detail: 'Adult: Bro. Nathan Badger. Young Adult: To be announced.'
+    where: Jo Switzer Young / Academic Center
+  - time: 10:15-11:00 am
+    what: Class 2
+    detail: 'Adult: Bro. Jim Sullivan. Young Adult: To be announced.'
+    where: Jo Switzer Young / Academic Center
+  - time: 11:00-11:25 am
+    what: Coffee and tea break (ages 11+)
+    detail: Snack break (ages 3-10) outside Wine Recital Hall
+    where: Jo Switzer Cafeteria
+  - time: 11:30 am-12:15 pm
+    what: Class 3
+    detail: 'Adult: Bro. Darren Tappouras. Young Adult: To be announced. Youth 3-10 to Children''s Choir.'
+    where: Jo Switzer Young / Academic Center
+  - time: 12:15-1:15 pm
+    what: Lunch
+    detail: Junior/Youth Choir go first. Parents collect children from 3rd period.
+    where: Jo Switzer Cafeteria
+  - time: 1:00-1:50 pm
+    what: Junior Choir rehearsal
+    tag: Choir
+    where: Winger/Wine Hall
+  - time: 1:00-4:45 pm
+    what: Open gym
+    detail: Limited basketball due to volleyball tournament
+    where: Perc Gym
+  - time: 2:00-4:45 pm
+    what: Volleyball tournament, Day 1 (ages 12+)
+    where: Perc Gym
+  - time: 2:00-3:00 pm
+    what: Youth activities (ages 5-12)
+    detail: Meeting outside
+    tag: Youth
+    where: Jo Switzer Young
+  - time: 3:00-4:30 pm
+    what: Afternoon tea and games
+    where: Jo Switzer Cafeteria
+  - time: 5:00-6:00 pm
+    what: Dinner
+    detail: Adult Choir go first
+    where: Jo Switzer Cafeteria
+  - time: 5:30-6:30 pm
+    what: Adult Choir rehearsal
+    tag: Choir
+    where: Winger/Wine Hall
+  - time: 6:30 pm
+    what: Evening assembly
+    detail: Start heading upstairs
+    where: Jo Switzer Young
+  - time: 6:45-8:00 pm
+    what: Evening session
+    detail: To be announced
+    tag: Talk
+    where: Jo Switzer Young
+  - time: 8:00-10:00 pm
+    what: Snack, informal discussion and fellowship
+    where: Jo Switzer Cafeteria
+  - time: 8:30-9:00 pm
+    what: 6th-8th grade devotions
+    detail: To be announced
+    tag: Youth
+    where: Jo Switzer Young, 1st Floor
+  - time: 8:30-9:00 pm
+    what: 9th-12th grade devotions
+    detail: To be announced
+    tag: Youth
+    where: Jo Switzer Young, Balcony
+  - time: 10:30 pm
+    what: Head back to dorms
+  - time: 11:00 pm
+    what: Lights out
+- id: thu
+  day: Thursday
+  date: July 8
+  items:
+  - time: 7:00-8:00 am
+    what: Breakfast
+    where: Jo Switzer Cafeteria
+  - time: 8:00 am
+    what: Morning Bible readings
+    where: Jo Switzer Young
+  - time: 8:15 am
+    what: Morning assembly
+    detail: Start heading upstairs. Infants and toddlers to babysitting.
+    where: Jo Switzer Young
+  - time: 8:30-9:00 am
+    what: Morning assembly and theme exhortation
+    detail: Youth ages 3-10 to musical praise (Main Lawn). "And I will appoint You as a covenant to the people" Speaker to be announced
+    where: Jo Switzer Young
+  - time: 9:15-10:00 am
+    what: Class 1
+    detail: 'Adult: Bro. Nathan Badger. Young Adult: To be announced.'
+    where: Jo Switzer Young / Academic Center
+  - time: 10:15-11:00 am
+    what: Class 2
+    detail: 'Adult: Bro. Jim Sullivan. Young Adult: To be announced.'
+    where: Jo Switzer Young / Academic Center
+  - time: 11:00-11:25 am
+    what: Coffee and tea break (ages 11+)
+    detail: Snack break (ages 3-10) outside Wine Recital Hall
+    where: Jo Switzer Cafeteria
+  - time: 11:30 am-12:15 pm
+    what: Class 3
+    detail: 'Adult: Bro. Darren Tappouras. Young Adult: To be announced. Youth 3-10 to Children''s Choir.'
+    where: Jo Switzer Young / Academic Center
+  - time: 12:15-1:15 pm
+    what: Lunch
+    detail: Junior/Youth Choir go first. Parents collect children from 3rd period.
+    where: Jo Switzer Cafeteria
+  - time: 1:00-1:50 pm
+    what: Junior Choir rehearsal
+    tag: Choir
+    where: Winger/Wine Hall
+  - time: 1:00-4:45 pm
+    what: Open gym
+    where: Perc Gym
+  - time: 2:00-3:00 pm
+    what: Field Day (ages 4-12)
+    tag: Youth
+    where: Main Lawn (The Mall)
+  - time: 3:00-3:30 pm
+    what: Yoga
+    where: Lawn between Helman & Oakwood
+  - time: 3:00-4:45 pm
+    what: Volleyball tournament, Day 2 (ages 12+)
+    where: Perc Gym
+  - time: 5:00-6:00 pm
+    what: Dinner
+    detail: Adult Choir go first
+    where: Jo Switzer Cafeteria
+  - time: 5:30-6:30 pm
+    what: Adult Choir rehearsal
+    tag: Choir
+    where: Winger/Wine Hall
+  - time: 6:30 pm
+    what: Evening assembly
+    detail: Start heading upstairs
+    where: Jo Switzer Young
+  - time: 6:45-8:00 pm
+    what: Evening session
+    detail: To be announced
+    tag: Talk
+    where: Jo Switzer Young
+  - time: 8:00-10:00 pm
+    what: Snack, informal discussion and fellowship
+    where: Jo Switzer Cafeteria
+  - time: 8:30-10:00 pm
+    what: Fireside fun and s'mores (K-8th grade)
+    tag: Youth
+    where: Lawn between Helman & Oakwood
+  - time: 8:30-9:00 pm
+    what: 9th-12th grade devotions
+    detail: To be announced
+    tag: Youth
+    where: Jo Switzer Young, Balcony
+  - time: 10:30 pm
+    what: Head back to dorms
+  - time: 11:00 pm
+    what: Lights out
+- id: fri
+  day: Friday
+  date: July 9
+  items:
+  - time: 7:00-8:00 am
+    what: Breakfast
+    where: Jo Switzer Cafeteria
+  - time: 8:00 am
+    what: Morning Bible readings
+    where: Jo Switzer Young
+  - time: 8:15 am
+    what: Morning assembly
+    detail: Start heading upstairs. Infants and toddlers to babysitting.
+    where: Jo Switzer Young
+  - time: 8:30-9:00 am
+    what: Morning assembly and theme exhortation
+    detail: Youth ages 3-10 to musical praise (Main Lawn). "As a light to the nations" Speaker to be announced
+    where: Jo Switzer Young
+  - time: 9:15-10:00 am
+    what: Class 1
+    detail: 'Adult: Bro. Nathan Badger. Young Adult: To be announced.'
+    where: Jo Switzer Young / Academic Center
+  - time: 10:15-11:00 am
+    what: Class 2
+    detail: 'Adult: Bro. Jim Sullivan. Young Adult: To be announced.'
+    where: Jo Switzer Young / Academic Center
+  - time: 11:00-11:25 am
+    what: Coffee and tea break (ages 11+)
+    detail: Snack break (ages 3-10) outside Wine Recital Hall
+    where: Jo Switzer Cafeteria
+  - time: 11:30 am-12:15 pm
+    what: Class 3
+    detail: 'Adult: Bro. Darren Tappouras. Young Adult: To be announced. Youth 3-10 to Children''s Choir.'
+    where: Jo Switzer Young / Academic Center
+  - time: 12:15-1:15 pm
+    what: Lunch
+    detail: Junior/Youth Choir go first. Parents collect children from 3rd period.
+    where: Jo Switzer Cafeteria
+  - time: 1:00-1:50 pm
+    what: Junior Choir rehearsal
+    tag: Choir
+    where: Winger/Wine Hall
+  - time: 1:00-4:45 pm
+    what: Open gym
+    detail: Volleyball, basketball, racquetball
+    where: Perc Gym
+  - time: 2:00-3:00 pm
+    what: Annual business meeting
+    where: Academic Center 101
+  - time: 3:30-5:00 pm
+    what: Praise and performance program
+    where: Wine Hall
+  - time: 5:00-6:00 pm
+    what: Dinner
+    detail: Adult Choir go first
+    where: Jo Switzer Cafeteria
+  - time: 5:30-6:30 pm
+    what: Adult Choir rehearsal
+    tag: Choir
+    where: Winger/Wine Hall
+  - time: 6:30 pm
+    what: Evening assembly
+    detail: Start heading upstairs
+    where: Wine Hall
+  - time: 6:45-8:00 pm
+    what: Junior and Adult Choir concert
+    tag: Choir
+    where: Wine Hall
+  - time: 8:00-10:00 pm
+    what: Snack and informal fellowship
+    where: Jo Switzer Cafeteria
+  - time: 10:30 pm
+    what: Head back to dorms
+  - time: 11:00 pm
+    what: Lights out
+- id: sat2
+  day: Saturday
+  date: July 10
+  note: Departure day
+  items:
+  - time: 7:00-8:00 am
+    what: Breakfast
+    where: Jo Switzer Cafeteria
+  - time: 8:15-10:00 am
+    what: Checkout and campus cleanup
+    detail: Check campus for all belongings. Empty trash. Leave linens in dorm hallway. Leave rooms unlocked. Return keys to your Dorm Office.
+    where: All Campus / Dorm Office
+  - time: 10:00 am
+    what: Departure
+    detail: Travel safely. "God be with you 'til we meet again!"
+adult_classes:
+- teacher: Bro. Nathan Badger
+  from: Cambridge, Ontario
+  title: To be announced
+  about: ''
+- teacher: Bro. Jim Sullivan
+  from: Boston, Massachusetts
+  title: To be announced
+  about: ''
+- teacher: Bro. Darren Tappouras
+  from: Gosford, New South Wales
+  title: To be announced
+  about: ''
+young_adult_classes:
+- teacher: To be announced
+  title: ''
+  about: ''
+- teacher: To be announced
+  title: ''
+  about: ''
+- teacher: To be announced
+  title: ''
+  about: ''
+youth_note: A simple snack is provided between 2nd and 3rd period for ages 3-10 outside the Academic Center lobby.
+youth_classes:
+- group: 3-5 yr
+  room: ''
+  first: To be announced
+  second: To be announced
+  third: To be announced
+- group: 6-8 yr
+  room: ''
+  first: To be announced
+  second: To be announced
+  third: To be announced
+- group: 9-10 yr
+  room: ''
+  first: To be announced
+  second: To be announced
+  third: To be announced
+- group: 11-13 yr
+  room: ''
+  first: To be announced
+  second: To be announced
+  third: To be announced
+- group: 14-16 yr
+  room: ''
+  first: To be announced
+  second: To be announced
+  third: To be announced

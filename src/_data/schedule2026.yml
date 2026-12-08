@@ -1,0 +1,623 @@
+title: GLCBS 2026 Schedule
+dates: June 27 to July 4, 2026
+draft: false
+draft_note: ''
+days:
+- id: sat1
+  day: Saturday
+  date: June 27
+  note: Arrival day
+  items:
+  - time: 1:00-5:00 pm
+    what: Registration open
+    where: Jo Switzer Cafeteria
+  - time: 5:00-6:00 pm
+    what: Dinner
+    where: Jo Switzer Cafeteria
+  - time: 6:30 pm
+    what: Evening assembly
+    detail: Start heading upstairs
+    where: Jo Switzer Young
+  - time: 6:45-8:00 pm
+    what: Keynote
+    detail: 'Bro. Nathan Richard. Opening: GB 280. Closing: GB 412.'
+    tag: Keynote
+    where: Jo Switzer Young
+  - time: 8:00-10:00 pm
+    what: Evening snack and informal fellowship
+    detail: Registration re-opens; moves upstairs near Jo Switzer Young
+    where: Jo Switzer Cafeteria
+  - time: 10:30-11:00 pm
+    what: Head back to dorms
+  - time: 11:00 pm
+    what: Lights out
+- id: sun
+  day: Sunday
+  date: June 28
+  items:
+  - time: 7:00-8:00 am
+    what: Breakfast
+    where: Jo Switzer Cafeteria
+  - time: 8:00 am
+    what: Morning Bible readings
+    where: Jo Switzer Young
+  - time: 8:15 am
+    what: Morning assembly
+    detail: Start heading upstairs. Infants and toddlers to babysitting.
+    where: Jo Switzer Young
+  - time: 8:30-9:00 am
+    what: Morning assembly
+    detail: Youth teachers and children dismissed for class introductions.
+    where: Jo Switzer Young
+  - time: 9:00-10:00 am
+    what: Adult and Young Adult class introductions
+    where: Jo Switzer Young
+  - time: 10:00 am
+    what: Short break
+    detail: Children rejoin group
+  - time: 10:30 am-12:00 pm
+    what: Exhortation and memorial service
+    detail: 'Bro. Paul Zilmer. Opening: GB 88. 2nd (after exhortation): PTL 43. Closing: GB 405.'
+    tag: Memorial
+    where: Jo Switzer Young
+  - time: 12:00-12:15 pm
+    what: Bible school picture
+    where: Library steps
+  - time: 12:15-1:15 pm
+    what: Lunch
+    detail: Junior/Youth Choir go first
+    where: Jo Switzer Cafeteria
+  - time: 1:00-1:50 pm
+    what: Junior Choir rehearsal
+    tag: Choir
+    where: Winger/Wine Hall
+  - time: 12:00-4:00 pm
+    what: Open gym
+    detail: Volleyball, basketball, racquetball
+    where: Perc Gym
+  - time: 2:00-3:00 pm
+    what: Youth activity
+    detail: Meeting outside
+    tag: Youth
+    where: Jo Switzer Young
+  - time: 3:00-4:30 pm
+    what: Cribbage tournament
+    where: Jo Switzer Young
+  - time: 5:00-6:00 pm
+    what: Dinner
+    detail: Adult Choir go first
+    where: Jo Switzer Cafeteria
+  - time: 5:30-6:30 pm
+    what: Adult Choir rehearsal
+    tag: Choir
+    where: Winger/Wine Hall
+  - time: 6:30 pm
+    what: Evening assembly
+    detail: Start heading upstairs
+    where: Jo Switzer Young
+  - time: 6:45-8:00 pm
+    what: Evening session
+    detail: 'Bro. Jim Styles: "Dealing with our Cultural Biases". Opening: Purple Worship Book 88. Closing: PTL 98.'
+    tag: Talk
+    where: Jo Switzer Young
+  - time: 8:00-10:00 pm
+    what: Snack, informal discussion and fellowship
+    where: Jo Switzer Cafeteria
+  - time: 8:30-9:00 pm
+    what: 6th-8th grade devotions
+    detail: Bro. Sam Turner
+    tag: Youth
+    where: Jo Switzer Young, 1st Floor
+  - time: 8:30-9:00 pm
+    what: 9th-12th grade devotions
+    detail: Bro. Peter Clausen (Part 1)
+    tag: Youth
+    where: Jo Switzer Young, Balcony
+  - time: 10:30 pm
+    what: Head back to dorms
+  - time: 11:00 pm
+    what: Lights out
+- id: mon
+  day: Monday
+  date: June 29
+  items:
+  - time: 7:00-8:00 am
+    what: Breakfast
+    where: Jo Switzer Cafeteria
+  - time: 8:00 am
+    what: Morning Bible readings
+    where: Jo Switzer Young
+  - time: 8:15 am
+    what: Morning assembly
+    detail: Start heading upstairs. Infants and toddlers to babysitting.
+    where: Jo Switzer Young
+  - time: 8:30-9:00 am
+    what: Morning assembly and theme exhortation
+    detail: 'Youth ages 3-10 to musical praise (Main Lawn). "Now, therefore, you are no longer strangers and foreigners" Bro. Sam Turner. Opening: PTL 10.'
+    where: Jo Switzer Young
+  - time: 9:15-10:00 am
+    what: Class 1
+    detail: 'Adult: Bro. Gord Easson. Young Adult: Bro. Jason Larsen.'
+    where: Jo Switzer Young / Academic Center
+  - time: 10:15-11:00 am
+    what: Class 2
+    detail: 'Adult: Bro. Peter Bilello. Young Adult: Bro. Charles Cintron.'
+    where: Jo Switzer Young / Academic Center
+  - time: 11:00-11:25 am
+    what: Coffee and tea break (ages 11+)
+    detail: Snack break (ages 3-10) outside Wine Recital Hall
+    where: Jo Switzer Cafeteria
+  - time: 11:30 am-12:15 pm
+    what: Class 3
+    detail: 'Adult: Bro. Jim Styles. Young Adult: Bro. Brad Ricks. Youth 3-10 to Children''s Choir.'
+    where: Jo Switzer Young / Academic Center
+  - time: 12:15-1:15 pm
+    what: Lunch
+    detail: Junior/Youth Choir go first. Parents collect children from 3rd period.
+    where: Jo Switzer Cafeteria
+  - time: 1:00-1:50 pm
+    what: Junior Choir rehearsal
+    tag: Choir
+    where: Winger/Wine Hall
+  - time: 1:00-4:45 pm
+    what: Open gym
+    detail: Volleyball, basketball, racquetball
+    where: Perc Gym
+  - time: 2:00-3:30 pm
+    what: Youth activities (ages 5-12)
+    detail: Meeting outside
+    tag: Youth
+    where: Jo Switzer Young
+  - time: 2:00-4:45 pm
+    what: Ultimate Frisbee tournament (ages 12+)
+    where: Intramural Soccer Fields
+  - time: 3:00-4:30 pm
+    what: Afternoon tea and games
+    where: Jo Switzer Cafeteria
+  - time: 5:00-6:00 pm
+    what: Dinner
+    detail: Adult Choir go first
+    where: Jo Switzer Cafeteria
+  - time: 5:30-6:30 pm
+    what: Adult Choir rehearsal
+    tag: Choir
+    where: Winger/Wine Hall
+  - time: 6:30 pm
+    what: Evening assembly
+    detail: Start heading upstairs
+    where: Jo Switzer Young
+  - time: 6:45-8:00 pm
+    what: Evening session
+    detail: 'Bro. Kurt Ruhland: "The Ultimate GLCBS Quiz Night". Opening: GB 291. Closing: GB 325.'
+    tag: Talk
+    where: Jo Switzer Young
+  - time: 8:00-10:00 pm
+    what: Snack, informal discussion and fellowship
+    where: Jo Switzer Cafeteria
+  - time: 8:30-9:00 pm
+    what: 6th-8th grade devotions
+    detail: Bro. Brian Ross
+    tag: Youth
+    where: Jo Switzer Young, 1st Floor
+  - time: 8:30-9:00 pm
+    what: 9th-12th grade devotions
+    detail: Bro. Peter Clausen (Part 2)
+    tag: Youth
+    where: Jo Switzer Young, Balcony
+  - time: 10:30 pm
+    what: Head back to dorms
+  - time: 11:00 pm
+    what: Lights out
+- id: tue
+  day: Tuesday
+  date: June 30
+  items:
+  - time: 7:00-8:00 am
+    what: Breakfast
+    where: Jo Switzer Cafeteria
+  - time: 8:00 am
+    what: Morning Bible readings
+    where: Jo Switzer Young
+  - time: 8:15 am
+    what: Morning assembly
+    detail: Start heading upstairs. Infants and toddlers to babysitting.
+    where: Jo Switzer Young
+  - time: 8:30-9:00 am
+    what: Morning assembly and theme exhortation
+    detail: 'Youth ages 3-10 to musical praise (Main Lawn). "But fellow citizens with the saints" Bro. Chris Hughes. Opening: GB 418.'
+    where: Jo Switzer Young
+  - time: 9:15-10:00 am
+    what: Class 1
+    detail: 'Adult: Bro. Gord Easson. Young Adult: Bro. Jason Larsen.'
+    where: Jo Switzer Young / Academic Center
+  - time: 10:15-11:00 am
+    what: Class 2
+    detail: 'Adult: Bro. Peter Bilello. Young Adult: Bro. Charles Cintron.'
+    where: Jo Switzer Young / Academic Center
+  - time: 11:00-11:25 am
+    what: Coffee and tea break (ages 11+)
+    detail: Snack break (ages 3-10) outside Wine Recital Hall
+    where: Jo Switzer Cafeteria
+  - time: 11:30 am-12:15 pm
+    what: Class 3
+    detail: 'Adult: Bro. Jim Styles. Young Adult: Bro. Brad Ricks. Youth 3-10 to Children''s Choir.'
+    where: Jo Switzer Young / Academic Center
+  - time: 12:15-1:15 pm
+    what: Lunch
+    detail: Junior/Youth Choir go first. Parents collect children from 3rd period.
+    where: Jo Switzer Cafeteria
+  - time: 1:00-1:50 pm
+    what: Junior Choir rehearsal
+    tag: Choir
+    where: Winger/Wine Hall
+  - time: 1:00-4:45 pm
+    what: Open gym
+    detail: Limited volleyball courts for 3-on-3
+    where: Perc Gym
+  - time: 2:00-3:00 pm
+    what: Tie-dye (all ages)
+    where: Lawn between Helman & Oakwood
+  - time: 2:30-4:45 pm
+    what: Pickleball
+    detail: Pick your partner
+    where: Tennis Courts
+  - time: 3:00-3:30 pm
+    what: Yoga
+    detail: Sis. Clatie Fischer
+    where: Lawn between Helman & Oakwood
+  - time: 3:00-4:30 pm
+    what: Afternoon tea and games
+    detail: May be the best day for swimming
+    where: Jo Switzer Cafeteria
+  - time: 5:00-6:00 pm
+    what: Dinner
+    detail: Adult Choir go first
+    where: Jo Switzer Cafeteria
+  - time: 5:30-6:30 pm
+    what: Adult Choir rehearsal
+    tag: Choir
+    where: Winger/Wine Hall
+  - time: 6:30 pm
+    what: Evening assembly
+    detail: Start heading upstairs
+    where: Jo Switzer Young
+  - time: 6:45-8:00 pm
+    what: Evening session
+    detail: 'Bro. Gord Easson: "Tower of Babylon". Opening: PTL 278. Closing: Purple Worship Book 36.'
+    tag: Talk
+    where: Jo Switzer Young
+  - time: 8:00-10:00 pm
+    what: Snack, informal discussion and fellowship
+    where: Jo Switzer Cafeteria
+  - time: 8:30-9:00 pm
+    what: 6th-8th grade devotions
+    detail: Sis. Christine Berg
+    tag: Youth
+    where: Jo Switzer Young, 1st Floor
+  - time: 8:30-9:00 pm
+    what: 9th-12th grade devotions
+    detail: Bro. Nick Williams
+    tag: Youth
+    where: Jo Switzer Young, Balcony
+  - time: 10:30 pm
+    what: Head back to dorms
+  - time: 11:00 pm
+    what: Lights out
+- id: wed
+  day: Wednesday
+  date: July 1
+  items:
+  - time: 7:00-8:00 am
+    what: Breakfast
+    where: Jo Switzer Cafeteria
+  - time: 8:00 am
+    what: Morning Bible readings
+    where: Jo Switzer Young
+  - time: 8:15 am
+    what: Morning assembly
+    detail: Start heading upstairs. Infants and toddlers to babysitting.
+    where: Jo Switzer Young
+  - time: 8:30-9:00 am
+    what: Morning assembly and theme exhortation
+    detail: 'Youth ages 3-10 to musical praise (Main Lawn). "And members of the household of God" Bro. Andrew Styles. Opening: GB 383.'
+    where: Jo Switzer Young
+  - time: 9:15-10:00 am
+    what: Class 1
+    detail: 'Adult: Bro. Gord Easson. Young Adult: Bro. Jason Larsen.'
+    where: Jo Switzer Young / Academic Center
+  - time: 10:15-11:00 am
+    what: Class 2
+    detail: 'Adult: Bro. Peter Bilello. Young Adult: Bro. Charles Cintron.'
+    where: Jo Switzer Young / Academic Center
+  - time: 11:00-11:25 am
+    what: Coffee and tea break (ages 11+)
+    detail: Snack break (ages 3-10) outside Wine Recital Hall
+    where: Jo Switzer Cafeteria
+  - time: 11:30 am-12:15 pm
+    what: Class 3
+    detail: 'Adult: Bro. Jim Styles. Young Adult: Bro. Brad Ricks. Youth 3-10 to Children''s Choir.'
+    where: Jo Switzer Young / Academic Center
+  - time: 12:15-1:15 pm
+    what: Lunch
+    detail: Junior/Youth Choir go first. Parents collect children from 3rd period.
+    where: Jo Switzer Cafeteria
+  - time: 1:00-1:50 pm
+    what: Junior Choir rehearsal
+    tag: Choir
+    where: Winger/Wine Hall
+  - time: 1:00-4:45 pm
+    what: Open gym
+    detail: Limited basketball due to volleyball tournament
+    where: Perc Gym
+  - time: 2:00-4:45 pm
+    what: Volleyball tournament, Day 1 (ages 12+)
+    where: Perc Gym
+  - time: 2:00-3:00 pm
+    what: Youth activities (ages 5-12)
+    detail: Meeting outside
+    tag: Youth
+    where: Jo Switzer Young
+  - time: 3:00-4:30 pm
+    what: Afternoon tea and games
+    where: Jo Switzer Cafeteria
+  - time: 5:00-6:00 pm
+    what: Dinner
+    detail: Adult Choir go first
+    where: Jo Switzer Cafeteria
+  - time: 5:30-6:30 pm
+    what: Adult Choir rehearsal
+    tag: Choir
+    where: Winger/Wine Hall
+  - time: 6:30 pm
+    what: Evening assembly
+    detail: Start heading upstairs
+    where: Jo Switzer Young
+  - time: 6:45-8:00 pm
+    what: Evening session
+    detail: 'Bro. Dan Richard: "Labor not in the Lord". Opening: GB 163. Closing: PTL 244.'
+    tag: Talk
+    where: Jo Switzer Young
+  - time: 8:00-10:00 pm
+    what: Snack, informal discussion and fellowship
+    where: Jo Switzer Cafeteria
+  - time: 8:30-9:00 pm
+    what: 6th-8th grade devotions
+    detail: Bro. Jacob Larsen
+    tag: Youth
+    where: Jo Switzer Young, 1st Floor
+  - time: 8:30-9:00 pm
+    what: 9th-12th grade devotions
+    detail: Bro. Brian Ross
+    tag: Youth
+    where: Jo Switzer Young, Balcony
+  - time: 10:30 pm
+    what: Head back to dorms
+  - time: 11:00 pm
+    what: Lights out
+- id: thu
+  day: Thursday
+  date: July 2
+  items:
+  - time: 7:00-8:00 am
+    what: Breakfast
+    where: Jo Switzer Cafeteria
+  - time: 8:00 am
+    what: Morning Bible readings
+    where: Jo Switzer Young
+  - time: 8:15 am
+    what: Morning assembly
+    detail: Start heading upstairs. Infants and toddlers to babysitting.
+    where: Jo Switzer Young
+  - time: 8:30-9:00 am
+    what: Morning assembly and theme exhortation
+    detail: 'Youth ages 3-10 to musical praise (Main Lawn). "Having been built on the foundation of the apostles and prophets" Bro. Kurt Ruhland. Opening: GB 89.'
+    where: Jo Switzer Young
+  - time: 9:15-10:00 am
+    what: Class 1
+    detail: 'Adult: Bro. Gord Easson. Young Adult: Bro. Jason Larsen.'
+    where: Jo Switzer Young / Academic Center
+  - time: 10:15-11:00 am
+    what: Class 2
+    detail: 'Adult: Bro. Peter Bilello. Young Adult: Bro. Charles Cintron.'
+    where: Jo Switzer Young / Academic Center
+  - time: 11:00-11:25 am
+    what: Coffee and tea break (ages 11+)
+    detail: Snack break (ages 3-10) outside Wine Recital Hall
+    where: Jo Switzer Cafeteria
+  - time: 11:30 am-12:15 pm
+    what: Class 3
+    detail: 'Adult: Bro. Jim Styles. Young Adult: Bro. Brad Ricks. Youth 3-10 to Children''s Choir.'
+    where: Jo Switzer Young / Academic Center
+  - time: 12:15-1:15 pm
+    what: Lunch
+    detail: Junior/Youth Choir go first. Parents collect children from 3rd period.
+    where: Jo Switzer Cafeteria
+  - time: 1:00-1:50 pm
+    what: Junior Choir rehearsal
+    tag: Choir
+    where: Winger/Wine Hall
+  - time: 1:00-4:45 pm
+    what: Open gym
+    where: Perc Gym
+  - time: 2:00-3:00 pm
+    what: Field Day (ages 4-12)
+    tag: Youth
+    where: Main Lawn (The Mall)
+  - time: 3:00-3:30 pm
+    what: Yoga
+    detail: Sis. Clatie Fischer
+    where: Lawn between Helman & Oakwood
+  - time: 3:00-4:45 pm
+    what: Volleyball tournament, Day 2 (ages 12+)
+    where: Perc Gym
+  - time: 5:00-6:00 pm
+    what: Dinner
+    detail: Adult Choir go first
+    where: Jo Switzer Cafeteria
+  - time: 5:30-6:30 pm
+    what: Adult Choir rehearsal
+    tag: Choir
+    where: Winger/Wine Hall
+  - time: 6:30 pm
+    what: Evening assembly
+    detail: Start heading upstairs
+    where: Jo Switzer Young
+  - time: 6:45-8:00 pm
+    what: Evening session
+    detail: 'Bro. Peter Bilello: "The Ecclesia". Opening: GB 156. Closing: Blue Worship Book 143.'
+    tag: Talk
+    where: Jo Switzer Young
+  - time: 8:00-10:00 pm
+    what: Snack, informal discussion and fellowship
+    where: Jo Switzer Cafeteria
+  - time: 8:30-10:00 pm
+    what: Fireside fun and s'mores (K-8th grade)
+    detail: 'Coordinator: Sis. Hannah Fadelle'
+    tag: Youth
+    where: Lawn between Helman & Oakwood
+  - time: 8:30-9:00 pm
+    what: 9th-12th grade devotions
+    detail: Bro. Chris Hughes
+    tag: Youth
+    where: Jo Switzer Young, Balcony
+  - time: 10:30 pm
+    what: Head back to dorms
+  - time: 11:00 pm
+    what: Lights out
+- id: fri
+  day: Friday
+  date: July 3
+  items:
+  - time: 7:00-8:00 am
+    what: Breakfast
+    where: Jo Switzer Cafeteria
+  - time: 8:00 am
+    what: Morning Bible readings
+    where: Jo Switzer Young
+  - time: 8:15 am
+    what: Morning assembly
+    detail: Start heading upstairs. Infants and toddlers to babysitting.
+    where: Jo Switzer Young
+  - time: 8:30-9:00 am
+    what: Morning assembly and theme exhortation
+    detail: 'Youth ages 3-10 to musical praise (Main Lawn). "Jesus Christ himself being the chief cornerstone" Bro. Paul Jackson. Opening: PTL 132.'
+    where: Jo Switzer Young
+  - time: 9:15-10:00 am
+    what: Class 1
+    detail: 'Adult: Bro. Gord Easson. Young Adult: Bro. Jason Larsen.'
+    where: Jo Switzer Young / Academic Center
+  - time: 10:15-11:00 am
+    what: Class 2
+    detail: 'Adult: Bro. Peter Bilello. Young Adult: Bro. Charles Cintron.'
+    where: Jo Switzer Young / Academic Center
+  - time: 11:00-11:25 am
+    what: Coffee and tea break (ages 11+)
+    detail: Snack break (ages 3-10) outside Wine Recital Hall
+    where: Jo Switzer Cafeteria
+  - time: 11:30 am-12:15 pm
+    what: Class 3
+    detail: 'Adult: Bro. Jim Styles. Young Adult: Bro. Brad Ricks. Youth 3-10 to Children''s Choir.'
+    where: Jo Switzer Young / Academic Center
+  - time: 12:15-1:15 pm
+    what: Lunch
+    detail: Junior/Youth Choir go first. Parents collect children from 3rd period.
+    where: Jo Switzer Cafeteria
+  - time: 1:00-1:50 pm
+    what: Junior Choir rehearsal
+    tag: Choir
+    where: Winger/Wine Hall
+  - time: 1:00-4:45 pm
+    what: Open gym
+    detail: Volleyball, basketball, racquetball
+    where: Perc Gym
+  - time: 2:00-3:00 pm
+    what: Annual business meeting
+    where: Academic Center 101
+  - time: 3:30-5:00 pm
+    what: Praise and performance program
+    where: Wine Hall
+  - time: 5:00-6:00 pm
+    what: Dinner
+    detail: Adult Choir go first
+    where: Jo Switzer Cafeteria
+  - time: 5:30-6:30 pm
+    what: Adult Choir rehearsal
+    tag: Choir
+    where: Winger/Wine Hall
+  - time: 6:30 pm
+    what: Evening assembly
+    detail: Start heading upstairs
+    where: Wine Hall
+  - time: 6:45-8:00 pm
+    what: Junior and Adult Choir concert
+    tag: Choir
+    where: Wine Hall
+  - time: 8:00-10:00 pm
+    what: Snack and informal fellowship
+    where: Jo Switzer Cafeteria
+  - time: 10:30 pm
+    what: Head back to dorms
+  - time: 11:00 pm
+    what: Lights out
+- id: sat2
+  day: Saturday
+  date: July 4
+  note: Departure day
+  items:
+  - time: 7:00-8:00 am
+    what: Breakfast
+    where: Jo Switzer Cafeteria
+  - time: 8:15-10:00 am
+    what: Checkout and campus cleanup
+    detail: Check campus for all belongings. Empty trash. Leave linens in dorm hallway. Leave rooms unlocked. Return keys to your Dorm Office.
+    where: All Campus / Dorm Office
+  - time: 10:00 am
+    what: Departure
+    detail: Travel safely. "God be with you 'til we meet again!"
+adult_classes:
+- teacher: Bro. Gord Easson
+  title: Think on These Things
+  about: 'Exploring how to be loving in everyday communication through a Biblical look at the THINK acronym (Philippians 4:8): truth, helpfulness, inspiring one another, what is necessary, and kindness. One evening session also considers Babel in Genesis 11.'
+- teacher: Bro. Peter Bilello
+  title: 'The Ecclesia: Past, Present and Future - Its Purpose and Importance'
+  about: Following the scriptural construct of the ecclesia from its roots in ancient Israel and the first century synagogue through to today, with five keys to revitalization for the future.
+- teacher: Bro. Jim Styles
+  title: '1 John: Living God''s Eternal Life Now'
+  about: 'How John calls believers to a faith that changes how we live: walking in God''s light, motivated by His love, and obeying His commands, so we have fellowship with God, Jesus, and one another.'
+young_adult_classes:
+- teacher: Bro. Jason Larsen
+  title: From Saul to Paul
+  about: 'A five day, personalized look at the life of the Apostle Paul: I Once Was Blind, A Fresh Start, Missionary Monotony?, On Trial, and In the Boat With Paul.'
+- teacher: Bro. Charles Cintron
+  title: As Was His Custom
+  about: How Jesus taught within first century Jewish and Roman customs, and how understanding that cultural background brings out the depth and relevance of His teaching.
+- teacher: Bro. Brad Ricks
+  title: 'Ecclesiastes: The Search for Meaning'
+  about: Walking with the Teacher through his great experiment in search of life's meaning, testing pleasure, work, achievement, status, and wealth, and the difference between a life lived "under the sun" and one that "sees the sun."
+youth_note: A simple snack is provided between 2nd and 3rd period for ages 3-10 outside the Academic Center lobby.
+youth_classes:
+- group: 3-5 yr
+  room: Room 149
+  first: 'Laura Ross: The Bee Attitudes'
+  second: 'Lori Jackson: "Sensing" Jesus'
+  third: 'Beth Richard: God Made Me'
+- group: 6-8 yr
+  room: Room 234
+  first: 'Jane Delisio: Journeys of Paul'
+  second: 'Brett Hewitson: Bible Lessons Through Science Experiments'
+  third: 'Andrea Weir-Laverde: Trusting In God'
+- group: 9-10 yr
+  room: Room 236
+  first: 'Maeve Hughes: Friendship'
+  second: 'Karan Drahn: The Tabernacle'
+  third: 'Sue Johnson: What Is the Bible?'
+- group: 11-13 yr
+  room: Room 243
+  first: 'Lydia Panchyson: Wilderness Journey year 1'
+  second: 'Tracy Pettinger: Wilderness Journey year 2'
+  third: 'Chris Berg: Wilderness Journey year 40'
+- group: 14-16 yr
+  room: Room 369
+  first: 'Nathan Richard: Reading Early Genesis'
+  second: 'Kayla Pettinger: Contemporaries of David'
+  third: 'Beth Lansing: Revelation'
