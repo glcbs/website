@@ -2,8 +2,8 @@
 var D=JSON.parse(document.getElementById('hd').textContent),MIN=1967,MAX=D.max;
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function span(y){var m=String(y).match(/\d{4}/g)||[];var a=+m[0],b=+(m[1]||m[0]);return[a,b]}
-function eraOf(y){return y===1967?'found':y<=1988?'rock':y<=1992?'way':y<=1996?null:y<=2018?'lake':'man'}
-var START={found:1967,rock:1968,way:1989,lake:1997,man:2019};
+function eraOf(y){return y===1967?'found':y<=1988?'rock':y<=1992?'way':y<=2018?'lake':'man'}
+var START={found:1967,rock:1968,way:1989,lake:1993,man:2019};
 function rec(y){var ev=D.events.filter(function(e){var s=span(e.year);return y>=s[0]&&y<=s[1]}),t=D.teachers.filter(function(t){return +t.year===y})[0],
 cl=D.clippings.filter(function(c){return +c.id.slice(0,4)===y}),ph=D.photos.filter(function(p){return +p.year===y})[0];
 if(t&&((t.adult||[]).length))ev=ev.filter(function(e){return!/^(Theme verse|Adult classes)/.test(e.text)});

@@ -10,7 +10,7 @@ eras:
   span: 1989 to 1992
 - id: lake
   name: Lakeland
-  span: 1997 to 2018
+  span: 1993 to 2018
 - id: man
   name: Manchester
   span: 2019 to today
@@ -27,12 +27,12 @@ places:
   clip: 1968-05_first-school-program
 - era: way
   title: Wayland Academy, Beaver Dam, Wisconsin
-  years: 1989 to at least 1992
+  years: 1989 to 1992
   body: In 1989 the school announced, “As you can see, the Bible School has moved.” Beaver Dam was 160 miles northwest of Chicago. The campus was compact and proved small for 300 or more people. The Advocate lists Beaver Dam through 1992.
   clip: 1989-05_moved-to-wayland
 - era: lake
   title: Lakeland College, near Sheboygan, Wisconsin
-  years: 1990s to 2018
+  years: 1993 to 2018
   body: Ray Pratt searched library files and found Lakeland, a 140-acre country campus. A new generation grew up here, and attendance peaked at well over 400. By 2005 you could register at www.glcbs.org.
   clip: 1997-04_lakeland
 - era: man
@@ -176,14 +176,14 @@ events:
 - year: '1992'
   era: way
   where: Beaver Dam · June 20 to 27
-  text: The last year the Advocate places GLCBS at Beaver Dam.
+  text: The last school at Wayland Academy before the move to Lakeland.
   source: Advocate Feb. 1992
   clip: 1992-02_schedule-beaver-dam
 - year: 1993 to 1996
-  era: way
-  where: Location not recorded
-  text: No dates or campus found in the Advocate for these years. In July 1994 Aaron Johnson, grandson of founders Ray and Juanita Johnson, was received into fellowship at the GLCBS memorial service. The school’s own history gives 1991 for the move to Lakeland, and Lakeland’s campus newspaper counted 2017 as the 28th year there, so the school may already have been at Lakeland. Do you know where it met?
-  source: Advocate 1994 · archive p. 35503
+  era: lake
+  where: Lakeland College
+  text: The first years at Lakeland. The Advocate gives no dates for these summers, but classes from each of them survive on tape. In July 1994 Aaron Johnson, grandson of founders Ray and Juanita Johnson, was received into fellowship at the GLCBS memorial service.
+  source: GLCBS history · Advocate 1994, archive p. 35503
   clip: null
 - year: '1997'
   era: lake
