@@ -23,7 +23,7 @@ places:
 - era: rock
   title: Rockford College, Rockford, Illinois
   years: 1968 to 1988
-  body: The first school ran July 27 to August 3, 1968, with about 220 people. In 1970 it moved to the week of July 4, though through the 1980s it met in late June. Speakers from across North America and Britain taught here, Alfred Norris and Harry Whittaker among them, and by the 1980s 300 to 400 people came each summer.
+  body: The first school ran July 27 to August 3, 1968, with about 220 people. In 1970 it moved to the week of July 4, though through the 1980s it met in late June. Speakers from across North America and Britain taught here, among them Alfred Norris in 1979, 1984 and 1988 and Harry Whittaker in 1985, and by the 1980s 300 to 400 people came each summer.
   clip: 1968-05_first-school-program
 - era: way
   title: Wayland Academy, Beaver Dam, Wisconsin
@@ -701,7 +701,7 @@ teachers:
   - name: Randy Smith
     title: SMART Choices for Our Generation
 - year: 2005
-  verse: 'Psalm 103:11-13'
+  verse: Psalm 103:11-13
   adult:
   - name: Chris Furniss
     title: ''
@@ -738,15 +738,30 @@ teachers:
   verse: null
   adult:
   - name: Sam DiLiberto
-    title: ''
+    title: Contending for the Faith
   - name: John Launchbury
     title: ''
   - name: Stuart Moore
     title: ''
   - name: Shawn Moynihan
-    title: ''
+    title: Thou Art the Man
   - name: Bruce Parker
-    title: ''
+    title: Experience the Joy
+  young_adult: []
+- year: 2000
+  verse: null
+  source: From the tape catalog
+  adult:
+  - name: Alan Ghent
+    title: The Death of the Messiah
+  - name: Doug Davis
+    title: Echoes of the Priesthood
+  - name: Kyle Tucker
+    title: 'Another Gospel: Study of Judaizers'
+  - name: Randy Morrissette
+    title: Important Things the Bible Reveals
+  - name: Richard Harrison
+    title: 'Deuteronomy: Lessons for Every Age'
   young_adult: []
 - year: 1999
   verse: null
@@ -754,7 +769,7 @@ teachers:
   - name: Bill Farrar
     title: ''
   - name: Mark Drabenstott
-    title: ''
+    title: Children of the Father
   - name: Allan Walker
     title: ''
   - name: Ron Waye
@@ -770,21 +785,264 @@ teachers:
     title: ''
   - name: Shawn Moynihan
     title: ''
+- year: 1997
+  verse: null
+  source: From the tape catalog
+  adult:
+  - name: William Farrar
+    title: Consequence Of Doctrine Change; Jerusalem Question
+  - name: David Levin
+    title: Discipleship In Daily Living
+  - name: Todd Treadway
+    title: Foremost Of Sinners; Walk Humbly With Thy God
+  - name: Paul Zilmer
+    title: How Are They To Believe?
+  - name: Doug Davis
+    title: If God Is For Us...?; Promise Of His Coming
+  - name: Shawn Moynihan
+    title: Images Of Jesus
+  - name: Norman Zilmer
+    title: Philippians, The Epistle Of Joy
+  young_adult: []
+- year: 1996
+  verse: null
+  source: From the tape catalog
+  adult:
+  - name: Alfred Norris
+    title: 'I Believe: A Personal Confession of Faith; Jesus And His Disciples; The Way to Behave & Not to Behave'
+  - name: Arden Larsen
+    title: Mercy, Forgiveness & Blessing
+  - name: C. King
+    title: Egypt To Promised Land
+  - name: George Booker
+    title: ''
+  - name: J. Cooper
+    title: Christadelphia 101
+  - name: John Millay
+    title: Our Paradigms And Behavior; Vessels of Mercy
+  - name: L. Sage
+    title: The New Creation
+  - name: M. Hewitson
+    title: Thirst For Righteousness
+  - name: Steve Johnson
+    title: It's about Time
+  - name: Todd Smoke
+    title: Fret Not
+  young_adult: []
+- year: 1995
+  verse: null
+  source: From the tape catalog
+  adult:
+  - name: Allan Walker
+    title: Life Or Death-Your Choice
+  - name: D. Estey
+    title: The Kings Of Israel And Judah
+  - name: Don Elliott
+    title: The Epistle Of First John
+  - name: Doug Davis
+    title: The Journey
+  - name: Glen Zilmer
+    title: Signs Along The Road
+  - name: George Booker
+    title: 'God''s Wrath: Plague, Pestilence; Jesus'' Farewell Address'
+  - name: P. Zawadski
+    title: The Name Of The Creator
+  - name: Steve Johnson
+    title: 'Moses: Looking To The Reward'
+  - name: T. Nisbet
+    title: Eden & The Garden-A Viewpoint
+  - name: Tony Giordano
+    title: Standing On Holy Ground; Valley Of Achor-A Door Of Hope
+  young_adult: []
+- year: 1994
+  verse: null
+  source: From the tape catalog
+  adult:
+  - name: Roy Standeven
+    title: Joshua-I Will Be With You
+  - name: Ron Waye
+    title: True Religion - Study Of Isaiah
+  young_adult: []
+- year: 1993
+  verse: null
+  source: From the tape catalog
+  adult:
+  - name: Todd Treadway
+    title: A Unique Chapter (Is. 53)
+  - name: Bruce Parker
+    title: Christ-The Head
+  - name: S. Moore
+    title: Confronting The Challenge
+  - name: D. Swan
+    title: Hebrews For Christians; The World's Future
+  - name: Steve Johnson
+    title: I Want To Be There
+  - name: T. Johnson
+    title: In Times Past
+  - name: Don Elliott
+    title: People Of The Bible
+  - name: Herman Opitz
+    title: Providence - God In Our Lives
+  - name: J. Millay
+    title: The Last Trump
+  - name: Ned O’Kelley
+    title: What Constitutes A Real Jew
+  young_adult: []
+- year: 1992
+  verse: null
+  source: From the tape catalog
+  adult:
+  - name: Alan Ghent
+    title: Moses - Shepherd Of The Flock
+  - name: Bill Yake
+    title: Change Yourself, Change World
+  - name: David Lange
+    title: Elisha The Prophet
+  - name: David Levin
+    title: Members Of The Body Of Christ; Strategies For Living
+  - name: Norman Fadelle
+    title: Message To The Seven Churches
+  - name: Randy Morrissette
+    title: Acceptable Time Of The Lord; Corinthians
+  - name: Steve Johnson
+    title: Not Destined For Wrath
+  - name: Tony Giordano
+    title: Awake, Thou That Sleepest; Spiritual Warfare
+  young_adult: []
+- year: 1991
+  verse: null
+  source: From the tape catalog
+  adult:
+  - name: Allan Walker
+    title: Ezekiel
+  - name: George Booker
+    title: Heaven On Earth
+  - name: Herman Opitz
+    title: Imaging
+  - name: J. Cooper
+    title: Types Of Israel
+  - name: John Warner
+    title: First Principles; Judges
+  - name: Ken Moore
+    title: Teachings Of Jesus
+  - name: L. Sage
+    title: The Lost And Found
+  - name: Maurice Wubbels
+    title: How Shall We Prevail?
+  - name: Norman Fadelle
+    title: Partnership With God
+  - name: Norman Zilmer
+    title: Ephesians, A Summary Of Paul
+  - name: Russ Johnson
+    title: Rest Entered, His Works Ceased
+  - name: T. Johnson
+    title: Elijah The Prophet
+  young_adult: []
+- year: 1990
+  verse: null
+  source: From the tape catalog
+  adult:
+  - name: C. O'Connor
+    title: Why Me, Lord?
+  - name: David Levin
+    title: Not Good For Man To Be Alone
+  - name: Doug Davis
+    title: Outreach-Who Me?
+  - name: George Booker
+    title: Psalms, The Gospel In
+  - name: Herman Opitz
+    title: Ennobling The Mind
+  - name: Ken Wubbels
+    title: The Week That Was
+  - name: R. Sleeper
+    title: Zechariah, The Atonement Of
+  - name: T. Lange
+    title: Jesus Through Matthew's Eyes
+  - name: Tony Giordano
+    title: Chariots Of Fire; Triumph Over Tyranny
+  young_adult: []
+- year: 1989
+  verse: null
+  source: From the tape catalog
+  adult:
+  - name: A. Wubbels
+    title: Christ Has Set Us Free
+  - name: Bill Yake
+    title: Preaching, Outreach
+  - name: David Levin
+    title: Think Right, Do Right
+  - name: Glen Zilmer
+    title: Rising From Discouragement
+  - name: Ian Finlay
+    title: Mt. Zion, Catalyst To Gog
+  - name: James Addy
+    title: Forgetting What Lies Behind
+  - name: James Horton
+    title: Through Much Tribulation
+  - name: L. Sage
+    title: Signs Of Messiah
+  - name: Russ Brierly
+    title: Praise God Through Music
+  - name: Russ Johnson
+    title: Help Our Unbelief
+  - name: S. Moore
+    title: The Way Of Life
+  young_adult: []
+- year: 1988
+  verse: null
+  source: From the tape catalog
+  adult:
+  - name: Alfred Norris
+    title: State Of Grace
+  - name: Glen Zilmer
+    title: To Hallow His Name
+  - name: Herman Opitz
+    title: What's The Use?
+  - name: L. Sage
+    title: The Fig Tree
+  - name: Maurice Wubbels
+    title: Isaiah, Themes From
+  - name: Norman Fadelle
+    title: Truth Invites Investigation
+  - name: Paul Zilmer
+    title: At The Feet Of Jesus
+  - name: R. Kniffen
+    title: Commit Thy Ways To God
+  - name: T. Johnson
+    title: What Jesus Demands
+  - name: T. Nisbet
+    title: Shepherds And Flocks
+  young_adult: []
+- year: 1987
+  verse: null
+  source: From the tape catalog
+  adult:
+  - name: Herbert Zilmer
+    title: God's Ways Dealing With Man
+  - name: Ken Wubbels
+    title: Into All The World
+  - name: L. Sage
+    title: The Preeminence Of Christ
+  - name: Bruce Parker
+    title: The Resurrection Of Jesus
+  - name: Glen Zilmer
+    title: Three Little Words
+  young_adult: []
 - year: 1986
   verse: null
   adult:
   - name: Tim Feagan
     title: The Bible Student’s Toolbox
   - name: David P. Levin
-    title: 'Legalism & Faith'
+    title: Legalism & Faith
   - name: Jim Millay
-    title: 'Where is the Promise?'
+    title: Where is the Promise?
   - name: Ned O’Kelley
-    title: 'Survival of the Truth & Providence'
+    title: Survival of the Truth & Providence
   - name: Herman Opitz
     title: All Things Work Together for Good
   - name: Ted Sleeper
-    title: 'What Does the Lord thy God Require of Thee?'
+    title: What Does the Lord thy God Require of Thee?
   - name: Todd Treadway
     title: Return from Exile
   young_adult: []
@@ -794,29 +1052,50 @@ teachers:
   - name: Leonard Williams
     title: ''
   - name: Jay Johnson
-    title: ''
+    title: Rivers Of Water
   - name: Don Elliott
-    title: ''
+    title: Galatians
   - name: Glen Johnson
     title: ''
   - name: Tony Giordano
-    title: ''
+    title: Wonderful Works Of God
+  young_adult: []
+- year: 1984
+  verse: null
+  source: From the tape catalog
+  adult:
+  - name: Alfred Norris
+    title: Acts - Living Situations In; Ten Commandments-20th Century
+  - name: Bruce Parker
+    title: Finding Faith
+  - name: David Levin
+    title: The Judges Of Israel
+  - name: Glen Zilmer
+    title: Suffering Servant, Beloved Son
+  - name: Jay Johnson
+    title: Joseph In Egypt
+  - name: L. Sage
+    title: The Atonement
+  - name: Maurice Wubbels
+    title: Israel, The Phenomenon Of
+  - name: Norman Sweeny
+    title: Scriptural Truth In Relations
   young_adult: []
 - year: 1983
   verse: null
   adult:
   - name: Glen Zilmer
-    title: ''
+    title: Discipline And Commitment
   - name: Lyman Miner
-    title: ''
+    title: Paul, Life And Travels Of
   - name: Les Sage
-    title: ''
+    title: Sons Of Keturah
   - name: Norm Sweeny
     title: ''
   - name: Ted Farrar
-    title: ''
+    title: Prophecy, Elements Of Sacred
   - name: Leonard Williams
-    title: ''
+    title: Eyewitnesses Of His Majesty; Providence, The Other Side
   - name: Clay McKee
     title: ''
   young_adult: []
@@ -826,17 +1105,17 @@ teachers:
   - name: John Peake
     title: ''
   - name: Maurice Wubbels
-    title: ''
+    title: Ezekiel
   - name: Clay McKee
     title: ''
   - name: David Lange
-    title: ''
+    title: Timothy, First Letter To
   - name: David Levin
-    title: ''
+    title: Studies In Matthew
   - name: Tom Hawksworth
-    title: ''
+    title: Thirty Years With The Faith
   - name: Norm Fadelle
-    title: ''
+    title: Bible Overviews; Brute Facts - Gut Issues
   young_adult: []
 - year: 1981
   verse: null
@@ -844,15 +1123,15 @@ teachers:
   - name: John Peake
     title: ''
   - name: Allan Walker
-    title: ''
+    title: James
   - name: John Warner
-    title: ''
+    title: Isaiah, Messianic Psalms Of; Words Of Comfort
   - name: Tim Feagan
     title: ''
   - name: Paul Zilmer
     title: ''
   - name: Gardner Howes
-    title: ''
+    title: The Shepherd And The Sheep
   young_adult: []
 - year: 1980
   verse: null
@@ -860,21 +1139,105 @@ teachers:
   - name: Tom Keene
     title: ''
   - name: William H. Farrar
-    title: ''
+    title: Demons, Holy Spirit & Voodoo; Reliability Of Genesis; Validity Of Prophecy
   - name: Leonard Williams
     title: ''
   - name: Ken Wubbels
-    title: ''
+    title: Joshua, Studies In
   - name: Louis Sage
-    title: ''
+    title: Seeking & Searching For God; The Holy Spirit
   - name: Blair Smith
     title: ''
+  young_adult: []
+- year: 1979
+  verse: null
+  source: From the tape catalog
+  adult:
+  - name: Leonard Williams
+    title: Corinthians 1st 10, 6 Lessons
+  - name: L. Sage
+    title: Day Of The Lord
+  - name: Herbert Zilmer
+    title: Elijah-1 Against 450
+  - name: Maurice Wubbels
+    title: Jerusalem In Midst Of Earth; Jerusalem Vs. Jerusalem
+  - name: Alfred Norris
+    title: Jesus Christ, The Person Of
+  - name: Russ Johnson
+    title: Nothing Wavering
+  - name: Ken Wubbels
+    title: Peter, Conversion Of Disciple
+  young_adult: []
+- year: 1978
+  verse: null
+  source: From the tape catalog
+  adult:
+  - name: Allan Walker
+    title: Acceptable Attitudes
+  - name: E. Lindeblad
+    title: The Spirit Of Yahweh
+  - name: Herbert Zilmer
+    title: Rich Man And Lazarus
+  - name: Leonard Williams
+    title: Daniel, Studies In The Book
+  - name: Maurice Wubbels
+    title: Generations Of Heaven, Earth
+  - name: Norman Fadelle
+    title: Antichrist Or Messiah
+  young_adult: []
+- year: 1977
+  verse: null
+  source: From the tape catalog
+  adult:
+  - name: Carol Leichliter
+    title: History Of The Jews
+  - name: David Levin
+    title: 'Abraham: Life, Faith, Promise; Belief In God'
+  - name: Don Elliott
+    title: Controversy Of Zion
+  - name: E. Lindeblad
+    title: Power Of Yahweh Vs. Man Power
+  - name: Glen Zilmer
+    title: You Must Be Born Again
+  - name: J. Hjelm
+    title: Fear And Faith
+  - name: L. Sage
+    title: Faith
+  - name: Norman Fadelle
+    title: Personal Witnessing
+  - name: Norman Sweeny
+    title: Living the Truth
+  - name: Norman Zilmer
+    title: Jeremiah, Lessons From Him
+  - name: Paul Zilmer
+    title: Are We Comfortable In World?
+  - name: R. Ellam
+    title: 'Christ''s Life & Israel''s Destiny; Crucifixion: Historical Setting'
+  young_adult: []
+- year: 1976
+  verse: null
+  source: From the tape catalog
+  adult:
+  - name: Ron Joyce
+    title: Almost A Christian
+  - name: S. Manson
+    title: Colossians, Paul's Letter To
+  - name: Ken Moore
+    title: Consider The Lilies; Help For Everyday Life
+  - name: Maurice Wubbels
+    title: Jesus On Mt. Of Olives; Look Up, Lift Up Your Heads
+  - name: Norman Fadelle
+    title: Now For The Good News
+  - name: Tony Giordano
+    title: The Miracle Of Life; The Work Of An Evangelist
+  - name: David Levin
+    title: Two Nations
   young_adult: []
 - year: 1975
   verse: null
   adult:
   - name: Norman Fadelle
-    title: ''
+    title: Training In Godliness
   - name: Edward Farrar
     title: ''
   - name: Herman Opitz
@@ -882,7 +1245,7 @@ teachers:
   - name: John S. Peake
     title: ''
   - name: Duane Sankey
-    title: ''
+    title: Logos Of Life To All Generations
   - name: Allen M. Walker
     title: ''
   - name: Ross Murray
@@ -891,6 +1254,59 @@ teachers:
     title: Senior High class
   - name: Florence Tucker
     title: Senior High class
+  young_adult: []
+- year: 1974
+  verse: null
+  source: From the tape catalog
+  adult:
+  - name: Herman Opitz
+    title: Bible, God's Plan For Life
+  - name: H. Truestedt
+    title: Journey To Our Home
+  - name: Herbert Zilmer
+    title: Thine Is The Kingdom
+  - name: Ian Finlay
+    title: Spiritual Perception
+  - name: Maurice Wubbels
+    title: Plagues Of Egypt & Revelation
+  - name: Ron McPhee
+    title: Peace
+  - name: Ron Waye
+    title: Patient Waiting For Christ
+  - name: Russ Johnson
+    title: Time, Dimension Of Immortality
+  young_adult: []
+- year: 1973
+  verse: null
+  source: From the tape catalog
+  adult:
+  - name: G. Nicholson
+    title: Hearing And Adhering
+  - name: Glen Zilmer
+    title: Living - Daily Activity
+  - name: J. Hjelm
+    title: Principles Of Faith In Action
+  - name: Maurice Wubbels
+    title: Mahanaim; Song Of Moses & The Lamb
+  - name: Norman Fadelle
+    title: Missionary Efforts
+  - name: Tom Keene
+    title: Faith, Hope, And Charity
+  - name: W. Tanner
+    title: House Of Prayer For All People
+  young_adult: []
+- year: 1972
+  verse: null
+  source: From the tape catalog
+  adult:
+  - name: J. Hjelm
+    title: The New Morality
+  - name: James Horton
+    title: Archeology Supports The Bible; James, Studies From
+  - name: N. Kuhlmeyer
+    title: Continue Ye In My Word
+  - name: W. Tanner
+    title: Development Of The Word
   young_adult: []
 - year: 1970
   verse: null
@@ -907,7 +1323,7 @@ teachers:
     title: ''
   young_adult: []
 - year: 1969
-  verse: '2 Peter 1:10'
+  verse: 2 Peter 1:10
   adult:
   - name: Al Royle
     title: ''
@@ -930,7 +1346,7 @@ teachers:
   - name: Maurice Wubbels
     title: Ecclesial Problems
   - name: Ian Finlay
-    title: 'The Spirit''s Message to the Churches and Are We Ready to Meet Jesus?'
+    title: The Spirit's Message to the Churches and Are We Ready to Meet Jesus?
   young_adult: []
 clippings:
 - id: 1968-01_new-bible-school
@@ -1031,6 +1447,7 @@ facts:
 - In the 1970s you could order tapes of GLCBS classes by mail from the Chicago Ecclesia.
 - C. L. Treadway, who moved the motion to found the school, died less than two months after the first one.
 - 'The 1989 announcement began: “As you can see, the Bible School has moved.”'
+- Classes from 30 summers between 1968 and 2001 are listed in the tape catalog at The Christadelphian Archive.
 - By 2001 you could email your registration, and by 2005 register at www.glcbs.org.
 - The 2005 class leaders came from England, Arkansas, Virginia, Ontario and California.
 - On the last day of the first school in 1968, the Rockford Register-Republic ran a story headed “Christadelphians Await Immortality on this Planet.”
@@ -1078,3 +1495,5 @@ sources:
   ref: archive pp. 36322, 37045, 37723, 39098, 39099, 41085
 - text: 'The Lakeland Mirror, July 8, 2017: “Christadelphians take campus,” on the 50th anniversary week.'
   ref: lakelandmirror.com
+- text: 'The Christadelphian Archive catalog of WCF Tape Library recordings: classes recorded at GLCBS, 1968 to 2001.'
+  ref: thechristadelphianarchive.org

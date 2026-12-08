@@ -223,6 +223,7 @@ content:
         fields:
           - {name: year, label: Year, type: number}
           - {name: verse, label: Theme verse, type: string}
+          - {name: source, label: 'Source note (leave empty unless the list comes from the tape catalog)', type: string}
           - name: adult
             label: Adult classes
             type: object
