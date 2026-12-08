@@ -212,6 +212,7 @@ figure.hl{outline:4px solid var(--accent);outline-offset:3px}.ph figcaption smal
 .mf .ch.ok{margin-top:0;padding:14px 16px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}.mf .ch.ok label{font-weight:600;color:var(--heading)}
 .mf[hidden],.mf [hidden]{display:none!important}
 .mf-msg{margin:0;font-size:15px;min-height:1.4em;color:var(--heading);font-weight:600}.mf-msg:empty{display:none}.mf button[disabled]{opacity:.6;cursor:default}.sl{display:block;margin-top:4px;font-size:15px}
+.ask{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px;margin-top:32px;padding:18px 22px;border:1.5px solid var(--line);border-radius:12px;background:var(--card)}.ask p{margin:0;flex:1 1 320px;font-size:16px;color:var(--text)}.ask b{color:var(--heading)}.ask .b{margin:0;flex:none}.teal .ask{background:transparent;border-color:var(--band-line)}.teal .ask p{color:var(--on-dark)}.teal .ask b{color:#fff}.days a.go{background:var(--heading);color:var(--bg)}
 .tm{margin:28px 0 0;text-align:center}.tm .b{margin:0}
 .tr .uf{margin-bottom:10px!important}.tr .tx{grid-column:2/-1;margin:0;align-self:center;color:var(--on-dark)}
 @media(max-width:700px){.tr>li{grid-template-columns:1fr;gap:14px}.tr .tx{grid-column:1}}

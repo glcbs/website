@@ -23,7 +23,7 @@ h+='<div class="yx-h"><h3>'+cur+': '+esc(where)+'</h3><p>'+(cur===MAX?'The 60th 
 h+='<div class="yx-m">';
 if(r.ev.length)h+=r.ev.map(function(e){return'<div class="yx-e"><b>'+esc(e.where)+'</b><p>'+esc(e.text)+'</p>'+(e.source?'<small>Source: '+esc(e.source)+'</small>':'')+'</div>'}).join('');
 if(r.t){h+='<div class="yx-e"><b>Teachers and classes'+(r.t.verse?' <span>Theme verse: '+esc(r.t.verse)+'</span>':'')+'</b>'+(r.t.note?'<p>'+esc(r.t.note)+'</p>':'')+((r.t.adult||[]).length?people(r.t.adult):'')+((r.t.young_adult||[]).length?'<p class="uf" style="margin-top:12px">Young Adult classes</p>'+people(r.t.young_adult):'')+'</div>'}
-if(!r.ev.length&&!r.t)h+='<div class="yx-e"><b>Nothing on record yet</b><p>We do not have notes for '+cur+'. If you were there, we would love to hear who taught and what you remember.</p><a class="b bd" href="#questions">Share what you remember</a></div>';
+h+=(!r.ev.length&&!r.t)?'<div class="yx-e"><b>Nothing on record yet</b><p>We do not have notes for '+cur+'. If you were there, we would love to hear who taught and what you remember.</p><a class="b bd" href="#questions">Share what you remember</a></div>':'<div class="yx-e yx-a"><p>Were you at GLCBS in '+cur+'? <a href="#questions">Share a memory or a photo from that summer.</a></p></div>';
 var lk=[];if(r.page)lk.push('<a class="b bo" href="/archive/glcbs-'+cur+'/">GLCBS '+cur+' page</a>');if(r.rec)lk.push('<a class="b bo" href="/archive/recordings/#y'+cur+'">Recordings</a>');
 if(lk.length)h+='<div class="br">'+lk.join('')+'</div>';
 h+='</div><div class="yx-s">';
