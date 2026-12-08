@@ -43,7 +43,7 @@ var q=+new URLSearchParams(location.search).get('year');show(q>=MIN&&q<=MAX?q:19
 /* did you know */
 var dy=document.getElementById('dyk');if(dy&&D.facts.length){var i=0;document.getElementById('dyk-l').hidden=true;dy.hidden=false;document.getElementById('dyk-b').hidden=false;dy.textContent=D.facts[0];document.getElementById('dyk-n').onclick=function(){i=(i+1)%D.facts.length;dy.textContent=D.facts[i]}}
 /* teacher finder */
-var tq=document.getElementById('tq');if(tq){var cards=[].slice.call(document.querySelectorAll('#tq-l>.c')),n=document.getElementById('tq-n');tq.addEventListener('input',function(){var ws=tq.value.trim().toLowerCase().split(/\s+/).filter(Boolean),c=0;cards.forEach(function(d){var x=d.textContent.toLowerCase(),ok=ws.every(function(w){return x.indexOf(w)>-1});d.hidden=!ok;if(ok)c++});n.textContent=ws.length?(c?c+(c===1?' year matches':' years match'):'No teacher or class matches that. Try a last name.'):''})}
+var tq=document.getElementById('tq');if(tq){var cards=[].slice.call(document.querySelectorAll('#tq-l>li')),n=document.getElementById('tq-n');tq.addEventListener('input',function(){var ws=tq.value.trim().toLowerCase().split(/\s+/).filter(Boolean),c=0;cards.forEach(function(d){var x=d.textContent.toLowerCase(),ok=ws.every(function(w){return x.indexOf(w)>-1});d.hidden=!ok;if(ok)c++});n.textContent=ws.length?(c?c+(c===1?' year matches':' years match'):'No teacher or class matches that. Try a last name.'):''})}
 /* open a notice linked by #clip-id */
 function hash(){if(location.hash.indexOf('#clip-')===0){var f=document.getElementById(location.hash.slice(1));if(f){f.classList.add('hl');setTimeout(function(){f.classList.remove('hl')},2500)}}}
 window.addEventListener('hashchange',hash);hash();
