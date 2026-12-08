@@ -5,6 +5,7 @@ title: What to Bring
 heading: What to bring and more
 lead: "Check-in times, a packing list and what to leave at home."
 hero: a
+header: green
 cta: true
 ---
 <section class="wh"><div class="w"><div class="hd"><h2>Arrival at a glance</h2></div><div class="g3">{% for a in bring.arrival %}<div class="c"{% if loop.last %} style="border-top:5px solid var(--accent)"{% endif %}><h3>{{ a.title }}</h3><p><b>{{ a.main }}</b></p><p style="margin-top:6px">{{ a.text }}</p></div>{% endfor %}</div></div></section>

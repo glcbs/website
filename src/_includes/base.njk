@@ -35,7 +35,7 @@
 </ul>
 </div></div>
 <main id="main">
-{% if heading %}<header class="hero hero-{{ hero or 'a' }}"><div class="w"><h1>{{ heading }}</h1>{% if lead %}<p class="l">{{ lead }}</p>{% endif %}</div></header>{% endif %}
+{% if heading %}<header class="hero hero-{{ hero or 'a' }}{% if header_clips %} hero-clips{% endif %}"{% if header and headerPhotos[header] %} style="--hero:url({{ headerPhotos[header] }})"{% endif %}>{% if header_clips %}<div class="hc" aria-hidden="true">{% for c in header_clips %}<img src="/assets/img/history/{{ c }}.webp" alt="">{% endfor %}</div>{% endif %}<div class="w"><h1>{{ heading }}</h1>{% if lead %}<p class="l">{{ lead }}</p>{% endif %}</div></header>{% endif %}
 {{ content | safe }}
 {% if cta %}<section class="cta"><div class="w r"><div style="flex:1 1 420px"><h2>Registration opens soon</h2><p>Join the newsletter and we will email you the day registration opens.</p></div><div class="br"><a class="b bs" target="_blank" rel="noopener" href="{{ site.newsletter_url }}">Get registration updates</a><a class="b bg" href="/contact/">Contact the committee</a></div></div></section>{% endif %}
 </main>
