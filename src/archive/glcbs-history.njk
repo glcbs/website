@@ -45,4 +45,4 @@ cta: true
 <section class="wh"><div class="w"><div class="hd"><h2>Sources</h2></div><ul class="ck p">{% for s in history.sources %}<li>{{ s.text }}{% if s.ref %} <span style="color:var(--muted2)">({{ s.ref }})</span>{% endif %}</li>{% endfor %}</ul><p class="p" style="margin-top:18px;font-size:15px;color:var(--muted2)">Notices reproduced from the <em>Christadelphian Advocate</em> digital archive, 1885 to 2025. Early history from the GLCBS history kept by the school.</p></div></section>
 
 {% set yp = [] %}{% for y in years %}{% set yp = (yp.push(y.year), yp) %}{% endfor %}{% set rp = [] %}{% for y in recordings %}{% if y.recordings_url %}{% set rp = (rp.push(y.year), rp) %}{% endif %}{% endfor %}<script type="application/json" id="hd">{{ {"events": history.events, "teachers": history.teachers, "clippings": history.clippings, "places": history.places, "facts": history.facts, "photos": photos, "pages": yp, "recs": rp, "max": site.event.year, "form": site.memories_form_url} | json | safe }}</script>
-<script src="/assets/history.js" defer></script>
+<script src="/assets/history.js?v={{ build.stamp }}" defer></script>
