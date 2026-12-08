@@ -21,7 +21,7 @@ Committee members edit the site at app.pagescms.org. The forms there are defined
 
 - `npm install`, then `npm start` to preview or `npm run build` to build into `_site`.
 - Built with Eleventy. Pages are `src/*.njk` and `src/archive/*.njk`. The shared header, footer and `<head>` are in `src/_includes/base.njk`. Styles are in `src/assets/site.css`.
-- Netlify builds and publishes on every push to `main` once the repository is linked.
+- Netlify builds and publishes on every push to `main` (repository: github.com/glcbs/website).
 
 ## Photos from Manchester University
 
