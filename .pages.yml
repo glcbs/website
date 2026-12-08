@@ -182,3 +182,60 @@ content:
           - {name: first, label: 1st period, type: string}
           - {name: second, label: 2nd period, type: string}
           - {name: third, label: 3rd period, type: string}
+  - name: history
+    label: History
+    type: file
+    path: src/_data/history.yml
+    fields:
+      - name: places
+        label: Places
+        type: object
+        list: true
+        fields:
+          - {name: era, label: Era ID, type: string}
+          - {name: title, label: Place, type: string}
+          - {name: years, label: Years, type: string}
+          - {name: body, label: Story, type: text}
+          - {name: clip, label: Notice ID (optional), type: string}
+      - name: events
+        label: Timeline entries
+        type: object
+        list: true
+        fields:
+          - {name: year, label: Year, type: string}
+          - {name: era, label: Era, type: select, options: {values: [found, rock, way, lake, man]}}
+          - {name: where, label: Place and dates, type: string}
+          - {name: text, label: What happened, type: text}
+          - {name: source, label: Source, type: string}
+          - {name: clip, label: Notice ID (optional), type: string}
+      - name: teachers
+        label: Teachers by year
+        type: object
+        list: true
+        fields:
+          - {name: year, label: Year, type: number}
+          - {name: verse, label: Theme verse, type: string}
+          - name: adult
+            label: Adult classes
+            type: object
+            list: true
+            fields:
+              - {name: name, label: Teacher, type: string}
+              - {name: title, label: Class title, type: string}
+          - name: young_adult
+            label: Young Adult classes
+            type: object
+            list: true
+            fields:
+              - {name: name, label: Teacher, type: string}
+              - {name: title, label: Class title, type: string}
+      - {name: facts, label: Did you know facts, type: text, list: true}
+      - {name: founders, label: Founders, type: string, list: true}
+      - {name: committee, label: First committee, type: string, list: true}
+      - name: sources
+        label: Sources
+        type: object
+        list: true
+        fields:
+          - {name: text, label: Source, type: text}
+          - {name: ref, label: Reference, type: string}

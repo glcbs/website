@@ -1,0 +1,818 @@
+eras:
+- id: found
+  name: Founding
+  span: '1967'
+- id: rock
+  name: Rockford
+  span: 1968 to 1988
+- id: way
+  name: Wayland
+  span: 1989 to 1992
+- id: lake
+  name: Lakeland
+  span: 1997 to 2018
+- id: man
+  name: Manchester
+  span: 2019 to today
+places:
+- era: found
+  title: Crystal Lake, Illinois
+  years: August 20, 1967
+  body: Twenty-two brothers and sisters from the Rockford, Crystal Lake and Chicago ecclesias met in the home of Bro. Ralph Kirwin and voted to start a Midwest Bible school the next summer.
+  clip: 1968-01_new-bible-school
+- era: rock
+  title: Rockford College, Rockford, Illinois
+  years: 1968 to 1988
+  body: The first school ran July 27 to August 3, 1968, with about 220 people. In 1970 it moved to the week of July 4, though through the 1980s it met in late June. Speakers from across North America and Britain taught here, and by the 1980s 300 to 400 people came each summer.
+  clip: 1968-05_first-school-program
+- era: way
+  title: Wayland Academy, Beaver Dam, Wisconsin
+  years: 1989 to at least 1992
+  body: In 1989 the school announced, “As you can see, the Bible School has moved.” Beaver Dam was 160 miles northwest of Chicago. The campus was compact and proved small for 300 or more people. The Advocate lists Beaver Dam through 1992.
+  clip: 1989-05_moved-to-wayland
+- era: lake
+  title: Lakeland College, near Sheboygan, Wisconsin
+  years: 1990s to 2018
+  body: Ray Pratt searched library files and found Lakeland, a 140-acre country campus. A new generation grew up here, and attendance peaked at well over 400. By 2005 you could register at www.glcbs.org.
+  clip: 1997-04_lakeland
+- era: man
+  title: Manchester University, North Manchester, Indiana
+  years: 2019 to today
+  body: Another Bible school passed along the lead. Manchester is larger, more central for travelers from Canada and the East Coast, and air conditioned. The 2020 and 2021 schools were cancelled, GLCBS returned in 2022, and the 60th anniversary falls at GLCBS 2027, July 3 to 10.
+  clip: null
+events:
+- year: '1967'
+  era: found
+  where: Crystal Lake, Illinois
+  text: 'August 20: the founding meeting votes “that we establish a Christadelphian Midwest Bible School.” The first committee: Cecil Treadway, Ralph Kirwin, Herbert Zilmer, Glen Johnson and Ray Johnson.'
+  source: GLCBS history
+  clip: null
+- year: '1968'
+  era: rock
+  where: Rockford College · July 27 to August 3
+  text: The Advocate announces “a new Bible School” to be known as the Great Lakes Christadelphian Bible School. Ralph Kirwin arranged senior classes by Blair Smith, Anthony Giordano, Maurice Wubbels and Ian Finlay, with junior classes arranged by Glen Johnson. Adults $50, ages 3 to 14 $29, under 3 $7. About 220 came.
+  source: Advocate 1968, pp. 18 and 113
+  clip: 1968-05_first-school-program
+- year: '1968'
+  era: rock
+  where: Chicago
+  text: 'September 25: C. L. Treadway, who moved the founding motion, falls asleep at 63.'
+  source: Advocate 1968, p. 257
+  clip: 1968-12_cl-treadway
+- year: '1969'
+  era: rock
+  where: Rockford College · July 26 to August 2
+  text: 'The “second annual” school takes 2 Peter 1:10 as its theme. Senior teachers: Al Royle, Ian Finlay, Maurice Wubbels, Norman Zilmer and Ralph Kirwin. Rates stay the same as 1968.'
+  source: Advocate 1969, p. 63 and archive p. 27176
+  clip: 1969-03_second-annual
+- year: '1970'
+  era: rock
+  where: Rockford College · July 4 to 11
+  text: 'The school moves to the week of July 4. Teachers: Alex Kay, Ralph Kirwin, Carol Leichliter, Alan Smith and Norman Zilmer. Baby-sitters are provided during classes so young couples can attend.'
+  source: Advocate 1970, p. 148
+  clip: 1970-06_july-fourth-week
+- year: '1973'
+  era: rock
+  where: Rockford
+  text: A student from Kansas is examined for baptism “at the Rockford Bible School.”
+  source: Advocate 1973 · archive p. 28531
+  clip: null
+- year: '1974'
+  era: rock
+  where: Rockford
+  text: Bill Midgett of Norfolk, Virginia, is baptized at the Great Lakes Bible School in July.
+  source: Advocate 1974 · archive p. 28894
+  clip: null
+- year: '1975'
+  era: rock
+  where: Rockford College · June 28 to July 5
+  text: 'Senior teachers: Norman Fadelle, Edward Farrar, Herman Opitz, John S. Peake, Duane Sankey and Allen M. Walker. Tuition donations run from free for toddlers to $90 for adults, with free baby-sitting for children under 2.'
+  source: Advocate 1975, p. 136
+  clip: 1975-04_rockford-1975
+- year: '1975'
+  era: rock
+  where: Crystal Lake
+  text: Ralph Kirwin, host of the founding meeting, dies. Tributes appear in the Advocate early in 1976.
+  source: Advocate 1976, p. 19
+  clip: 1976-01_ralph-kirwin
+- year: '1981'
+  era: rock
+  where: Rockford College · June 27 to July 4
+  text: 'Senior teachers: John Peake, Allan Walker, John Warner, Tim Feagan, Paul Zilmer and Gardner Howes. Registrar: Sherry Johnson.'
+  source: Advocate 1981 · archive p. 31062
+  clip: 1981-05_rockford-1981
+- year: '1983'
+  era: rock
+  where: Rockford College · June 25 to July 2
+  text: Paul Pertle arranged senior classes by Glen Zilmer, Lyman Miner, Les Sage, Norm Sweeny, Ted Farrar, Leonard Williams and Clay McKee.
+  source: Advocate 1983 · archive p. 31583
+  clip: null
+- year: '1984'
+  era: rock
+  where: Rockford College · June 23 to 30
+  text: Registration through Sherry Johnson of Rockford.
+  source: Advocate 1984 · archive p. 31965
+  clip: null
+- year: '1985'
+  era: rock
+  where: Rockford College · June 22 to 29
+  text: 'Adult teachers: Leonard Williams, Jay Johnson, Don Elliott, Glen Johnson and Tony Giordano.'
+  source: Advocate 1985, p. 52
+  clip: null
+- year: '1987'
+  era: rock
+  where: Rockford · June 20 to 27
+  text: Listed in the Advocate’s Schedule of Events alongside the Arkansas, Kentucky, New Mexico, Texas and West Coast schools.
+  source: Advocate March 1987
+  clip: null
+- year: '1988'
+  era: rock
+  where: Rockford · June 19 to 26
+  text: The last school at Rockford College.
+  source: Advocate 1988, p. 70
+  clip: null
+- year: '1989'
+  era: way
+  where: Wayland Academy, Beaver Dam · June 17 to 24
+  text: “As you can see, the Bible School has moved.” Rates stay the same as 1988. The day after the school, a visiting brother from GLCBS gives the exhortation at the Chicago Ecclesia’s last Sunday in its Narragansett Avenue hall.
+  source: Advocate May and Sept. 1989
+  clip: 1989-05_moved-to-wayland
+- year: '1990'
+  era: way
+  where: Wayland Academy, Beaver Dam · June 16 to 23
+  text: 'Contact: Sis. Marcia Stull, Carol Stream, Illinois.'
+  source: Advocate April 1990, p. 98
+  clip: null
+- year: '1991'
+  era: way
+  where: Beaver Dam · June 15 to 22
+  text: Still listed at Beaver Dam in the Schedule of Events.
+  source: Advocate 1991 · archive p. 34354
+  clip: null
+- year: '1992'
+  era: way
+  where: Beaver Dam · June 20 to 27
+  text: The last year the Advocate places GLCBS at Beaver Dam.
+  source: Advocate Feb. 1992
+  clip: 1992-02_schedule-beaver-dam
+- year: 1993 to 1996
+  era: way
+  where: Location not recorded
+  text: No dates or campus found in the Advocate for these years. In July 1994 Aaron Johnson, grandson of founders Ray and Juanita Johnson, was received into fellowship at the GLCBS memorial service. Do you know where the school met?
+  source: Advocate 1994 · archive p. 35503
+  clip: null
+- year: '1997'
+  era: lake
+  where: Lakeland College · June 28 to July 5
+  text: 'A 140-acre country campus for up to 300 people, with four senior classes, two young adult classes and a youth program. Contact: Sis. Tara Kaiser.'
+  source: Advocate April 1997, p. 96
+  clip: 1997-04_lakeland
+- year: '1999'
+  era: lake
+  where: Lakeland College · July 3 to 10
+  text: 'Senior teachers: Bill Farrar, Mark Drabenstott, Allan Walker, Ron Waye, Ken Wubbels and Paul Zilmer. Young adult teachers: Mike Bull, Trent Johnson and Shawn Moynihan.'
+  source: Advocate May 1999, p. 120
+  clip: 1999-05_glcbs-lakeland
+- year: '2001'
+  era: lake
+  where: Lakeland College · June 30 to July 7
+  text: 'Senior teachers: Sam DiLiberto, John Launchbury, Stuart Moore, Shawn Moynihan and Bruce Parker. Registration could now be emailed.'
+  source: Advocate April 2001, p. 96
+  clip: 2001-04_lakeland-2001
+- year: '2003'
+  era: lake
+  where: Lakeland College
+  text: 'Theme verse: Ps. 119:14-16. Adult classes: Duncan Heaster, John Bilello, Ralph Diliberto, Paul Zilmer. Young adult classes: Anthony Green, Hannah Fadelle and Jessica Parker, Duncan Heaster, John Bilello.'
+  source: GLCBS records
+  clip: null
+- year: '2005'
+  era: lake
+  where: Lakeland College · July 2 to 9
+  text: 'Theme: Psalm 103:11 to 13. Class leaders came from Redditch (England), Bentonville, Fredericksburg, Guelph and Belmont, California. Lakeland could now house 400, and registration moved to www.glcbs.org.'
+  source: Advocate 2005, p. 76
+  clip: 2005-03_glcbs-org
+- year: '2007'
+  era: lake
+  where: Lakeland College
+  text: 'Theme verse: Ps. 28:7. Adult classes: John Downer, Joe Fordham, Jonathan Midgett. Young adult classes: Chris Wubbels, Gary McElmurry, Rachel Murray, Jared Johnson, Randy Smith.'
+  source: GLCBS records
+  clip: null
+- year: '2008'
+  era: lake
+  where: Lakeland College
+  text: 'Theme verse: Hos. 10:12. Adult classes: Devon Walker, Bruce Parker, Jeff Gelineau, Steven Cox, Norm and Deb Fadelle. Young adult classes: Steve Johnson, Michael Hindmarsh, Devon Walker.'
+  source: GLCBS records
+  clip: null
+- year: '2009'
+  era: lake
+  where: Lakeland College
+  text: 'Theme verse: Ps. 1:1-2. Adult classes: Wilf Alleyne, Jared Johnson, Don Davies, Russ Brierly, Doug Davis. Young adult classes: Matt Parker, Dyron Hamlin, Wilf Alleyne.'
+  source: GLCBS records
+  clip: null
+- year: '2010'
+  era: lake
+  where: Lakeland College
+  text: 'July 8: two young people from the St. Paul Ecclesia are baptized at the school.'
+  source: Advocate Sept. 2010, p. 273
+  clip: 2010-09_baptisms-at-glcbs
+- year: '2010'
+  era: lake
+  where: Lakeland College
+  text: 'Theme verse: Phil. 4:8. Adult classes: John Hadfield, Scott Tennant, Ron Waye, Bill Farrar, Mark Drabenstott. Young adult classes: Bill Farrar, Jason Larsen, John Hadfield.'
+  source: GLCBS records
+  clip: null
+- year: '2011'
+  era: lake
+  where: Lakeland College
+  text: 'Theme verse: Ps. 27:10-14. Adult classes: Maurice Beale, Joe Fordham, Richard Harrison, Dave Jennings, Stuart Moore. Young adult classes: Dave Jennings, Bruce Parker, Dwight Kindred.'
+  source: GLCBS records
+  clip: null
+- year: '2012'
+  era: lake
+  where: Lakeland College
+  text: 'Theme verse: Jer. 29:12-14. Adult classes: John Pople, John Launchbury, Russ Brierly. Young adult classes: Doug Davis, Joe Fordham.'
+  source: GLCBS records
+  clip: null
+- year: '2013'
+  era: lake
+  where: Lakeland College
+  text: 'Theme verse: 1 Thes. 5:16-18. Adult classes: David Burke, John Mannell, Mark Drabenstott. Young adult classes: Matt Drabenstott, David Burke, John Mannell.'
+  source: GLCBS records
+  clip: null
+- year: '2014'
+  era: lake
+  where: Lakeland College
+  text: 'Theme verse: 1 John 3:2-3. Adult classes: Stuart Walker, John Hadfield, Matt Blewett. Young adult classes: Matt Blewett, Stuart Walker, John Hadfield.'
+  source: GLCBS records
+  clip: null
+- year: '2015'
+  era: lake
+  where: Lakeland College
+  text: 'Theme verse: 1 Pet. 5:10-11. Adult classes: Martin Webster, Don Davies, Bill Link, Laura Ross. Young adult classes: Cam Beeler, Jason Larsen, Levi Gelineau.'
+  source: GLCBS records
+  clip: null
+- year: '2016'
+  era: lake
+  where: Lakeland College
+  text: 'Theme verse: Jeremiah 32:38-39. Adult classes: Tim Galbraith, Karam Ram, Ken Wubbels, Paul Zilmer. Young adult classes: Martin Webster, Dustin Elsea, Seth Wubbels.'
+  source: GLCBS records
+  clip: null
+- year: '2017'
+  era: lake
+  where: Lakeland College
+  text: 'Theme verse: Jeremiah 29:11-13. Adult classes: Bill Yake, Lucas Scheepers, Bruce Parker, Leona Scheepers, Bryan Lloyd. Young adult classes: Steve Johnson, Dustin Elsea, Anthony Green.'
+  source: GLCBS records
+  clip: null
+- year: '2018'
+  era: lake
+  where: Lakeland
+  text: After a change of administration, GLCBS begins looking for a new home.
+  source: GLCBS history
+  clip: null
+- year: '2018'
+  era: lake
+  where: Lakeland College
+  text: 'Theme verse: 1 Peter 5:2-4. Adult classes: Steve Snobelen, Steve Davis, Kyle Tucker. Young adult classes: Bruce Parker, Steve Johnson, Dwight Kindred.'
+  source: GLCBS records
+  clip: null
+- year: '2019'
+  era: man
+  where: Manchester University, North Manchester, Indiana
+  text: The first school at Manchester. The move helps travelers from Canada and the East Coast.
+  source: GLCBS history
+  clip: null
+- year: '2019'
+  era: man
+  where: Manchester University
+  text: 'Theme verse: Deut 6:4-5. Adult classes: Chris Sales, Shawn Moynihan, Duncan Kenzie. Young adult classes: Paul Jackson, Jason Larsen, Nathan Richard.'
+  source: GLCBS records
+  clip: null
+- year: 2020 and 2021
+  era: man
+  where: Cancelled
+  text: Both schools were cancelled because of the COVID-19 pandemic.
+  source: GLCBS history
+  clip: null
+- year: '2022'
+  era: man
+  where: Manchester University
+  text: GLCBS meets again.
+  source: GLCBS history
+  clip: null
+- year: '2022'
+  era: man
+  where: Manchester University
+  text: 'Theme verse: Zeph. 3:17. Adult classes: Todd Lindeblad, Christian Russell, Bruce Parker, Beth Lansing. Young adult classes: Jonathan Midgett, Anthony Green, Dyron Hamlin.'
+  source: GLCBS records
+  clip: null
+- year: '2023'
+  era: man
+  where: Manchester University
+  text: 'Theme verse: Psa. 91:14-15. Adult classes: John Perks, Paul Zilmer, Bill Yake. Young adult classes: Bruce Parker, Dyron Hamlin, Adam Richard.'
+  source: GLCBS records
+  clip: null
+- year: '2024'
+  era: man
+  where: Manchester University
+  text: 'Theme verse: Matt. 11:28-29. Adult classes: Nathan Richard, Shawn Moynihan, Richard Morgan. Young adult classes: Kurt Ruhland, Bruce Parker, Dan Richard.'
+  source: GLCBS records
+  clip: null
+- year: '2025'
+  era: man
+  where: Manchester University
+  text: 'Theme verse: Psa. 119:49-50. Adult classes: John Pople, David Jennings, Jeff Gelineau. Young adult classes: Josiah Hewitson, Richard Morgan, Christian Russell.'
+  source: GLCBS records
+  clip: null
+- year: '2026'
+  era: man
+  where: Manchester University
+  text: 'Theme verse: Eph. 2:19-20. Adult classes: Peter Bilello, Jim Styles, Gord Easson. Young adult classes: Charles Cintron, Brad Ricks, Jason Larsen.'
+  source: GLCBS records
+  clip: null
+- year: '2027'
+  era: man
+  where: Manchester University · July 3 to 10
+  text: The 60th anniversary school. Share your memories for it using the form on this page.
+  source: glcbs.org
+  clip: null
+teachers:
+- year: 2027
+  verse: null
+  adult:
+  - name: Darren Tappouras
+    title: ''
+  - name: Jim Sullivan
+    title: ''
+  - name: Nathan Badger
+    title: ''
+  young_adult: []
+- year: 2026
+  verse: Eph. 2:19-20
+  adult:
+  - name: Peter Bilello
+    title: 'The Ecclesia: Past, Present and Future'
+  - name: Jim Styles
+    title: '1 John: Living God''s Eternal Life Now'
+  - name: Gord Easson
+    title: Think on These Things
+  young_adult:
+  - name: Charles Cintron
+    title: '"As Was His Custom"'
+  - name: Brad Ricks
+    title: 'Ecclesiastes: The Search for Meaning'
+  - name: Jason Larsen
+    title: So you think you know the Apostle Paul?
+- year: 2025
+  verse: Psa. 119:49-50
+  adult:
+  - name: John Pople
+    title: 'Leading Ladies: Hearing the Voices of the Bible''s Powerful Women'
+  - name: David Jennings
+    title: Peter the Bridge Builder
+  - name: Jeff Gelineau
+    title: Beyond the Book
+  young_adult:
+  - name: Josiah Hewitson
+    title: Finding God's Fingerprints in Creation
+  - name: Richard Morgan
+    title: The New Covenant
+  - name: Christian Russell
+    title: The Character of God
+- year: 2024
+  verse: Matt. 11:28-29
+  adult:
+  - name: Nathan Richard
+    title: Let My People Go
+  - name: Shawn Moynihan
+    title: 'Mary of Nazareth: Lessons in Discipleship'
+  - name: Richard Morgan
+    title: The Acts of the Apostles
+  young_adult:
+  - name: Kurt Ruhland
+    title: You Are the Temple of the Living God
+  - name: Bruce Parker
+    title: Encounters With Jesus
+  - name: Dan Richard
+    title: I Want to be Baptized, But...
+- year: 2023
+  verse: Psa. 91:14-15
+  adult:
+  - name: John Perks
+    title: The Sermon on the Mount
+  - name: Paul Zilmer
+    title: Gifts
+  - name: Bill Yake
+    title: Zechariah
+  young_adult:
+  - name: Bruce Parker
+    title: The whole Gospel from the Cross
+  - name: Dyron Hamlin
+    title: When the Truth Hurts
+  - name: Adam Richard
+    title: Practical Living in an Impractical World
+- year: 2022
+  verse: Zeph. 3:17
+  adult:
+  - name: Todd Lindeblad
+    title: Jesus - the Power of God
+  - name: Christian Russell
+    title: Grace at Work
+  - name: Bruce Parker
+    title: Challenges Men Face in the post-Covid Era
+  - name: Beth Lansing
+    title: Times of Refreshing
+  young_adult:
+  - name: Jonathan Midgett
+    title: Messiah's Emotions
+  - name: Anthony Green
+    title: Christian History
+  - name: Dyron Hamlin
+    title: What's in a Name?
+- year: 2021
+  note: No school was held this year.
+  adult: []
+  young_adult: []
+- year: 2020
+  note: No school was held this year.
+  adult: []
+  young_adult: []
+- year: 2019
+  verse: Deut 6:4-5
+  adult:
+  - name: Chris Sales
+    title: 'The Exodus from Egypt: A Picture of Redemption'
+  - name: Shawn Moynihan
+    title: I am with you always, even to the end of the age
+  - name: Duncan Kenzie
+    title: I am crucified with Christ
+  young_adult:
+  - name: Paul Jackson
+    title: The Wisdom of God in an Enlightened Age
+  - name: Jason Larsen
+    title: So you think you know the Apostle Paul?
+  - name: Nathan Richard
+    title: Reconciling the Bible
+- year: 2018
+  verse: 1 Peter 5:2-4
+  adult:
+  - name: Steve Snobelen
+    title: Developing a Biblical World View
+  - name: Steve Davis
+    title: 'The Greatest Story: The Drama of Scripture'
+  - name: Kyle Tucker
+    title: Spiritual Challenges in the Twenty-First Century
+  young_adult:
+  - name: Bruce Parker
+    title: The Challenge of Christian Living
+  - name: Steve Johnson
+    title: Resurrection Apologetics
+  - name: Dwight Kindred
+    title: Satan, a Simple Matter Made Difficult
+- year: 2017
+  verse: Jeremiah 29:11-13
+  adult:
+  - name: Bill Yake
+    title: Considerations from the Book of Amos
+  - name: Lucas Scheepers
+    title: Deuteronomy = Second to none
+  - name: Bruce Parker
+    title: Men's Class
+  - name: Leona Scheepers
+    title: Women's Class
+  - name: Bryan Lloyd
+    title: First Principles of the Faith - Consequences and Questions
+  young_adult:
+  - name: Steve Johnson
+    title: 'Treasure Hunt: Seeking First the Kingdom of God'
+  - name: Dustin Elsea
+    title: Jesus
+  - name: Anthony Green
+    title: Seeing and Hearing can be a light
+- year: 2016
+  verse: Jeremiah 32:38-39
+  adult:
+  - name: Tim Galbraith
+    title: In the Hand of God - Practical Living from Ecclesiastes
+  - name: Karam Ram
+    title: The Sermon on the Mount - Beyond Religion
+  - name: Ken Wubbels
+    title: Resurrection
+  - name: Paul Zilmer
+    title: Getting a Handle on the Fundamentals
+  young_adult:
+  - name: Martin Webster
+    title: To Know Wisdom and Instruction
+  - name: Dustin Elsea
+    title: Keeping It Real
+  - name: Seth Wubbels
+    title: Finding God
+- year: 2015
+  verse: 1 Pet. 5:10-11
+  adult:
+  - name: Martin Webster
+    title: First John - Epistle of Sublime Truth and Love
+  - name: Don Davies
+    title: The Book of Isaiah
+  - name: Bill Link
+    title: The Gift of Righteousness - Paul's Epistle to the Romans
+  - name: Laura Ross
+    title: Fish in the Bathtub
+  young_adult:
+  - name: Cam Beeler
+    title: The Invitation and Implication
+  - name: Jason Larsen
+    title: Impossible Apostles
+  - name: Levi Gelineau
+    title: Feeling God's Heartbeat, the Life of King David
+- year: 2014
+  verse: 1 John 3:2-3
+  adult:
+  - name: Stuart Walker
+    title: 'Jesus is Sufficient for Salvation: A Study of the Letter to the Hebrews'
+  - name: John Hadfield
+    title: John's Teaching on the Antichrist
+  - name: Matt Blewett
+    title: Called to Compassion
+  young_adult:
+  - name: Matt Blewett
+    title: God's Social Network
+  - name: Stuart Walker
+    title: 'James: the Faith that Works'
+  - name: John Hadfield
+    title: Prophecy, Proving God's Promises for You
+- year: 2013
+  verse: 1 Thes. 5:16-18
+  adult:
+  - name: David Burke
+    title: ''
+  - name: John Mannell
+    title: Paul's Letter to the Galatians
+  - name: Mark Drabenstott
+    title: 'The Seven Great I Am''s: Our Abundant Life'
+  young_adult:
+  - name: Matt Drabenstott
+    title: Coming Closer to God
+  - name: David Burke
+    title: Early Christian History
+  - name: John Mannell
+    title: Paul's First Letter to Timothy
+- year: 2012
+  verse: Jer. 29:12-14
+  adult:
+  - name: John Pople
+    title: Growing Closer to God
+  - name: John Launchbury
+    title: The Transformed Mind
+  - name: Russ Brierly
+    title: A Blade, a Spade, and a Sonnet
+  young_adult:
+  - name: Doug Davis
+    title: The Two Lost Sons
+  - name: Joe Fordham
+    title: Unraveling the Mysteries of God
+- year: 2011
+  verse: Ps. 27:10-14
+  adult:
+  - name: Maurice Beale
+    title: Systematic Prophecy
+  - name: Joe Fordham
+    title: Polishing Your Visions of the Kingdom
+  - name: Richard Harrison
+    title: The Ships of Tarshish
+  - name: Dave Jennings
+    title: The Will of God
+  - name: Stuart Moore
+    title: Faith and Trial
+  young_adult:
+  - name: Dave Jennings
+    title: The Prophecy of Daniel
+  - name: Bruce Parker
+    title: Can We Believe The Bible?
+  - name: Dwight Kindred
+    title: Communication - God's Doorway
+- year: 2010
+  verse: Phil. 4:8
+  adult:
+  - name: John Hadfield
+    title: The Wisdom of God vs. the Wisdom of Man
+  - name: Scott Tennant
+    title: 'The Final Five: The Last Kings of Judah and Why They Matter to the 21st Century Church'
+  - name: Ron Waye
+    title: Christ Jesus Our Lord
+  - name: Bill Farrar
+    title: 'The Gospel Records: Trustworthy Historical Biographies or Just ''Made-Up'' Stories?'
+  - name: Mark Drabenstott
+    title: Get Rich! Lessons for Living in the Spiritual Economy
+  young_adult:
+  - name: Bill Farrar
+    title: 'The Gospel Records: Trustworthy Historical Biographies or Just ''Made-Up'' Stories?'
+  - name: Jason Larsen
+    title: New Testament List of Lists
+  - name: John Hadfield
+    title: The Kingdom of God
+- year: 2009
+  verse: Ps. 1:1-2
+  adult:
+  - name: Wilf Alleyne
+    title: Reading Between the Lines of Scripture
+  - name: Jared Johnson
+    title: Walking in the Light
+  - name: Don Davies
+    title: As You See The Day Approaching
+  - name: Russ Brierly
+    title: Modern Bible Scholars Rediscover Jesus
+  - name: Doug Davis
+    title: Now after a long time the master of those servants came and settled accounts with them
+  young_adult:
+  - name: Matt Parker
+    title: Wise Men and Women still Seek Him
+  - name: Dyron Hamlin
+    title: Ecclesiastes
+  - name: Wilf Alleyne
+    title: Reading Between the Lines of Scripture
+- year: 2008
+  verse: Hos. 10:12
+  adult:
+  - name: Devon Walker
+    title: Jesus in the Gospel of John
+  - name: Bruce Parker
+    title: Pray, Pray, Pray
+  - name: Jeff Gelineau
+    title: Be Ye Doers of the Word
+  - name: Steven Cox
+    title: Corinth
+  - name: Norm and Deb Fadelle
+    title: Stress Points in Marriage
+  young_adult:
+  - name: Steve Johnson
+    title: Tell the World!
+  - name: Michael Hindmarsh
+    title: God's Way Everyday!
+  - name: Devon Walker
+    title: Parables, Parables, Parables - Biblical Soap Operas
+- year: 2007
+  verse: Ps. 28:7
+  adult:
+  - name: John Downer
+    title: God in Jesus, Jesus in You
+  - name: Joe Fordham
+    title: Ten Things that Will Change Your Life
+  - name: Jonathan Midgett
+    title: 'Omnipresence: Spiritual Lessons in Ordinary Things'
+  young_adult:
+  - name: Chris Wubbels
+    title: Who is a God Like Thee? Micah 7:18
+  - name: Gary McElmurry
+    title: Biblical and Practical Spiritual Warfare (For Men Only)
+  - name: Rachel Murray
+    title: Building a Dynamic Faith for Life (For Women Only)
+  - name: Jared Johnson
+    title: Body Parts
+  - name: Randy Smith
+    title: SMART Choices for Our Generation
+- year: 2003
+  verse: Ps. 119:14-16
+  adult:
+  - name: Duncan Heaster
+    title: The Death of the Cross
+  - name: John Bilello
+    title: Hezekiah and Isaiah - the Odd Couple
+  - name: Ralph Diliberto
+    title: Jonah the Prophet
+  - name: Paul Zilmer
+    title: The Prayers of Paul
+  young_adult:
+  - name: Anthony Green
+    title: ''
+  - name: Hannah Fadelle and Jessica Parker
+    title: ''
+  - name: Duncan Heaster
+    title: ''
+  - name: John Bilello
+    title: ''
+clippings:
+- id: 1968-01_new-bible-school
+  title: A new Bible School is announced
+  date: Early 1968
+  source: Advocate 1968, p. 18 · archive p. 26705
+  era: rock
+- id: 1968-05_first-school-program
+  title: The first program and rates
+  date: '1968'
+  source: Advocate 1968, p. 113 · archive p. 26808
+  era: rock
+- id: 1968-12_cl-treadway
+  title: C. L. Treadway falls asleep
+  date: Late 1968
+  source: Advocate 1968, p. 257 · archive p. 26964
+  era: rock
+- id: 1969-03_second-annual
+  title: The second annual school
+  date: '1969'
+  source: Advocate 1969, p. 63 · archive p. 27072
+  era: rock
+- id: 1970-06_july-fourth-week
+  title: The school moves to the July 4 week
+  date: '1970'
+  source: Advocate 1970, p. 148 · archive p. 27479
+  era: rock
+- id: 1975-04_rockford-1975
+  title: Teachers and tuition for 1975
+  date: '1975'
+  source: Advocate 1975, p. 136 · archive p. 29120
+  era: rock
+- id: 1976-01_ralph-kirwin
+  title: A tribute to Ralph Kirwin
+  date: Early 1976
+  source: Advocate 1976, p. 19 · archive p. 29319
+  era: rock
+- id: 1981-05_rockford-1981
+  title: The 1981 announcement
+  date: '1981'
+  source: Advocate 1981 · archive p. 31062
+  era: rock
+- id: 1989-05_moved-to-wayland
+  title: “The Bible School has moved”
+  date: May 1989
+  source: Advocate May 1989 · archive p. 33724
+  era: way
+- id: 1992-02_schedule-beaver-dam
+  title: Still at Beaver Dam in 1992
+  date: February 1992
+  source: Advocate Feb. 1992, Schedule of Events · archive p. 34633
+  era: way
+- id: 1997-04_lakeland
+  title: Lakeland College, near Sheboygan
+  date: April 1997
+  source: Advocate April 1997, p. 96 · archive p. 36322
+  era: lake
+- id: 1999-05_glcbs-lakeland
+  title: The 1999 school
+  date: May 1999
+  source: Advocate May 1999, p. 120 · archive p. 37045
+  era: lake
+- id: 2001-04_lakeland-2001
+  title: The 2001 school
+  date: April 2001
+  source: Advocate April 2001, p. 96 · archive p. 37723
+  era: lake
+- id: 2005-03_glcbs-org
+  title: Register at www.glcbs.org
+  date: Early 2005
+  source: Advocate 2005, p. 76 · archive pp. 39098 to 39099
+  era: lake
+- id: 2010-09_baptisms-at-glcbs
+  title: Two baptisms at GLCBS
+  date: September 2010
+  source: Advocate Sept. 2010, p. 273 · archive p. 41085
+  era: lake
+facts:
+- An adult week at the first school in 1968 cost $50. Registrations said “Send No Money.”
+- 'The 1969 school had a theme verse: 2 Peter 1:10, “Give diligence to make your calling and election sure.”'
+- The 1970 school was the first held over the July 4 week. Through the 1980s the school met in late June instead.
+- In 1970 the school began providing baby-sitters during classes so young couples could attend.
+- In the 1970s you could order tapes of GLCBS classes by mail from the Chicago Ecclesia.
+- C. L. Treadway, who moved the motion to found the school, died less than two months after the first one.
+- 'The 1989 announcement began: “As you can see, the Bible School has moved.”'
+- By 2001 you could email your registration, and by 2005 register at www.glcbs.org.
+- The 2005 class leaders came from England, Arkansas, Virginia, Ontario and California.
+founders:
+- David Bostian
+- Glen & Connie Johnson
+- Ray & Juanita Johnson
+- Ruth Johnson
+- Judy Johnson
+- Ron Joyce
+- Ralph & Jesse Kirwin
+- Tom & Mildred Mazzola
+- Paul & June Pertle
+- C.L. & Hazel Treadway
+- Cecil & Eunice Treadway
+- MacGregor Ward
+- Herbert & Dixie Zilmer
+- Norm Zilmer
+committee:
+- Glen & Connie Johnson
+- Ray & Juanita Johnson
+- Ralph & Jesse Kirwin
+- Cecil & Eunice Treadway
+- Herbert & Dixie Zilmer
+sources:
+- text: GLCBS history kept by the school (founding meeting, attendance, campus moves).
+  ref: ''
+- text: 'The Christadelphian Advocate, 1968: new school announced; first program and rates; death of C. L. Treadway.'
+  ref: archive pp. 26705, 26808, 26964
+- text: 'The Christadelphian Advocate, 1969 to 1970: second annual school; move to the July 4 week.'
+  ref: archive pp. 27072, 27176, 27394, 27479
+- text: 'The Christadelphian Advocate, 1973 to 1976: baptisms at the school; 1975 program; Ralph Kirwin tribute.'
+  ref: archive pp. 28531, 28894, 29120, 29319
+- text: 'The Christadelphian Advocate, 1975 to 1983: Bible school tape notices.'
+  ref: archive pp. 29382 to 31637
+- text: 'The Christadelphian Advocate, 1981 to 1988: announcements and Schedules of Events.'
+  ref: archive pp. 31062, 31583, 31965, 32330, 33009, 33339
+- text: 'The Christadelphian Advocate, 1989 to 1992: move to Wayland Academy; Schedules of Events.'
+  ref: archive pp. 33724, 33831, 34021, 34354, 34633
+- text: 'The Christadelphian Advocate, 1994: baptism received at the GLCBS memorial service.'
+  ref: archive p. 35503
+- text: 'The Christadelphian Advocate, 1997 to 2010: Lakeland announcements; baptisms at the school.'
+  ref: archive pp. 36322, 37045, 37723, 39098, 39099, 41085
