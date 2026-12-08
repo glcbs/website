@@ -1479,21 +1479,29 @@ sources:
   ref: ''
 - text: 'The Christadelphian Advocate, 1968: new school announced; first program and rates; death of C. L. Treadway.'
   ref: archive pp. 26705, 26808, 26964
+  clips: [1968-01_new-bible-school, 1968-05_first-school-program, 1968-12_cl-treadway]
 - text: 'The Christadelphian Advocate, 1969 to 1970: second annual school; move to the July 4 week.'
   ref: archive pp. 27072, 27176, 27394, 27479
+  clips: [1969-03_second-annual, 1970-06_july-fourth-week]
 - text: 'The Christadelphian Advocate, 1973 to 1976: baptisms at the school; 1975 program; Ralph Kirwin tribute.'
   ref: archive pp. 28531, 28894, 29120, 29319
+  clips: [1975-04_rockford-1975, 1976-01_ralph-kirwin]
 - text: 'The Christadelphian Advocate, 1975 to 1983: Bible school tape notices.'
   ref: archive pp. 29382 to 31637
 - text: 'The Christadelphian Advocate, 1980 to 1988: announcements and Schedules of Events.'
   ref: archive pp. 30732, 31062, 31314, 31583, 31965, 32330, 32733, 32734, 33009, 33339
+  clips: [1980-05_rockford-1980, 1981-05_rockford-1981, 1982-02_rockford-1982, 1986-05_rockford-1986]
 - text: 'The Christadelphian Advocate, 1989 to 1992: move to Wayland Academy; Schedules of Events.'
   ref: archive pp. 33724, 33831, 34021, 34354, 34633
+  clips: [1989-05_moved-to-wayland, 1992-02_schedule-beaver-dam]
 - text: 'The Christadelphian Advocate, 1994: baptism received at the GLCBS memorial service.'
   ref: archive p. 35503
 - text: 'The Christadelphian Advocate, 1997 to 2010: Lakeland announcements; baptisms at the school.'
   ref: archive pp. 36322, 37045, 37723, 39098, 39099, 41085
+  clips: [1997-04_lakeland, 1999-05_glcbs-lakeland, 2001-04_lakeland-2001, 2005-03_glcbs-org, 2010-09_baptisms-at-glcbs]
 - text: 'The Lakeland Mirror, July 8, 2017: “Christadelphians take campus,” on the 50th anniversary week.'
   ref: lakelandmirror.com
+  url: https://lakelandmirror.com/news/2017/christadelphians-take-campus/
 - text: 'The Christadelphian Archive catalog of WCF Tape Library recordings: classes recorded at GLCBS, 1968 to 2001.'
   ref: thechristadelphianarchive.org
+  url: https://thechristadelphianarchive.org/

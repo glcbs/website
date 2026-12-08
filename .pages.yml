@@ -40,7 +40,6 @@ content:
           - {name: lines, label: Lines of the verse, type: string, list: true}
       - {name: newsletter_url, label: Newsletter signup link, type: string}
       - {name: donate_url, label: Donation link, type: string}
-      - {name: memories_form_url, label: Memories form link, type: string}
       - {name: facebook_url, label: Facebook link, type: string}
       - {name: instagram_url, label: Instagram link, type: string}
       - {name: youtube_url, label: YouTube link, type: string}
@@ -248,6 +247,8 @@ content:
         fields:
           - {name: text, label: Source, type: text}
           - {name: ref, label: Reference, type: string}
+          - {name: url, label: 'Web link (optional)', type: string}
+          - {name: clips, label: 'Notice ids to link to (optional)', type: string, list: true}
   - name: calculator
     label: Partial week calculator
     type: file
