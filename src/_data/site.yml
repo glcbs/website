@@ -14,15 +14,14 @@ event:
   place: Manchester University
   place_note: North Manchester, Indiana
   kicker: July 3 to 10, 2027, in North Manchester, Indiana
-  tuition_summary: Free to $400
 theme:
   label: 2027 theme verse
   reference: Isaiah 42:6
   lines:
-    - I am the Lord, I have called You in righteousness,
-    - I will also hold You by the hand and watch over You,
-    - And I will appoint You as a covenant to the people,
-    - As a light to the nations.
+  - I am the Lord, I have called You in righteousness,
+  - I will also hold You by the hand and watch over You,
+  - And I will appoint You as a covenant to the people,
+  - As a light to the nations.
 newsletter_url: https://www.zeffy.com/en-US/newsletter-form/subscribe-to-get-notified-about-new-events-77826
 donate_url: https://www.zeffy.com/en-US/donation-form/glcbs--2026
 memories_form_url: https://docs.google.com/forms/d/e/1FAIpQLSdDDkIVK88wyIrcFiBoCPPoGPqC4_yzj_LAQgt2LhGx7CH_Dg/viewform
@@ -31,34 +30,34 @@ instagram_url: https://www.instagram.com/greatlakescbs
 youtube_url: https://www.youtube.com/@glcbs/featured
 teachers_intro: Three brothers will lead the adult classes. Class titles will be announced here.
 teachers:
-  - name: Nathan Badger
-    from: Cambridge, Ontario
-  - name: Jim Sullivan
-    from: Boston, Massachusetts
-  - name: Darren Tappouras
-    from: Gosford, New South Wales
+- name: Nathan Badger
+  from: Cambridge, Ontario
+- name: Jim Sullivan
+  from: Boston, Massachusetts
+- name: Darren Tappouras
+  from: Gosford, New South Wales
 tuition:
-  - ages: Ages 0 to 4
-    price: Free
-  - ages: Ages 5 to 12
-    price: $50
-  - ages: Ages 13 to 17
-    price: $100
-  - ages: Ages 18 to 25
-    price: $150
-  - ages: Ages 26 and up
-    price: $400
-tuition_note: "**Add-on:** linens are $25 per set and include a pillow, sheets, towels and a blanket."
+- ages: Ages 0 to 4
+  price: Free
+- ages: Ages 5 to 12
+  price: $50
+- ages: Ages 13 to 17
+  price: $100
+- ages: Ages 18 to 25
+  price: $150
+- ages: Ages 26 and up
+  price: $400
+tuition_note: '**Add-on:** linens are $25 per set and include a pillow, sheets, towels and a blanket.'
 faqs:
-  - q: When and where is GLCBS 2027?
-    a: GLCBS 2027 runs Saturday, July 3 to Saturday, July 10, 2027, at Manchester University in North Manchester, Indiana, about 45 minutes from Fort Wayne.
-  - q: What happens during the week?
-    a: Mornings hold Bible classes for every age. Afternoons offer sports, choir, prophecy discussions and Bible readings. Evenings bring devotionals for teens, quiz nights and time together.
-  - q: What does it cost?
-    a: "Tuition for the full week is by age: free for ages 0 to 4, $50 for ages 5 to 12, $100 for ages 13 to 17, $150 for ages 18 to 25 and $400 for ages 26 and up. See the [Registration page](/registration/) for partial week rates and financial assistance guidelines."
-  - q: Where do we stay and eat?
-    a: Attendees stay in air-conditioned dormitories on campus and eat together in the university dining hall. Linens can be added at registration.
-  - q: How do I get there?
-    a: "Fort Wayne (FWA) is the closest airport, 45 minutes away. Indianapolis is 2 hours 15 minutes and Chicago O'Hare is 3 hours 15 minutes by car. See the [Location page](/location/) for shuttle details."
-  - q: Can I listen to past classes?
-    a: Yes. Audio and video recordings of GLCBS classes are available back to 2011, along with group photos spanning more than 50 years.
+- q: When and where is GLCBS 2027?
+  a: GLCBS 2027 runs Saturday, July 3 to Saturday, July 10, 2027, at Manchester University in North Manchester, Indiana, about 45 minutes from Fort Wayne.
+- q: What happens during the week?
+  a: Mornings hold Bible classes for every age. Afternoons offer sports, choir, prophecy discussions and Bible readings. Evenings bring devotionals for teens, quiz nights and time together.
+- q: What does it cost?
+  a: 'Tuition for the full week is by age: free for ages 0 to 4, $50 for ages 5 to 12, $100 for ages 13 to 17, $150 for ages 18 to 25 and $400 for ages 26 and up. See the [Registration page](/registration/) for partial week rates and financial assistance guidelines.'
+- q: Where do we stay and eat?
+  a: Attendees stay in air-conditioned dormitories on campus and eat together in the university dining hall. Linens can be added at registration.
+- q: How do I get there?
+  a: Fort Wayne (FWA) is the closest airport, 45 minutes away. Indianapolis is 2 hours 15 minutes and Chicago O'Hare is 3 hours 15 minutes by car. See the [Location page](/location/) for shuttle details.
+- q: Can I listen to past classes?
+  a: Yes. Audio and video recordings of GLCBS classes are available back to 2011, along with group photos spanning more than 50 years.

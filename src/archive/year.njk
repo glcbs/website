@@ -1,0 +1,23 @@
+---
+layout: base.njk
+pagination: {data: years, size: 1, alias: y}
+permalink: "/archive/glcbs-{{ y.year }}/"
+eleventyComputed:
+  title: "GLCBS {{ y.year }}"
+  heading: "GLCBS {{ y.year }}"
+  lead: "{{ y.summary }}"
+kicker: Archive
+hero: b
+cta: true
+---
+{% macro ext(u) %}{% if u.startsWith("http") %} target="_blank" rel="noopener"{% endif %}{% endmacro %}
+{% if y.theme_text %}<section class="theme"><div class="w r"><div class="n"><small>{{ y.year }} theme verse</small><div class="s">{{ y.theme_reference }}</div></div><blockquote class="s">“{{ y.theme_text }}”</blockquote></div></section>{% endif %}
+{% if y.resources %}<section class="wh"><div class="w"><div class="hd"><h2>Resources for the week</h2>{% if y.resources_note %}<p>{{ y.resources_note }}</p>{% endif %}</div><ul class="lk lk2">{% for r in y.resources %}<li><a href="{{ r.url }}"{{ ext(r.url) }}>{{ r.label }}<span>{{ r.action }}</span></a></li>{% endfor %}</ul>{% if y.note %}<p class="note" style="margin-top:22px">{{ y.note | mdi | safe }}</p>{% endif %}</div></section>{% endif %}
+<section><div class="w"><div class="hd"><h2>Adult classes</h2></div><div class="g3">{% for c in y.adult_classes %}<div class="c"><h3>{{ c.title }}</h3><p>{{ c.teacher }}</p>{% if c.link %}<a href="{{ c.link }}" target="_blank" rel="noopener">{{ c.link_label or "Slides" }}</a>{% endif %}</div>{% endfor %}</div>
+{% if y.young_adult_classes %}<div class="hd" style="margin-top:56px"><h2>Young adult classes</h2></div><div class="g3">{% for c in y.young_adult_classes %}<div class="c"><h3>{{ c.title }}</h3><p>{{ c.teacher }}</p>{% if c.link %}<a href="{{ c.link }}" target="_blank" rel="noopener">{{ c.link_label or "Slides" }}</a>{% endif %}</div>{% endfor %}</div>{% endif %}
+{% if y.memorial %}<p class="note" style="margin-top:32px"><b>Memorial service:</b> {{ y.memorial }}</p>{% endif %}</div></section>
+{% if y.programs %}<section class="sand"><div class="w"><div class="hd"><h2>Afternoon and evening programs</h2>{% if y.programs_note %}<p>{{ y.programs_note | mdi | safe }}</p>{% endif %}</div><ul class="pg">{% for p in y.programs %}<li><b>{{ p.day }}</b><span>{{ p.title }}{% if p.speaker %}<i>{{ p.speaker }}</i>{% endif %}</span></li>{% endfor %}</ul></div></section>{% endif %}
+{% if y.live_url %}<section class="blue"><div class="w"><div class="g2" style="align-items:center"><div><h2>Live and recorded classes</h2><p style="margin:12px 0 0;color:var(--on-dark)">We are pleased to offer a live stream of all adult classes and immediately available recordings.</p><div class="br"><a class="b bs" target="_blank" rel="noopener" href="{{ y.live_url }}">Watch on YouTube</a><a class="b bg" href="/archive/recordings/">All recordings</a></div></div><div><h2>Volunteers</h2><p style="margin:12px 0 0;color:var(--on-dark)">{{ y.volunteers }}</p></div></div></div></section>{% endif %}
+{% if y.info_cards %}<section><div class="w"><div class="g2">{% for c in y.info_cards %}<div class="c"><h3>{{ c.title }}</h3><p>{{ c.text | mdi | safe }}</p></div>{% endfor %}</div></div></section>{% endif %}
+{% if y.donations %}<section class="gold"><div class="w"><div class="hd" style="max-width:760px{% if not y.buttons %};margin-bottom:0{% endif %}"><h2>{{ y.donations_title or "Donations" }}</h2><p>{{ y.donations | mdi | safe }}</p></div>{% if y.buttons %}<div class="br" style="margin-top:0">{% for b in y.buttons %}<a class="b {% if loop.first %}bd{% else %}bo{% endif %}" target="_blank" rel="noopener" href="{{ b.url }}">{{ b.label }}</a>{% endfor %}</div>{% endif %}</div></section>{% endif %}
+{% if not y.live_url %}<section class="blue"><div class="w r" style="align-items:center;justify-content:space-between"><div style="flex:1 1 420px"><h2>Listen to the {{ y.year }} classes</h2><p style="margin:10px 0 0;color:var(--on-dark)">Recordings and group photos are in the archive.</p></div><div class="br" style="margin:0"><a class="b bs" href="/archive/recordings/">Browse recordings</a><a class="b bg" href="/archive/group-photos/">See group photos</a></div></div></section>{% endif %}

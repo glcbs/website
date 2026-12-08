@@ -30,7 +30,6 @@ content:
           - {name: place, label: Place, type: string}
           - {name: place_note, label: Place note, type: string}
           - {name: kicker, label: Line above the home page title, type: string}
-          - {name: tuition_summary, label: Tuition summary, type: string}
       - name: theme
         label: Theme verse
         type: object
@@ -239,3 +238,153 @@ content:
         fields:
           - {name: text, label: Source, type: text}
           - {name: ref, label: Reference, type: string}
+  - name: calculator
+    label: Partial week calculator
+    type: file
+    path: src/_data/calculator.yml
+    fields:
+      - {name: intro, label: Introduction, type: text}
+      - name: rates
+        label: Rates in dollars
+        type: object
+        fields:
+          - {name: breakfast, label: Breakfast, type: number}
+          - {name: lunch, label: Lunch, type: number}
+          - {name: dinner, label: Dinner, type: number}
+          - {name: night, label: Overnight, type: number}
+      - name: days
+        label: Days of the week
+        type: object
+        list: true
+        fields:
+          - {name: label, label: Day (for example Sat Jul 3), type: string}
+          - {name: meals, label: "Meals served (letters B, L, D)", type: string}
+      - {name: note, label: Note under the calculator, type: text}
+  - name: bring
+    label: What to Bring page
+    type: file
+    path: src/_data/bring.yml
+    fields:
+      - name: arrival
+        label: Arrival at a glance
+        type: object
+        list: true
+        fields:
+          - {name: title, label: Title, type: string}
+          - {name: main, label: Main line, type: string}
+          - {name: text, label: Detail, type: string}
+      - name: lists
+        label: Packing lists
+        type: object
+        list: true
+        fields:
+          - {name: title, label: List title, type: string}
+          - {name: items, label: Items, type: text, list: true}
+      - {name: dress, label: How should I dress, type: text, list: true}
+      - {name: register_on_arrival, label: Where do I register upon arrival, type: text}
+      - {name: tuition_and_donations, label: Tuition and donations, type: text}
+      - {name: additional, label: Additional information, type: text, list: true}
+      - {name: atmosphere_title, label: Closing section title, type: string}
+      - {name: atmosphere, label: Closing section points, type: text, list: true}
+      - {name: closing, label: Closing paragraph, type: text}
+  - name: location
+    label: Location page
+    type: file
+    path: src/_data/location.yml
+    fields:
+      - {name: venue, label: Venue, type: string}
+      - {name: venue_url, label: Venue website, type: string}
+      - {name: intro, label: Introduction, type: text}
+      - {name: address, label: Address, type: string}
+      - name: highlights
+        label: Campus highlights
+        type: object
+        list: true
+        fields:
+          - {name: title, label: Title, type: string}
+          - {name: text, label: Text, type: text}
+      - name: amenities
+        label: Amenities
+        type: object
+        list: true
+        fields:
+          - {name: title, label: Title, type: string}
+          - {name: text, label: Text, type: text}
+      - name: airports
+        label: Airports
+        type: object
+        list: true
+        fields:
+          - {name: title, label: Title, type: string}
+          - {name: text, label: Text, type: text}
+      - name: travel_notes
+        label: Travel notes
+        type: object
+        list: true
+        fields:
+          - {name: title, label: Title, type: string}
+          - {name: text, label: Text, type: text}
+  - name: years
+    label: Archive year pages
+    type: file
+    path: src/_data/years.yml
+    list: true
+    fields:
+      - {name: year, label: Year, type: number}
+      - {name: summary, label: Dates and summary, type: string}
+      - {name: theme_reference, label: Theme verse reference, type: string}
+      - {name: theme_text, label: Theme verse text, type: text}
+      - {name: resources_note, label: Resources note, type: string}
+      - name: resources
+        label: Resource links
+        type: object
+        list: true
+        fields:
+          - {name: label, label: Label, type: string}
+          - {name: url, label: Link, type: string}
+          - {name: action, label: Action word, type: select, options: {values: [Open, View, Watch, Listen]}}
+      - {name: note, label: Note under resources, type: text}
+      - name: adult_classes
+        label: Adult classes
+        type: object
+        list: true
+        fields:
+          - {name: title, label: Class title, type: string}
+          - {name: teacher, label: Teacher, type: string}
+          - {name: link, label: Slides link, type: string}
+          - {name: link_label, label: Slides link label, type: string}
+      - name: young_adult_classes
+        label: Young Adult classes
+        type: object
+        list: true
+        fields:
+          - {name: title, label: Class title, type: string}
+          - {name: teacher, label: Teacher, type: string}
+      - {name: memorial, label: Memorial service, type: string}
+      - {name: programs_note, label: Programs note, type: string}
+      - name: programs
+        label: Afternoon and evening programs
+        type: object
+        list: true
+        fields:
+          - {name: day, label: Day, type: string}
+          - {name: title, label: Title, type: string}
+          - {name: speaker, label: Speaker, type: string}
+      - {name: live_url, label: YouTube link, type: string}
+      - {name: volunteers, label: Volunteers text, type: text}
+      - name: info_cards
+        label: Extra information cards
+        type: object
+        list: true
+        fields:
+          - {name: title, label: Title, type: string}
+          - {name: text, label: Text, type: text}
+      - {name: donations_title, label: Donations heading, type: string}
+      - {name: donations, label: Donations text, type: text}
+      - name: buttons
+        label: Donation buttons
+        type: object
+        list: true
+        fields:
+          - {name: label, label: Label, type: string}
+          - {name: url, label: Link, type: string}

@@ -1,0 +1,24 @@
+intro: For stays shorter than the full week. Choose when each person arrives and leaves, and the amount due updates as you go.
+rates:
+  breakfast: 10
+  lunch: 20
+  dinner: 20
+  night: 10
+days:
+- label: Sat Jul 3
+  meals: D
+- label: Sun Jul 4
+  meals: BLD
+- label: Mon Jul 5
+  meals: BLD
+- label: Tue Jul 6
+  meals: BLD
+- label: Wed Jul 7
+  meals: BLD
+- label: Thu Jul 8
+  meals: BLD
+- label: Fri Jul 9
+  meals: BLD
+- label: Sat Jul 10
+  meals: B
+note: Use this calculator for partial stays only. Full week attendees pay the standard tuition by age. The week runs from dinner on Saturday July 3 through breakfast on Saturday July 10, and overnights are counted for each night a person sleeps on site. This tool is an estimate of tuition. For questions about your registration, contact the Bible school treasurer.
