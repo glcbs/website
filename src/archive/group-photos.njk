@@ -2,13 +2,28 @@
 layout: base.njk
 permalink: /archive/group-photos/
 title: Group Photos
-kicker: Archive
+description: Group photos from the Great Lakes Christadelphian Bible School going back to 1975. Browse by decade, open any year full size and see which years are still missing.
 heading: GLCBS group photos
 lead: Group photos spanning more than 50 years of the Bible school.
 hero: b
 cta: true
 ---
-<section class="wh"><div class="w"><div class="g2" style="align-items:start"><div><h2>Help us fill the gaps</h2><p style="margin:12px 0 0">We are pleased to offer GLCBS group photos spanning over 50 years from various schools in our network. While we have some photos dating back decades, our collection has gaps that we would love to fill.</p></div><div class="c"><h3>We need your help</h3><ul class="ck"><li>Better quality copies of existing photos we have on file</li><li>Any missing group photos from years not yet represented in our archive</li></ul><p style="margin-top:12px"><b>How to contribute:</b> please send high-resolution digital copies to <a href="mailto:photos@glcbs.org" target="_blank" style="display:inline;margin:0;font-size:inherit">photos@glcbs.org</a></p></div></div></div></section>
-<section><div class="w"><div class="hd"><h2>Every photo, newest first</h2><p>Select a photo to open the full-size copy.</p></div><div class="ph">
-{% for p in photos %}<figure><a target="_blank" rel="noopener" href="https://drive.google.com/file/d/{{ p.drive_id }}/view"><img loading="lazy" src="https://drive.google.com/thumbnail?id={{ p.drive_id }}&sz=w800" alt="GLCBS {{ p.year }} group photo"></a><figcaption>{{ p.year }}</figcaption></figure>
-{% endfor %}</div></div></section>
+{% set have = [] %}{% for p in photos %}{% set have = (have.push(p.year), have) %}{% endfor %}
+{% set newest = photos[0] %}
+<section class="wh"><div class="w"><div class="hd"><h2>Find your year</h2><p>Filled years have a photo. Select one to open it full screen, then use the arrows or swipe to move through the years.</p></div>
+<div class="yr-rail" id="rail">{% for y in range(site.event.year - 1, 1967, -1) %}{% if y in have %}<a href="#p{{ y }}" data-open="{{ y }}" class="on">{{ y }}</a>{% elif y == 2020 or y == 2021 %}<span class="off" title="No school was held in {{ y }}">{{ y }}</span>{% else %}<span title="We do not have a photo from {{ y }} yet">{{ y }}</span>{% endif %}{% endfor %}</div>
+<p class="note" style="margin-top:20px"><b>{{ photos | length }} years on file.</b> Years shown faded are still missing. If you have one, or a better copy of a photo here, please send a high-resolution scan to <a href="mailto:photos@glcbs.org">photos@glcbs.org</a>.</p></div></section>
+<section><div class="w"><div class="ph-bar"><div class="days" id="dec" role="group" aria-label="Show a decade"><button type="button" data-d="" aria-pressed="true">All years</button>{% for d in [2020, 2010, 2000, 1990, 1980, 1970] %}<button type="button" data-d="{{ d }}" aria-pressed="false">{{ d }}s</button>{% endfor %}</div><div class="days" role="group" aria-label="Order"><button type="button" id="ord" aria-pressed="false">Oldest first</button><button type="button" id="play">Play slideshow</button></div></div>
+<div class="ph ph-g" id="grid">
+{% for p in photos %}<figure id="p{{ p.year }}" data-y="{{ p.year }}"{% if loop.first %} class="lead"{% endif %}><a href="https://drive.google.com/thumbnail?id={{ p.drive_id }}&sz=w2000" data-lb="photos" data-cap="GLCBS {{ p.year }}" data-full="https://drive.google.com/file/d/{{ p.drive_id }}/view"><img loading="lazy" src="https://drive.google.com/thumbnail?id={{ p.drive_id }}&sz=w{% if loop.first %}1600{% else %}800{% endif %}" alt="GLCBS {{ p.year }} group photo"></a><figcaption><span class="s">{{ p.year }}</span><a href="/archive/glcbs-history/?year={{ p.year }}#explore">What happened in {{ p.year }}</a></figcaption></figure>
+{% endfor %}</div><p id="ph-none" class="note" hidden>No photos on file from that decade yet.</p></div></section>
+<script>
+(function(){var grid=document.getElementById('grid'),figs=[].slice.call(grid.children),dec=document.getElementById('dec'),ord=document.getElementById('ord'),none=document.getElementById('ph-none'),d='';
+function apply(){var c=0;figs.forEach(function(f){var ok=!d||Math.floor(f.dataset.y/10)*10==d;f.hidden=!ok;if(ok)c++;f.classList.remove('lead')});none.hidden=c>0;var v=figs.filter(function(f){return!f.hidden});if(v[0]&&!d&&ord.getAttribute('aria-pressed')==='false')v[0].classList.add('lead')}
+dec.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;d=b.dataset.d;dec.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});apply()});
+ord.addEventListener('click',function(){var on=ord.getAttribute('aria-pressed')==='true';ord.setAttribute('aria-pressed',!on);figs.reverse();figs.forEach(function(f){grid.appendChild(f)});apply()});
+function open(y){var f=document.getElementById('p'+y);if(!f)return;if(f.hidden){d='';dec.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.d==='')});apply()}f.querySelector('a[data-lb]').click()}
+document.getElementById('rail').addEventListener('click',function(e){var a=e.target.closest('a[data-open]');if(!a)return;e.preventDefault();open(a.dataset.open)});
+var timer;document.getElementById('play').addEventListener('click',function(){var v=figs.filter(function(f){return!f.hidden});if(!v.length)return;v[0].querySelector('a[data-lb]').click();clearInterval(timer);timer=setInterval(function(){var lb=document.querySelector('.lb.on');if(!lb){clearInterval(timer);return}lb.querySelector('.lb-n').click()},4000)});
+if(/^#p\d{4}$/.test(location.hash))setTimeout(function(){open(location.hash.slice(2))},300)})();
+</script>

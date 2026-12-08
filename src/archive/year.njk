@@ -6,12 +6,11 @@ eleventyComputed:
   title: "GLCBS {{ y.year }}"
   heading: "GLCBS {{ y.year }}"
   lead: "{{ y.summary }}"
-kicker: Archive
 hero: b
 cta: true
 ---
 {% macro ext(u) %}{% if u.startsWith("http") %} target="_blank" rel="noopener"{% endif %}{% endmacro %}
-{% if y.theme_text %}<section class="theme"><div class="w r"><div class="n"><small>{{ y.year }} theme verse</small><div class="s">{{ y.theme_reference }}</div></div><blockquote class="s">“{{ y.theme_text }}”</blockquote></div></section>{% endif %}
+{% if y.theme_text %}<section class="theme"><div class="w r"><div class="n"><div class="s">{{ y.theme_reference }}</div><p>Theme verse for {{ y.year }}</p></div><blockquote class="s">“{{ y.theme_text }}”</blockquote></div></section>{% endif %}
 {% if y.resources %}<section class="wh"><div class="w"><div class="hd"><h2>Resources for the week</h2>{% if y.resources_note %}<p>{{ y.resources_note }}</p>{% endif %}</div><ul class="lk lk2">{% for r in y.resources %}<li><a href="{{ r.url }}"{{ ext(r.url) }}>{{ r.label }}<span>{{ r.action }}</span></a></li>{% endfor %}</ul>{% if y.note %}<p class="note" style="margin-top:22px">{{ y.note | mdi | safe }}</p>{% endif %}</div></section>{% endif %}
 <section><div class="w"><div class="hd"><h2>Adult classes</h2></div><div class="g3">{% for c in y.adult_classes %}<div class="c"><h3>{{ c.title }}</h3><p>{{ c.teacher }}</p>{% if c.link %}<a href="{{ c.link }}" target="_blank" rel="noopener">{{ c.link_label or "Slides" }}</a>{% endif %}</div>{% endfor %}</div>
 {% if y.young_adult_classes %}<div class="hd" style="margin-top:56px"><h2>Young adult classes</h2></div><div class="g3">{% for c in y.young_adult_classes %}<div class="c"><h3>{{ c.title }}</h3><p>{{ c.teacher }}</p>{% if c.link %}<a href="{{ c.link }}" target="_blank" rel="noopener">{{ c.link_label or "Slides" }}</a>{% endif %}</div>{% endfor %}</div>{% endif %}

@@ -1,0 +1,31 @@
+---
+layout: base.njk
+permalink: /faq/
+title: Questions and Answers
+description: Answers to common questions about the Great Lakes Christadelphian Bible School, including dates, tuition, registration, travel to Manchester University, what to bring and recordings.
+heading: Questions and answers
+lead: Dates, cost, travel, packing and more. Type a word to find an answer quickly.
+hero: a
+cta: true
+---
+<section class="wh fq-bar"><div class="w"><label class="sf" for="fq"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><input id="fq" type="search" placeholder="Search the questions, for example linens or airport" autocomplete="off"><span class="vh">Search the questions</span></label>
+<nav class="days" aria-label="Question groups" style="margin-top:16px">{% for g in faq %}<a href="#{{ g.group | slug }}">{{ g.group }}</a>{% endfor %}</nav><p id="fq-n" class="fq-n" aria-live="polite"></p></div></section>
+<section><div class="w">
+{% for g in faq %}<div class="fq-g" id="{{ g.group | slug }}"><h2>{{ g.group }}</h2>
+{% for f in g.items %}<details class="fq" id="{{ f.q | slug }}"><summary class="s">{{ f.q }}</summary><p>{{ f.a | mdi | safe }}</p></details>
+{% endfor %}</div>
+{% endfor %}
+<p id="fq-none" class="note" hidden>No question matches that yet. Try another word, <a href="/search/">search the whole site</a> or <a href="/contact/">ask the committee</a>.</p>
+</div></section>
+<section class="sand"><div class="w"><div class="g2" style="align-items:center"><div><h2>Did not find your answer?</h2><p style="margin:12px 0 0">The committee is glad to help. Choose the role that fits your question and send an email.</p></div><div class="br" style="margin:0"><a class="b bd" href="/contact/">Contact the committee</a><a class="b bo" href="/search/">Search the whole site</a></div></div></div></section>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% set first = true %}{% for g in faq %}{% for f in g.items %}{% if not first %},{% endif %}{% set first = false %}{"@type":"Question","name":{{ f.q | json | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ f.a | mdi | json | safe }}}}{% endfor %}{% endfor %}]}</script>
+<script>
+(function(){var i=document.getElementById('fq'),n=document.getElementById('fq-n'),none=document.getElementById('fq-none'),qs=[].slice.call(document.querySelectorAll('details.fq'));
+function run(){var t=i.value.trim().toLowerCase().split(/\s+/).filter(Boolean),c=0;qs.forEach(function(d){var x=d.textContent.toLowerCase(),ok=t.every(function(w){return x.indexOf(w)>-1});d.hidden=!ok;if(ok)c++;if(t.length)d.open=ok&&c<=3});
+document.querySelectorAll('.fq-g').forEach(function(g){g.hidden=!g.querySelector('details.fq:not([hidden])')});
+none.hidden=c>0;n.textContent=t.length?(c+(c===1?' question matches':' questions match')):''}
+i.addEventListener('input',run);
+var q=new URLSearchParams(location.search).get('q');if(q){i.value=q;run()}
+function hash(){var d=location.hash&&document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS')d.open=true}
+window.addEventListener('hashchange',hash);hash()})();
+</script>

@@ -1,0 +1,17 @@
+---
+layout: base.njk
+permalink: /search/
+title: Search
+description: Search the Great Lakes Christadelphian Bible School website for classes, teachers, recordings, history, travel details and answers to common questions.
+heading: Search GLCBS
+lead: Find a teacher, a class, a year, a recording or an answer.
+hero: b
+noindex: true
+---
+<section class="wh fq-bar"><div class="w"><form role="search" action="/search/" onsubmit="return false"><label class="sf" for="sq"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><input id="sq" name="q" type="search" placeholder="Try a name, a year or a topic" autocomplete="off" autofocus><span class="vh">Search this site</span></label></form>
+<div class="days" id="sq-f" role="group" aria-label="Limit results" style="margin-top:16px"></div><p id="sq-n" class="fq-n" aria-live="polite"></p></div></section>
+<section><div class="w"><div id="sq-idle"><div class="hd"><h2>Popular searches</h2></div><div class="days sq-try">{% for t in ["tuition","linens","airport","shuttle","schedule","sponsorship form","recordings","Lakeland","Rockford","choir","financial assistance","check in"] %}<a href="/search/?q={{ t | urlencode }}">{{ t }}</a>{% endfor %}</div></div>
+<ol id="sq-r" class="sq-r"></ol>
+<p id="sq-none" class="note" hidden>Nothing matches that yet. Check the spelling, try a shorter word or <a href="/contact/">ask the committee</a>.</p>
+<noscript><p class="note">Search needs JavaScript. You can also browse the <a href="/faq/">questions and answers</a>.</p></noscript></div></section>
+<script src="/assets/search.js" defer></script>

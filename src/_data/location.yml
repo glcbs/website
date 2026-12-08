@@ -3,23 +3,54 @@ venue_url: https://www.manchester.edu/
 intro: GLCBS is blessed to be hosted at [Manchester University](https://www.manchester.edu/). Nestled in the heart of Indiana, this intimate liberal arts institution serves a community of around 1500 students. Located just 35 miles west of Fort Wayne, the university provides the tranquility of a quiet country backdrop while also being conveniently close to urban amenities.
 address: 604 E College Ave, North Manchester, IN 46962
 highlights:
-- title: Expansive grounds
-  text: The University takes pride in its vast 200-acre campus, offering ample space for both reflection and recreation. The grounds are easily navigable on foot or by the provided golf-cart transportation.
-- title: Accessibility
+- title: Easy to reach
   text: Manchester University is conveniently located near the Fort Wayne International Airport (FWA), making arrivals and departures a breeze. See below for more flight details.
-- title: Comfortable accommodations
-  text: The dormitory facilities come with air conditioning, tailored to meet the needs of both families and individual attendees.
-amenities:
-- title: Dining room
-  text: Enjoy communal meals in a spacious setting that can accommodate a variety of dietary restrictions.
-- title: Auditorium
-  text: Designed to accommodate large gatherings, it is perfect for our sessions and talks while still providing an intimate group setting.
-- title: Classrooms
-  text: Conducive for group discussions and classes, fostering an environment of learning.
 - title: Babysitting facilities
   text: We understand the importance of catering to our youngest attendees, and our facilities are equipped to do just that.
-- title: Sports facilities
+- title: Easy to get around
+  text: The grounds are easily navigable on foot or by the provided golf-cart transportation.
+places_intro: Where the week happens. Photos courtesy of Manchester University.
+places:
+- title: The Mall and campus lawns
+  text: The University takes pride in its vast 200-acre campus, offering ample space for both reflection and recreation. The grounds are easily navigable on foot or by the provided golf-cart transportation.
+  used_for: Field Day, tie-dye and the Bible school picture
+  photo_source: https://www.manchester.edu/wp-content/uploads/2025/07/Campus-green.jpg
+  photo_alt: The campus green at Manchester University
+- title: Jo Young Switzer Center
+  text: The heart of the week. Morning and evening assemblies, the keynote, Bible readings and the memorial service are held here.
+  used_for: Assemblies and sessions
+  photo_source: https://www.manchester.edu/wp-content/uploads/2025/07/jo-young-switzer-center.jpg
+  photo_alt: The Jo Young Switzer Center at Manchester University
+- title: Dining room
+  text: Enjoy communal meals in a spacious setting that can accommodate a variety of dietary restrictions. Check-in, snacks and evening fellowship happen here too.
+  used_for: Meals, check-in and fellowship
+  photo_source: https://www.manchester.edu/wp-content/uploads/2025/07/haist-commons-jo-switzer.jpg
+  photo_alt: The dining room in the Jo Young Switzer Center
+- title: Academic Center
+  text: Classrooms conducive to group discussions and classes, fostering an environment of learning.
+  used_for: Adult, Young Adult and youth classes
+  photo_source: https://www.manchester.edu/wp-content/uploads/2025/07/academic-center-lobby.jpg
+  photo_alt: The lobby of the Academic Center
+- title: Wine Recital Hall
+  text: A hall designed for large gatherings that still feels like an intimate group setting.
+  used_for: Choir rehearsals, the choir concert and Praise and Performance
+  photo_source: https://www.manchester.edu/wp-content/uploads/2025/07/wine-recital-hall.jpg
+  photo_alt: Wine Recital Hall
+- title: Residence halls
+  text: The dormitory facilities come with air conditioning, tailored to meet the needs of both families and individual attendees.
+  used_for: Where everyone stays
+  photo_source: https://www.manchester.edu/wp-content/uploads/2025/08/oakwoodhall-header-web.jpg
+  photo_alt: Oakwood Hall, a residence hall at Manchester University
+- title: PERC gym
   text: Top-of-the-line sports facilities act as great gathering places for young and old alike in the afternoons.
+  used_for: Open gym and the volleyball tournament
+  photo_source: https://www.manchester.edu/wp-content/uploads/2025/07/PERCmain.jpg
+  photo_alt: The main gym in the Physical Education and Recreation Center
+- title: Tennis courts and fields
+  text: Outdoor courts and fields for afternoon sports.
+  used_for: Pickleball, soccer and Ultimate Frisbee
+  photo_source: https://www.manchester.edu/wp-content/uploads/2025/07/tennis.jpg
+  photo_alt: The tennis courts at Manchester University
 airports:
 - title: Fort Wayne (FWA)
   text: '**45 minutes away.** Closest airport. Generally pricier; advance car rental booking recommended. Arrive and depart Saturday afternoon. Email [glcbsrides@glcbs.org](mailto:glcbsrides@glcbs.org) for ride coordination (not guaranteed).'

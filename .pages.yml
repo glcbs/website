@@ -29,7 +29,8 @@ content:
           - {name: dates_note, label: Dates note, type: string}
           - {name: place, label: Place, type: string}
           - {name: place_note, label: Place note, type: string}
-          - {name: kicker, label: Line above the home page title, type: string}
+          - {name: start, label: 'First day (YYYY-MM-DD, for search engines)', type: string}
+          - {name: end, label: 'Last day (YYYY-MM-DD, for search engines)', type: string}
       - name: theme
         label: Theme verse
         type: object
@@ -59,13 +60,21 @@ content:
           - {name: ages, label: Ages, type: string}
           - {name: price, label: Price, type: string}
       - {name: tuition_note, label: Tuition note, type: text}
-      - name: faqs
-        label: Common questions
+  - name: faq
+    label: Questions and answers (FAQ page)
+    type: file
+    path: src/_data/faq.yml
+    list: true
+    fields:
+      - {name: group, label: Group heading, type: string}
+      - name: items
+        label: Questions
         type: object
         list: true
         fields:
           - {name: q, label: Question, type: string}
-          - {name: a, label: Answer, type: text}
+          - {name: a, label: 'Answer (links: [text](address))', type: text}
+          - {name: home, label: Also show on the home page, type: boolean}
   - name: contacts
     label: Committee contacts
     type: file
@@ -303,13 +312,18 @@ content:
         fields:
           - {name: title, label: Title, type: string}
           - {name: text, label: Text, type: text}
-      - name: amenities
-        label: Amenities
+      - {name: places_intro, label: Campus places introduction, type: string}
+      - name: places
+        label: Campus places (with photos)
         type: object
         list: true
         fields:
-          - {name: title, label: Title, type: string}
+          - {name: title, label: Name, type: string}
           - {name: text, label: Text, type: text}
+          - {name: used_for, label: What GLCBS uses it for, type: string}
+          - {name: photo, label: 'Photo (upload; replaces the automatic one)', type: image}
+          - {name: photo_source, label: 'Photo address on manchester.edu (copied in automatically)', type: string}
+          - {name: photo_alt, label: Photo description for screen readers, type: string}
       - name: airports
         label: Airports
         type: object
