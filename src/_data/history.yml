@@ -101,12 +101,24 @@ events:
   text: Ralph Kirwin, host of the founding meeting, dies. Tributes appear in the Advocate early in 1976.
   source: Advocate 1976, p. 19
   clip: 1976-01_ralph-kirwin
+- year: '1980'
+  era: rock
+  where: Rockford College · June 28 to July 5
+  text: 'Senior teachers: Tom Keene, William H. Farrar, Leonard Williams, Ken Wubbels, Louis Sage and Blair Smith.'
+  source: Advocate 1980, p. 128
+  clip: 1980-05_rockford-1980
 - year: '1981'
   era: rock
   where: Rockford College · June 27 to July 4
   text: 'Senior teachers: John Peake, Allan Walker, John Warner, Tim Feagan, Paul Zilmer and Gardner Howes. Registrar: Sherry Johnson.'
   source: Advocate 1981 · archive p. 31062
   clip: 1981-05_rockford-1981
+- year: '1982'
+  era: rock
+  where: Rockford College · June 26 to July 3
+  text: 'Paul Pertle arranged senior classes by John Peake, Maurice Wubbels, Clay McKee, David Lange, David Levin, Tom Hawksworth and Norm Fadelle, taught in three periods each day.'
+  source: Advocate 1982 · archive p. 31314
+  clip: 1982-02_rockford-1982
 - year: '1983'
   era: rock
   where: Rockford College · June 25 to July 2
@@ -125,6 +137,12 @@ events:
   text: 'Adult teachers: Leonard Williams, Jay Johnson, Don Elliott, Glen Johnson and Tony Giordano.'
   source: Advocate 1985, p. 52
   clip: null
+- year: '1986'
+  era: rock
+  where: Rockford College · June 21 to 28
+  text: 'The 19th annual school. Senior teachers: Tim Feagan, David P. Levin, Jim Millay, Ned O’Kelley, Herman Opitz, Ted Sleeper and Todd Treadway. An adult week is $180, and registrations still say “no money.” Registrar: Marcia Stull.'
+  source: Advocate May 1986, p. 128
+  clip: 1986-05_rockford-1986
 - year: '1987'
   era: rock
   where: Rockford · June 20 to 27
@@ -752,6 +770,24 @@ teachers:
     title: ''
   - name: Shawn Moynihan
     title: ''
+- year: 1986
+  verse: null
+  adult:
+  - name: Tim Feagan
+    title: The Bible Student’s Toolbox
+  - name: David P. Levin
+    title: 'Legalism & Faith'
+  - name: Jim Millay
+    title: 'Where is the Promise?'
+  - name: Ned O’Kelley
+    title: 'Survival of the Truth & Providence'
+  - name: Herman Opitz
+    title: All Things Work Together for Good
+  - name: Ted Sleeper
+    title: 'What Does the Lord thy God Require of Thee?'
+  - name: Todd Treadway
+    title: Return from Exile
+  young_adult: []
 - year: 1985
   verse: null
   adult:
@@ -784,6 +820,24 @@ teachers:
   - name: Clay McKee
     title: ''
   young_adult: []
+- year: 1982
+  verse: null
+  adult:
+  - name: John Peake
+    title: ''
+  - name: Maurice Wubbels
+    title: ''
+  - name: Clay McKee
+    title: ''
+  - name: David Lange
+    title: ''
+  - name: David Levin
+    title: ''
+  - name: Tom Hawksworth
+    title: ''
+  - name: Norm Fadelle
+    title: ''
+  young_adult: []
 - year: 1981
   verse: null
   adult:
@@ -798,6 +852,22 @@ teachers:
   - name: Paul Zilmer
     title: ''
   - name: Gardner Howes
+    title: ''
+  young_adult: []
+- year: 1980
+  verse: null
+  adult:
+  - name: Tom Keene
+    title: ''
+  - name: William H. Farrar
+    title: ''
+  - name: Leonard Williams
+    title: ''
+  - name: Ken Wubbels
+    title: ''
+  - name: Louis Sage
+    title: ''
+  - name: Blair Smith
     title: ''
   young_adult: []
 - year: 1975
@@ -898,10 +968,25 @@ clippings:
   date: Early 1976
   source: Advocate 1976, p. 19 · archive p. 29319
   era: rock
+- id: 1980-05_rockford-1980
+  title: Senior teachers for 1980
+  date: '1980'
+  source: Advocate 1980, p. 128 · archive p. 30732
+  era: rock
 - id: 1981-05_rockford-1981
   title: The 1981 announcement
   date: '1981'
   source: Advocate 1981 · archive p. 31062
+  era: rock
+- id: 1982-02_rockford-1982
+  title: The 1982 school
+  date: Early 1982
+  source: Advocate 1982 · archive p. 31314
+  era: rock
+- id: 1986-05_rockford-1986
+  title: The 19th annual school
+  date: May 1986
+  source: Advocate May 1986, p. 128 · archive pp. 32733 to 32734
   era: rock
 - id: 1989-05_moved-to-wayland
   title: “The Bible School has moved”
@@ -983,8 +1068,8 @@ sources:
   ref: archive pp. 28531, 28894, 29120, 29319
 - text: 'The Christadelphian Advocate, 1975 to 1983: Bible school tape notices.'
   ref: archive pp. 29382 to 31637
-- text: 'The Christadelphian Advocate, 1981 to 1988: announcements and Schedules of Events.'
-  ref: archive pp. 31062, 31583, 31965, 32330, 33009, 33339
+- text: 'The Christadelphian Advocate, 1980 to 1988: announcements and Schedules of Events.'
+  ref: archive pp. 30732, 31062, 31314, 31583, 31965, 32330, 32733, 32734, 33009, 33339
 - text: 'The Christadelphian Advocate, 1989 to 1992: move to Wayland Academy; Schedules of Events.'
   ref: archive pp. 33724, 33831, 34021, 34354, 34633
 - text: 'The Christadelphian Advocate, 1994: baptism received at the GLCBS memorial service.'
