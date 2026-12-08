@@ -3,5 +3,7 @@ permalink: /robots.txt
 eleventyExcludeFromCollections: true
 ---
 User-agent: *
-Allow: /
+{% if build.preview %}Disallow: /
+{% else %}Allow: /
 Sitemap: {{ site.url }}/sitemap.xml
+{% endif %}

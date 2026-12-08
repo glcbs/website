@@ -2,13 +2,15 @@
 layout: base.njk
 permalink: /what-to-bring/
 title: What to Bring
+seo_title: What to Bring and Check-In
+description: Check-in times, a packing list, dress guidelines and what to leave at home for the week at the Great Lakes Christadelphian Bible School.
 heading: What to bring and more
 lead: "Check-in times, a packing list and what to leave at home."
 hero: a
 header: green
 cta: true
 ---
-<section class="wh"><div class="w"><div class="hd"><h2>Arrival at a glance</h2></div><div class="g3">{% for a in bring.arrival %}<div class="c"{% if loop.last %} style="border-top:5px solid var(--accent)"{% endif %}><h3>{{ a.title }}</h3><p><b>{{ a.main }}</b></p><p style="margin-top:6px">{{ a.text }}</p></div>{% endfor %}</div></div></section>
+<section class="wh"><div class="w"><div class="hd"><h2>Arrival at a glance</h2></div><div class="g3">{% for a in bring.arrival %}<div class="c"><h3>{{ a.title }}</h3><p><b>{{ a.main }}</b></p><p style="margin-top:6px">{{ a.text }}</p></div>{% endfor %}</div></div></section>
 <section><div class="w"><div class="hd"><h2>What should I bring?</h2></div><div class="g3">{% for l in bring.lists %}<div class="c"><h3>{{ l.title }}</h3><ul class="ck">{% for i in l.items %}<li>{{ i | mdi | safe }}</li>{% endfor %}</ul></div>{% endfor %}</div></div></section>
 <section class="mint"><div class="w"><div class="hd"><h2>How should I dress?</h2></div><ul class="ck p">{% for i in bring.dress %}<li>{{ i | mdi | safe }}</li>{% endfor %}</ul></div></section>
 <section class="wh"><div class="w"><div class="g2"><div><h2>Where do I register upon arrival?</h2><p style="margin:12px 0 0">{{ bring.register_on_arrival | mdi | safe }}</p></div><div><h2>Tuition and donations</h2><p style="margin:12px 0 0">{{ bring.tuition_and_donations | mdi | safe }}</p></div></div></div></section>
