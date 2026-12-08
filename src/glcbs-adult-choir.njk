@@ -1,0 +1,12 @@
+---
+layout: base.njk
+permalink: /glcbs-adult-choir/
+title: GLCBS Adult Choir
+kicker: GLCBS 2026
+heading: GLCBS Adult Choir
+lead: Music and hymns for the adult choir.
+hero: b
+cta: false
+---
+<section class="wh"><div class="w"><div class="g2" style="align-items:start"><div><h2>{{ choir.heading }}</h2><p style="margin:12px 0 0">{{ choir.intro }}</p><p class="note" style="margin-top:20px">{{ choir.reminder | mdi | safe }}</p><div class="br"><a class="b bd" target="_blank" rel="noopener" href="{{ choir.pdf_url }}">PDF of all hymns</a></div></div><div class="c"><h3>Recordings</h3><p>{{ choir.recordings_intro }}</p><ul class="lk" style="margin-top:14px">{% for p in choir.parts %}<li><a target="_blank" rel="noopener" href="{{ p.url }}">{{ p.name }}<span>Listen</span></a></li>{% endfor %}</ul><p style="font-size:15px">{{ choir.recordings_note }}</p></div></div></div></section>
+<section><div class="w"><div class="hd"><h2>Hymns</h2><p>Select a hymn to open its music.</p></div><ul class="lk" style="max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:0 20px">{% for h in choir.hymns %}<li><a target="_blank" rel="noopener" href="{{ h.url }}">{{ h.title }}<span>{{ h.ref }}</span></a></li>{% endfor %}</ul><div class="br"><a class="b bo" href="/archive/glcbs-2026/">Back to GLCBS 2026</a></div></div></section>

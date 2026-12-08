@@ -1,0 +1,24 @@
+- role: Registrar
+  about: Registration, changes and sponsorship forms
+  email: registrar@glcbs.org
+- role: Treasurer
+  about: Tuition, donations and financial assistance
+  email: treasurer@glcbs.org
+- role: Chairman
+  about: General questions and feedback
+  email: chairman@glcbs.org
+- role: Secretary
+  about: Committee correspondence
+  email: secretary@glcbs.org
+- role: Program Director
+  about: Programs and activities during the week
+  email: programs@glcbs.org
+- role: Superintendent
+  about: Youth classes and the education program
+  email: superintendent@glcbs.org
+- role: Junior Teaching
+  about: Classes and teachers for younger students
+  email: juniorteaching@glcbs.org
+- role: Senior Teaching
+  about: Classes and teachers for older students
+  email: seniorteaching@glcbs.org

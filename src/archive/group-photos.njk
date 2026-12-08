@@ -1,0 +1,14 @@
+---
+layout: base.njk
+permalink: /archive/group-photos/
+title: Group Photos
+kicker: Archive
+heading: GLCBS group photos
+lead: Group photos spanning more than 50 years of the Bible school.
+hero: b
+cta: true
+---
+<section class="wh"><div class="w"><div class="g2" style="align-items:start"><div><h2>Help us fill the gaps</h2><p style="margin:12px 0 0">We are pleased to offer GLCBS group photos spanning over 50 years from various schools in our network. While we have some photos dating back decades, our collection has gaps that we would love to fill.</p></div><div class="c"><h3>We need your help</h3><ul class="ck"><li>Better quality copies of existing photos we have on file</li><li>Any missing group photos from years not yet represented in our archive</li></ul><p style="margin-top:12px"><b>How to contribute:</b> please send high-resolution digital copies to <a href="mailto:photos@glcbs.org" target="_blank" style="display:inline;margin:0;font-size:inherit">photos@glcbs.org</a></p></div></div></div></section>
+<section><div class="w"><div class="hd"><h2>Every photo, newest first</h2><p>Select a photo to open the full-size copy.</p></div><div class="ph">
+{% for p in photos %}<figure><a target="_blank" rel="noopener" href="https://drive.google.com/file/d/{{ p.drive_id }}/view"><img loading="lazy" src="https://drive.google.com/thumbnail?id={{ p.drive_id }}&sz=w800" alt="GLCBS {{ p.year }} group photo"></a><figcaption>{{ p.year }}</figcaption></figure>
+{% endfor %}</div></div></section>

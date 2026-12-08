@@ -1,0 +1,29 @@
+heading: GLCBS 2026 Adult Choir
+intro: We are excited for another great year of music at GLCBS, with Peter Clausen directing and Nathan Richard playing the piano.
+reminder: "Reminder: practice is **5:30p to 6:30p in Wine Hall** for the adults."
+pdf_url: https://drive.google.com/file/d/1KQkUxSqSWiAyxQiC2uSETJB8lrt1fFgy/view?usp=sharing
+recordings_intro: "Practice recordings are available two ways: grouped by voice part, or by hymn with all parts together. Tracks are added to these folders as they are recorded."
+recordings_note: To listen in the car, open your part in the Google Drive app and press play. The app will continue from one track to the next, so you can listen hands free.
+parts:
+  - {name: Soprano, url: "https://drive.google.com/drive/folders/12KcorfQC2uWeFDwaiuvn3020juhXFowC"}
+  - {name: Alto, url: "https://drive.google.com/drive/folders/1k9ow33ESw35GH1s8G1ZL5NEJtCwLFC8W"}
+  - {name: Tenor, url: "https://drive.google.com/drive/folders/1PdDtODjuVPqp0htw78r8ARkaAT18QZkA"}
+  - {name: Bass, url: "https://drive.google.com/drive/folders/1p5XgnBP2PTUrfeyDlDJNVVY3jvOoihc-"}
+  - {name: All parts (by hymn), url: "https://drive.google.com/drive/folders/1ohtLCpaN8VvQqIY4MIVMgEr4eleq8Tmy?usp=sharing"}
+hymns:
+  - {ref: GB 2, title: Give Ear to My Words (Psalm 5), url: "https://drive.google.com/drive/folders/1kymou9MU47PstLf2gHST4kLv5IXYvBXG"}
+  - {ref: GB 12, title: The Lord's My Shepherd (Psalm 23), url: "https://drive.google.com/drive/folders/1Fa-H00tctEOnTmCXnEfStX7ZmdpucMiC"}
+  - {ref: GB 28, title: Cry Out and Shout (Psalm 48), url: "https://drive.google.com/drive/folders/1YhKg6TYPkd3PaoCF6hrQthOFcmegTPOd"}
+  - {ref: GB 379, title: Most Glorious Things Are Spoken, url: "https://drive.google.com/drive/folders/1rCfS9jx5GS5idMGGyMGW38R4tmwlBo7-"}
+  - {ref: GB 63, title: Out of the Depths (Psalm 130), url: "https://drive.google.com/drive/folders/1DlsQvUcg65EjU3m-M5O5QymsekWax7ZH"}
+  - {ref: GB 72, title: Hallelujah! Yahweh's Name (Psalm 148), url: "https://drive.google.com/drive/folders/1-XbtYCsC_Q9sHyJ8CB98viHaI_5pAOLS"}
+  - {ref: GB 76, title: All Creatures of Our God and King, url: "https://drive.google.com/drive/folders/1iZs435Xea0Fp3KqGzlrISzHxjSctBU46"}
+  - {ref: GB 88, title: Great Is Thy Faithfulness, url: "https://drive.google.com/drive/folders/1e3ySMQuk3VDCNuvjyQUO4sa_Mp1wblIs"}
+  - {ref: PTL 4, title: All Things Bright and Beautiful, url: "https://drive.google.com/drive/folders/1FkeVOpv6WMn9-xOk3J3r9qUjnurfFlMZ"}
+  - {ref: PTL 5, title: "Almighty God, Our Heavenly Father", url: "https://drive.google.com/drive/folders/1jl6tYS05e-1uP17-qYlVseD-t3fTK-P3"}
+  - {ref: PTL 15A, title: Bring to the Lord, url: "https://drive.google.com/drive/folders/12DqRvlS5HN5BC7yEwMcJyE3LY5oNqunL"}
+  - {ref: PTL 9, title: At Your Feet We Fall, url: "https://drive.google.com/drive/folders/1CwSFrju4Oqcf-UTeF-mIVKWhkCE0Tshi"}
+  - {ref: PTL 10, title: "Be Bold, Be Strong", url: "https://drive.google.com/drive/folders/1I8_SQm-K1YgKjjL2BBLaTcUv5eOGJ6QU"}
+  - {ref: PTL 14, title: Blessed Be the Name of the Lord, url: "https://drive.google.com/drive/folders/1Y1r4hAd4EuIF9R_8JPefCf2dwGtoFPwx"}
+  - {ref: PTL 176, title: "Holy, Holy, Holy Is the Lord", url: "https://drive.google.com/drive/folders/1P50nGBNOT34f9i13RS2vk05W25zWyFrC"}
+  - {ref: PTL 35, title: Great Is the Lord (Psalm 48), url: "https://drive.google.com/drive/folders/19Djpgq0ShS1icMpBdjMx89RbbeTRlka4"}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if page.url == "/" %}{{ site.name }}{% else %}{{ title }} | {{ site.short_name }}{% endif %}</title>
+<meta name="description" content="{{ description or lead or site.description }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta property="og:title" content="{{ title or site.name }}">
+<meta property="og:description" content="{{ description or lead or site.description }}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta property="og:image" content="{{ site.url }}/assets/img/hero-home.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+{% if site.banner.show %}<div class="bar">{{ site.banner.text }}{% if site.banner.button_label %}<a href="{{ site.banner.button_url }}" target="_blank" rel="noopener">{{ site.banner.button_label }}</a>{% endif %}</div>{% endif %}
+{% set nav = [["Home","/"],["Registration","/registration/"],["What to Bring","/what-to-bring/"],["Location","/location/"],["Contact","/contact/"],["History","/archive/glcbs-history/"]] %}
+{% set arch = [["GLCBS 2026","/archive/glcbs-2026/"],["GLCBS 2025","/archive/glcbs-2025/"],["GLCBS 2024","/archive/glcbs-2024/"],["GLCBS 2023","/archive/glcbs-2023/"],["Group Photos","/archive/group-photos/"],["Recordings","/archive/recordings/"]] %}
+<div class="top"><div class="w">
+<a class="logo" href="/" aria-label="{{ site.name }}, home">{{ site.short_name }}</a>
+<button id="mt" aria-expanded="false" aria-controls="nav">Menu</button>
+<ul class="nav" id="nav">
+{% for n in nav %}<li><a href="{{ n[1] }}"{% if page.url == n[1] %} aria-current="page"{% endif %}>{{ n[0] }}</a></li>{% endfor %}
+<li><details><summary>Archive</summary><ul>{% for n in arch %}<li><a href="{{ n[1] }}"{% if page.url == n[1] %} aria-current="page"{% endif %}>{{ n[0] }}</a></li>{% endfor %}</ul></details></li>
+</ul>
+</div></div>
+<main id="main">
+{% if heading %}<header class="hero hero-{{ hero or 'a' }}"><div class="w">{% if kicker %}<p class="k">{{ kicker }}</p>{% endif %}<h1>{{ heading }}</h1>{% if lead %}<p class="l">{{ lead }}</p>{% endif %}</div></header>{% endif %}
+{{ content | safe }}
+{% if cta %}<section class="cta"><div class="w r"><div style="flex:1 1 420px"><h2>Registration opens soon</h2><p>Join the newsletter and we will email you the day registration opens.</p></div><div class="br"><a class="b bs" target="_blank" rel="noopener" href="{{ site.newsletter_url }}">Get registration updates</a><a class="b bg" href="/contact/">Contact the committee</a></div></div></section>{% endif %}
+</main>
+<footer><div class="w r"><div class="a"><div class="s">{{ site.name }}</div><p>{{ site.description }}</p><a class="b bg" target="_blank" rel="noopener" href="{{ site.newsletter_url }}">Join the newsletter</a></div><nav aria-label="Attend"><b>Attend</b><a href="/registration/">Registration</a><a href="/registration/#tuition">Tuition</a><a href="/what-to-bring/">What to bring</a><a href="/location/">Location and travel</a></nav><nav aria-label="Explore"><b>Explore</b><a href="/archive/glcbs-history/">History</a><a href="/archive/recordings/">Recordings</a><a href="/archive/group-photos/">Group photos</a><a href="/archive/glcbs-2026/">GLCBS 2026</a></nav><nav aria-label="Connect"><b>Connect</b><a target="_blank" rel="noopener" href="{{ site.facebook_url }}">Facebook</a><a target="_blank" rel="noopener" href="{{ site.instagram_url }}">Instagram</a><a href="/contact/">Contact the committee</a><a target="_blank" rel="noopener" href="{{ site.donate_url }}">Donate</a></nav></div><div class="w fb"><span>© {{ "now" | year }} {{ site.name }}</span><span><a href="/privacy-policy/">Privacy policy</a> &nbsp;|&nbsp; Built by <a target="_blank" rel="noopener" href="https://wcfoundation.org/">WCF</a></span></div></footer>
+<script>
+(function(){var b=document.getElementById('mt'),n=document.getElementById('nav');b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+document.querySelectorAll('iframe.emb').forEach(function(f){function fit(){try{var d=f.contentDocument;f.style.height=Math.max(d.body.scrollHeight,d.body.offsetHeight)+2+'px'}catch(e){}}f.addEventListener('load',function(){fit();setTimeout(fit,500);setTimeout(fit,2000);try{new ResizeObserver(fit).observe(f.contentDocument.body)}catch(e){}});window.addEventListener('resize',fit)});})();
+</script>
+</body>
+</html>
