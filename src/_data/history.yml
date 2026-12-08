@@ -23,7 +23,7 @@ places:
 - era: rock
   title: Rockford College, Rockford, Illinois
   years: 1968 to 1988
-  body: The first school ran July 27 to August 3, 1968, with about 220 people. In 1970 it moved to the week of July 4, though through the 1980s it met in late June. Speakers from across North America and Britain taught here, and by the 1980s 300 to 400 people came each summer.
+  body: The first school ran July 27 to August 3, 1968, with about 220 people. In 1970 it moved to the week of July 4, though through the 1980s it met in late June. Speakers from across North America and Britain taught here, Alfred Norris and Harry Whittaker among them, and by the 1980s 300 to 400 people came each summer.
   clip: 1968-05_first-school-program
 - era: way
   title: Wayland Academy, Beaver Dam, Wisconsin
@@ -53,6 +53,12 @@ events:
   text: The Advocate announces “a new Bible School” to be known as the Great Lakes Christadelphian Bible School. Ralph Kirwin arranged senior classes by Blair Smith, Anthony Giordano, Maurice Wubbels and Ian Finlay, with junior classes arranged by Glen Johnson. Adults $50, ages 3 to 14 $29, under 3 $7. About 220 came.
   source: Advocate 1968, pp. 18 and 113
   clip: 1968-05_first-school-program
+- year: '1968'
+  era: rock
+  where: Rockford
+  text: 'August 3: on the last day of the first school, the Rockford Register-Republic runs a story headed “Christadelphians Await Immortality on this Planet.”'
+  source: GLCBS history
+  clip: null
 - year: '1968'
   era: rock
   where: Chicago
@@ -158,7 +164,7 @@ events:
 - year: 1993 to 1996
   era: way
   where: Location not recorded
-  text: No dates or campus found in the Advocate for these years. In July 1994 Aaron Johnson, grandson of founders Ray and Juanita Johnson, was received into fellowship at the GLCBS memorial service. Do you know where the school met?
+  text: No dates or campus found in the Advocate for these years. In July 1994 Aaron Johnson, grandson of founders Ray and Juanita Johnson, was received into fellowship at the GLCBS memorial service. The school’s own history gives 1991 for the move to Lakeland, and Lakeland’s campus newspaper counted 2017 as the 28th year there, so the school may already have been at Lakeland. Do you know where it met?
   source: Advocate 1994 · archive p. 35503
   clip: null
 - year: '1997'
@@ -262,6 +268,12 @@ events:
   where: Lakeland College
   text: 'Theme verse: Jeremiah 29:11-13. Adult classes: Bill Yake, Lucas Scheepers, Bruce Parker, Leona Scheepers, Bryan Lloyd. Young adult classes: Steve Johnson, Dustin Elsea, Anthony Green.'
   source: GLCBS records
+  clip: null
+- year: '2017'
+  era: lake
+  where: Lakeland University · July 1 to 8
+  text: The 50th anniversary week. Lakeland’s campus newspaper reports that the school was housed in five residence halls, and that the 420 beds the campus could offer set the limit on its size, with a play about the Book of Esther and a “Praise God Jamboree” among the events.
+  source: The Lakeland Mirror, July 8, 2017
   clip: null
 - year: '2018'
   era: lake
@@ -936,6 +948,9 @@ facts:
 - 'The 1989 announcement began: “As you can see, the Bible School has moved.”'
 - By 2001 you could email your registration, and by 2005 register at www.glcbs.org.
 - The 2005 class leaders came from England, Arkansas, Virginia, Ontario and California.
+- On the last day of the first school in 1968, the Rockford Register-Republic ran a story headed “Christadelphians Await Immortality on this Planet.”
+- In the 1980s members of the Church of God of the Abrahamic Faith began coming to the school as well.
+- In 2017 Lakeland could offer the school 420 beds across five residence halls, which set the limit on its size.
 founders:
 - David Bostian
 - Glen & Connie Johnson
@@ -976,3 +991,5 @@ sources:
   ref: archive p. 35503
 - text: 'The Christadelphian Advocate, 1997 to 2010: Lakeland announcements; baptisms at the school.'
   ref: archive pp. 36322, 37045, 37723, 39098, 39099, 41085
+- text: 'The Lakeland Mirror, July 8, 2017: “Christadelphians take campus,” on the 50th anniversary week.'
+  ref: lakelandmirror.com
