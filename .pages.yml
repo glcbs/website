@@ -335,6 +335,8 @@ content:
         fields:
           - {name: title, label: Title, type: string}
           - {name: text, label: Text, type: text}
+          - {name: url, label: Airport website address, type: string}
+          - {name: url_label, label: Name shown on the website link, type: string}
       - name: travel_notes
         label: Travel notes
         type: object

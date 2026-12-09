@@ -71,13 +71,19 @@ places:
   photo_alt: A pickleball game on the tennis courts
 airports:
 - title: Fort Wayne (FWA)
-  text: '**45 minutes away.** Closest airport. Generally pricier; advance car rental booking recommended. Arrive and depart Saturday afternoon. Email [glcbsrides@glcbs.org](mailto:glcbsrides@glcbs.org) for ride coordination (not guaranteed).'
+  url: https://fwairport.com/
+  url_label: Fort Wayne International Airport
+  text: '**45 minutes away.** Closest airport. Generally pricier; advance car rental booking recommended. Arrive and depart Saturday afternoon. Manchester University shuttles are available but must be arranged at least one week in advance (see below). Email [glcbsrides@glcbs.org](mailto:glcbsrides@glcbs.org) for ride coordination (not guaranteed).'
 - title: Indianapolis (IND)
+  url: https://ind.com/
+  url_label: Indianapolis International Airport
   text: '**2 hours 15 minutes away.** Mid-range pricing. Plan to rent a car. Arrive and depart Saturday afternoon.'
 - title: Chicago O'Hare (ORD)
+  url: https://www.flychicago.com/ORD
+  url_label: O'Hare International Airport
   text: '**3 hours 15 minutes away.** Most economical option. Arrive Friday evening or Saturday morning. Email [glcbsrides@glcbs.org](mailto:glcbsrides@glcbs.org) for ride coordination (not guaranteed).'
 travel_notes:
 - title: Manchester University shuttles from FWA
-  text: $90 per shuttle from Fort Wayne airport (fits multiple passengers). Email [chairman@glcbs.org](mailto:chairman@glcbs.org) with your flight details (names, dates, times, airline, and flight numbers) at least one week in advance. Attendees arriving within the same hour share a shuttle.
+  text: '**Shuttles must be arranged in advance.** They do not wait at the airport, so one has to be booked for your flight. Email [chairman@glcbs.org](mailto:chairman@glcbs.org) with your flight details (names, dates, times, airline, and flight numbers) at least one week ahead. $90 per shuttle from Fort Wayne airport (fits multiple passengers). Attendees arriving within the same hour share a shuttle.'
 - title: Time zone information
   text: Chicago operates on Central Time (1 hour behind Manchester and Indiana). Indianapolis and Fort Wayne operate on Eastern Time (same as Manchester).
