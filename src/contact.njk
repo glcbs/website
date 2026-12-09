@@ -11,7 +11,8 @@ plain: true
 header: hall
 cta: true
 ---
+{% from "photos.njk" import row %}
 <section><div class="w"><div class="hd"><h2>Choose the role that fits and send an email</h2></div><div class="g3">
 {% for c in contacts %}<a class="c" href="mailto:{{ c.email }}"><h3>{{ c.role }}</h3><p>{{ c.about }}</p><span class="em">{{ c.email }}</span></a>
-{% endfor %}</div></div></section>
+{% endfor %}</div>{{ row("contact", [["bench","Catching up on a bench in the evening"],["friends","Two friends at tie-dye"]]) }}</div></section>
 <section class="sand"><div class="w"><div class="hd"><h2>Other ways to reach us</h2></div><div class="g3"><div class="c"><h3>Rides to campus</h3><p>Ride coordination from the airports (not guaranteed).</p><a href="mailto:glcbsrides@glcbs.org">glcbsrides@glcbs.org</a></div><div class="c"><h3>Share your photos</h3><p>Send photos from the week for the archive.</p><a href="mailto:photos@glcbs.org">photos@glcbs.org</a></div><div class="c"><h3>Follow GLCBS</h3><p>News and photos through the year.</p><a target="_blank" rel="noopener" href="{{ site.facebook_url }}">Facebook</a> &nbsp; <a target="_blank" rel="noopener" href="{{ site.instagram_url }}">Instagram</a></div></div></div></section>

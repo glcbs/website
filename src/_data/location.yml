@@ -9,23 +9,32 @@ highlights:
   text: Babysitting is provided during morning and evening activities.
 - title: Easy to get around
   text: Everything is reachable on foot, and golf carts are provided for those who need them.
-places_intro: Where the week happens. Photos courtesy of Manchester University.
+places_intro: Where the week happens. Photos by Leslie Johnson and courtesy of Manchester University.
 places:
 - title: The Mall and campus lawns
   text: The campus covers 200 acres, with plenty of room to walk, play and sit in the shade. You can get around on foot, and golf carts are provided for those who need them.
   used_for: Field Day, tie-dye and the Bible school picture
+  photo: /assets/img/glcbs/tie-dye-under-trees.jpg
+  photo_small: /assets/img/glcbs/tie-dye-under-trees-s.jpg
+  photo_credit: Leslie Johnson
   photo_source: https://www.manchester.edu/wp-content/uploads/2025/07/Campus-green.jpg
-  photo_alt: The campus green at Manchester University
+  photo_alt: Tie-dye under the trees on the campus lawn
 - title: Jo Young Switzer Center
   text: The heart of the week. Morning and evening assemblies, the keynote, Bible readings and the memorial service are held here.
   used_for: Assemblies and sessions
+  photo: /assets/img/glcbs/switzer-center.jpg
+  photo_small: /assets/img/glcbs/switzer-center-s.jpg
+  photo_credit: Leslie Johnson
   photo_source: https://www.manchester.edu/wp-content/uploads/2025/07/jo-young-switzer-center.jpg
-  photo_alt: The Jo Young Switzer Center at Manchester University
+  photo_alt: Families walking out of the Jo Young Switzer Center
 - title: Dining room
   text: Everyone eats together here, and the kitchen can accommodate a variety of dietary restrictions. Check-in, snacks and evening fellowship happen here too.
   used_for: Meals, check-in and fellowship
+  photo: /assets/img/glcbs/dining-room.jpg
+  photo_small: /assets/img/glcbs/dining-room-s.jpg
+  photo_credit: Leslie Johnson
   photo_source: https://www.manchester.edu/wp-content/uploads/2025/07/haist-commons-jo-switzer.jpg
-  photo_alt: The dining room in the Jo Young Switzer Center
+  photo_alt: Families eating together in the dining room
 - title: Academic Center
   text: Classrooms used for the morning classes.
   used_for: Adult, Young Adult and youth classes
@@ -34,8 +43,11 @@ places:
 - title: Wine Recital Hall
   text: The recital hall where the choirs rehearse and perform.
   used_for: Choir rehearsals, the choir concert and Praise and Performance
+  photo: /assets/img/glcbs/recital-hall.jpg
+  photo_small: /assets/img/glcbs/recital-hall-s.jpg
+  photo_credit: Leslie Johnson
   photo_source: https://www.manchester.edu/wp-content/uploads/2025/07/wine-recital-hall.jpg
-  photo_alt: Wine Recital Hall
+  photo_alt: Three singers on stage in the recital hall
 - title: Residence halls
   text: The dormitories are air conditioned, with rooms for families and for individuals.
   used_for: Where everyone stays
@@ -44,13 +56,19 @@ places:
 - title: PERC gym
   text: The gym is open in the afternoons for all ages.
   used_for: Open gym and the volleyball tournament
+  photo: /assets/img/glcbs/volleyball.jpg
+  photo_small: /assets/img/glcbs/volleyball-s.jpg
+  photo_credit: Leslie Johnson
   photo_source: https://www.manchester.edu/wp-content/uploads/2025/07/PERCmain.jpg
-  photo_alt: The main gym in the Physical Education and Recreation Center
+  photo_alt: A volleyball game in the PERC gym
 - title: Tennis courts and fields
   text: Outdoor courts and fields for afternoon sports.
   used_for: Pickleball, soccer and Ultimate Frisbee
+  photo: /assets/img/glcbs/pickleball.jpg
+  photo_small: /assets/img/glcbs/pickleball-s.jpg
+  photo_credit: Leslie Johnson
   photo_source: https://www.manchester.edu/wp-content/uploads/2025/07/tennis.jpg
-  photo_alt: The tennis courts at Manchester University
+  photo_alt: A pickleball game on the tennis courts
 airports:
 - title: Fort Wayne (FWA)
   text: '**45 minutes away.** Closest airport. Generally pricier; advance car rental booking recommended. Arrive and depart Saturday afternoon. Email [glcbsrides@glcbs.org](mailto:glcbsrides@glcbs.org) for ride coordination (not guaranteed).'

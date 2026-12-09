@@ -326,6 +326,8 @@ content:
           - {name: photo, label: 'Photo (upload; replaces the automatic one)', type: image}
           - {name: photo_source, label: 'Photo address on manchester.edu (copied in automatically)', type: string}
           - {name: photo_alt, label: Photo description for screen readers, type: string}
+          - {name: photo_credit, label: Photographer to credit (optional), type: string}
+          - {name: photo_small, label: 'Smaller copy of the photo for the page (optional)', type: string}
       - name: airports
         label: Airports
         type: object
