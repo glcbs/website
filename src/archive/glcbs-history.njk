@@ -11,7 +11,7 @@ header_clips: ["1968-01_new-bible-school", "1968-05_first-school-program", "1970
 cta: true
 ---
 <section class="wh" style="padding:0 0 28px"><div class="w"><div class="ask" style="margin-top:0"><p><b>Help us tell the story.</b> For the 60th anniversary we are collecting memories and photos from every era of GLCBS.</p><a class="b bd" href="#questions">Share a memory</a></div></div></section>
-<section class="wh" style="padding:20px 0;position:sticky;top:60px;z-index:10;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="w"><nav class="days" aria-label="History sections"><a href="#explore">Pick a year</a><a href="#places">Places</a><a href="#timeline">Timeline</a><a href="#teachers">Teachers</a><a href="#notices">Notices</a><a href="#founders">Founders</a><a class="go" href="#questions">Share a memory</a></nav></div></section>
+<section class="wh" style="padding:20px 0;position:sticky;top:60px;z-index:10;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="w"><nav class="days" aria-label="History sections"><a href="#explore">Pick a year</a><a href="#archive">Recordings and photos</a><a href="#places">Places</a><a href="#timeline">Timeline</a><a href="#teachers">Teachers</a><a href="#notices">Notices</a><a href="#founders">Founders</a><a class="go" href="#questions">Share a memory</a></nav></div></section>
 
 <section id="explore" class="day"><div class="w"><div class="hd"><h2>Pick a year</h2><p>Choose any summer from 1967 to {{ site.event.year }} to see where the school met, who taught and what we have on record. Filled marks are years with records.</p></div>
 <div class="yx" id="yx" hidden><div class="yx-c"><button type="button" id="yx-p" aria-label="Previous year">&#8249;</button><output id="yx-y" class="s" for="yx-r">1968</output><button type="button" id="yx-n" aria-label="Next year">&#8250;</button></div>
@@ -21,6 +21,11 @@ cta: true
 <div class="yx-o" id="yx-o" aria-live="polite"></div></div>
 <noscript><p class="note">The year explorer needs JavaScript. The timeline and teacher lists below show the same records.</p></noscript></div></section>
 
+<section id="archive" class="day sand"><div class="w"><div class="hd"><h2>Recordings, photos and recent years</h2><p>Everything we have kept from past summers. Each year above also links to its own recordings and group photo.</p></div>
+<div class="g3"><a class="c" href="/archive/recordings/"><h3>Recordings</h3><p>Class recordings, free to hear, year by year back to 2011.</p><span class="em">Browse all recordings</span></a>
+<a class="c" href="/archive/group-photos/"><h3>Group photos</h3><p>The Bible school picture from each summer, back to 1975.</p><span class="em">See group photos</span></a>
+<div class="c"><h3>Recent years</h3><p>Classes, teachers and resources from each week.</p><p class="yl">{% for yy in years %}<a href="/archive/glcbs-{{ yy.year }}/">GLCBS {{ yy.year }}</a>{% endfor %}</p></div></div>
+</div></section>
 <section id="places" class="day wh"><div class="w"><div class="hd"><h2>Five places</h2><p>Where GLCBS has met, from the founding meeting to today.</p></div>
 <ol class="pl">{% for p in history.places %}<li class="c"><span class="num s" aria-hidden="true">{{ loop.index }}</span><div><h3>{{ p.title }}</h3><p class="uf">{{ p.years }}</p><p>{{ p.body }}</p>{% if p.clip %}<a href="#clip-{{ p.clip }}">See the original notice</a>{% endif %}</div></li>{% endfor %}</ol><div class="ask"><p><b>Were you there?</b> Tell us what you remember about any of these campuses.</p><a class="b bd" href="#questions">Share a memory</a></div></div></section>
 
