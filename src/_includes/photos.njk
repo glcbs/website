@@ -1,2 +1,2 @@
-{# A row of GLCBS photos by Leslie Johnson. items: [file name, description] pairs from /assets/img/glcbs/. #}
-{% macro row(group, items) %}<div class="phr">{% for p in items %}<a href="/assets/img/glcbs/{{ p[0] }}.jpg" data-lb="{{ group }}" data-cap="{{ p[1] }}. Photo: Leslie Johnson"><img loading="lazy" src="/assets/img/glcbs/{{ p[0] }}-s.jpg" width="900" height="600" alt="{{ p[1] }}"></a>{% endfor %}</div><p class="cr">Photos: Leslie Johnson</p>{% endmacro %}
+{# A row of GLCBS photos by Leslie Johnson (credited in the site footer). items: [file name, description] pairs from /assets/img/glcbs/. #}
+{% macro row(group, items) %}<div class="phr">{% for p in items %}<a href="/assets/img/glcbs/{{ p[0] }}.jpg" data-lb="{{ group }}" data-cap="{{ p[1] }}"><img loading="lazy" src="/assets/img/glcbs/{{ p[0] }}-s.jpg" width="900" height="600" alt="{{ p[1] }}"></a>{% endfor %}</div>{% endmacro %}
