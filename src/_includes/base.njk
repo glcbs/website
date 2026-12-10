@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{% if page.url == "/" %}{{ site.name }} (GLCBS){% else %}{{ seo_title or title }} | {{ site.name }}{% endif %}</title>
-{% set desc = description or lead or site.description %}{% set share = header_photo or (headerPhotos[header] if header and headerPhotos[header] else "/assets/img/hero-home.jpg") %}
+{% set desc = description or lead or site.description %}{% set share = header_photo or (headerPhotos[header] if header and headerPhotos[header] else "/assets/img/hero-campus.jpg") %}
 <meta name="description" content="{{ desc }}">
 {% if noindex or build.preview %}<meta name="robots" content="noindex">
 {% endif %}<link rel="canonical" href="{{ site.url }}{{ page.url }}">
