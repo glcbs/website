@@ -31,10 +31,9 @@ Campus and header photos are copied from manchester.edu each time the site build
 
 - Every page sets its own title and description in its front matter (`seo_title`, `description`).
 - `sitemap.xml`, `robots.txt`, the search index (`search.json`) and structured data (organization, event, FAQ, breadcrumbs) are generated at build time.
-- Any build that is not served from glcbs.org is marked `noindex` and shows the color preview panel (`src/_data/build.js`). Both switch off automatically when the domain points here.
+- Any build that is not served from glcbs.org is marked `noindex` (`src/_data/build.js`). This switches off automatically when the domain points here.
 
 ## Going live
 
-1. Choose the color scheme and make it the default in `site.css`.
 2. Point www.glcbs.org at Netlify and set it as the primary domain.
 3. Submit `https://www.glcbs.org/sitemap.xml` in Google Search Console.
