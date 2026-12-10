@@ -225,3 +225,5 @@ img{background:var(--surface2)}
 .hero.home{min-height:560px}.hero.home h1{max-width:620px}
 .hero.home{background:linear-gradient(90deg,color-mix(in srgb,var(--hf) 84%,transparent) 0,color-mix(in srgb,var(--hf) 58%,transparent) 40%,color-mix(in srgb,var(--hf) 6%,transparent) 100%),var(--ink) var(--hero) center/cover}
 @media(max-width:760px){.hero.home{background:linear-gradient(color-mix(in srgb,var(--hf) 58%,transparent),color-mix(in srgb,var(--hf) 72%,transparent)),var(--ink) var(--hero) center/cover}}
+/* home: teachers sit side by side so the column has no empty half */
+.up-t{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:14px 24px}.up-t li{margin:0!important}
