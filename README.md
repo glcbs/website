@@ -14,7 +14,7 @@ Committee members edit the site at app.pagescms.org. The forms there are defined
 | `bring.yml` | What to Bring page |
 | `calculator.yml` | Partial week rates and days |
 | `years.yml` | One entry per yearly archive page |
-| `recordings.yml`, `photos.yml`, `choir.yml`, `contacts.yml` | Recordings, group photos, choir, committee contacts |
+| `recordings.yml`, `photos.yml`, `choir.yml`, `kidsmusic.yml`, `contacts.yml` | Recordings, group photos, choir, kids' morning music playlists, committee contacts |
 | `schedule2027.yml`, `schedule2026.yml`, `history.yml` | Schedules and the History page |
 
 ## Working on the code

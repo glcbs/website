@@ -1,0 +1,14 @@
+---
+layout: base.njk
+permalink: /kids-music/
+title: Kids' Morning Music
+description: Playlists of the songs the children sing each morning at GLCBS, on Spotify, Apple Music, Amazon Music and YouTube.
+heading: Kids' morning music
+lead: The songs the children sing each morning at GLCBS.
+hero: b
+plain: true
+header: green
+cta: false
+---
+<section class="wh"><div class="w"><div class="g2" style="align-items:start"><div><h2>{{ kidsmusic.heading }}</h2><p style="margin:12px 0 0">{{ kidsmusic.intro }}</p></div><div class="c"><h3>Playlists</h3><p>{{ kidsmusic.playlists_intro }}</p><ul class="lk" style="margin-top:14px">{% for p in kidsmusic.playlists %}<li><a target="_blank" rel="noopener" href="{{ p.url }}">{{ p.name }}<span>Listen</span></a></li>{% endfor %}</ul></div></div></div></section>
+{% if kidsmusic.songs %}<section><div class="w"><div class="hd"><h2>Song list</h2>{% if kidsmusic.songs_note %}<p>{{ kidsmusic.songs_note }}</p>{% endif %}</div><ul class="pg">{% for s in kidsmusic.songs %}<li><b style="flex:0 0 300px">{{ s.title }}</b><span>{{ s.artist }}</span></li>{% endfor %}</ul><div class="br"><a class="b bo" href="/archive/glcbs-{{ years[0].year }}/">Back to GLCBS {{ years[0].year }}</a></div></div></section>{% endif %}

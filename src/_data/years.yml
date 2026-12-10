@@ -22,6 +22,9 @@
   - label: Tie dye instructions
     url: /tie-dye/
     action: View
+  - label: Kids' morning music playlists
+    url: /kids-music/
+    action: Listen
   - label: Watch GLCBS on YouTube
     url: https://www.youtube.com/playlist?list=PLNJ2BX9iCV4U
     action: Watch
@@ -167,6 +170,9 @@
   - label: What to bring and more info
     url: /what-to-bring/
     action: View
+  - label: Kids' morning music playlists
+    url: /kids-music/
+    action: Listen
   - label: Watch GLCBS on YouTube
     url: https://www.youtube.com/@glcbs/streams
     action: Watch

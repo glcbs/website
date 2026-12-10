@@ -1,0 +1,36 @@
+heading: Keep the songs going at home
+intro: Each morning of GLCBS the children start the day singing together. The songs are collected in a playlist, so your family can keep listening and singing along in the car and at home.
+playlists_intro: Choose the music service you use. Each link opens the GLCBS Kids' Morning Music playlist.
+playlists:
+- name: Spotify
+  url: https://open.spotify.com/playlist/4eXgvqxcXwQGtBG6F8cjOB
+- name: Apple Music
+  url: https://music.apple.com/us/playlist/glcbs-2024-kids-morning-music/pl.u-doKeLtVW6r3
+- name: Amazon Music
+  url: https://music.amazon.com/user-playlists/f79473e7a07c4e0282d7a255ca5b4d96sune
+- name: YouTube Music
+  url: https://music.youtube.com/playlist?list=PL6CeBWGkFpTFb4QdpQLu3Gt9y3Vg1tJjv
+- name: YouTube
+  url: https://www.youtube.com/playlist?list=PL6CeBWGkFpTH0nO-Uak5BSSxaPFzSx_Wj
+songs_note: The songs from the most recent school.
+songs:
+- title: Jesus Is Coming Back
+  artist: Jordan Feliz
+- title: The Perfect Ten
+  artist: Daywind Studio Musicians
+- title: Wise Man and the Foolish Man
+  artist: Cedarmont Kids
+- title: Whale of a Tale
+  artist: Mary Rice Hopkins
+- title: Days of Elijah
+  artist: Robin Mark
+- title: Walk Like Jesus
+  artist: Mary Rice Hopkins
+- title: My God Is So Big
+  artist: Cedarmont Kids
+- title: Hip Hip Hooray, Hippopotamus
+  artist: Mary Rice Hopkins
+- title: Zacchaeus Was a Wee Little Man
+  artist: Wonder Kids
+- title: Jammin' to Bed
+  artist: Mary Rice Hopkins

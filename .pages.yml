@@ -132,6 +132,29 @@ content:
           - {name: ref, label: Book and number, type: string}
           - {name: title, label: Title, type: string}
           - {name: url, label: Link, type: string}
+  - name: kidsmusic
+    label: Kids' morning music
+    type: file
+    path: src/_data/kidsmusic.yml
+    fields:
+      - {name: heading, label: Heading, type: string}
+      - {name: intro, label: Introduction, type: text}
+      - {name: playlists_intro, label: Playlists introduction, type: text}
+      - name: playlists
+        label: Playlists
+        type: object
+        list: true
+        fields:
+          - {name: name, label: Music service, type: string}
+          - {name: url, label: Link, type: string}
+      - {name: songs_note, label: Song list note, type: string}
+      - name: songs
+        label: Songs
+        type: object
+        list: true
+        fields:
+          - {name: title, label: Song, type: string}
+          - {name: artist, label: Artist, type: string}
   - name: schedule2027
     label: 2027 schedule
     type: file
