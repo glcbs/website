@@ -3,7 +3,7 @@ short_name: GLCBS
 url: https://www.glcbs.org
 description: A week of Bible study and fellowship for the whole family, every summer since 1968. Hosted at Manchester University, North Manchester, Indiana.
 banner:
-  show: true
+  show: false
   text: Registration for GLCBS 2027 opens soon.
   button_label: Get an email when it does
   button_url: https://www.zeffy.com/en-US/newsletter-form/subscribe-to-get-notified-about-new-events-77826
