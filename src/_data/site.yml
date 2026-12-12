@@ -10,7 +10,7 @@ banner:
 registration:
   open: false
   opens: January 1, 2027
-  form_url: https://forms.gle/7XyysHLFCcGd2qoPA
+  form_url: ''
   payment_url: https://www.zeffy.com/en-US/ticketing/glcbs--2026
 event:
   year: 2027
