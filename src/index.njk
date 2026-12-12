@@ -11,8 +11,8 @@ cta: false
 <section class="wh" id="upcoming"><div class="w"><div class="up"><div>
 <h2>GLCBS {{ site.event.year }}</h2>
 <p class="up-d s">{{ site.event.dates }}</p>
-<p class="up-p">{{ site.event.dates_note }} at {{ site.event.place }}, {{ site.event.place_note }}. {{ site.banner.text }}</p>
-<div class="br"><a class="b bd" target="_blank" rel="noopener" href="{{ site.newsletter_url }}">Get registration updates</a><a class="b bo" href="/schedule/">See the schedule</a></div>
+<p class="up-p">{{ site.event.dates_note }} at {{ site.event.place }}, {{ site.event.place_note }}. {% if site.registration.open %}Registration is open.{% else %}Registration opens {{ site.registration.opens }}.{% endif %}</p>
+<div class="br">{% if site.registration.open %}<a class="b bd" href="/registration/">Register now</a>{% else %}<a class="b bd" target="_blank" rel="noopener" href="{{ site.newsletter_url }}">Get registration updates</a>{% endif %}<a class="b bo" href="/schedule/">See the schedule</a></div>
 <ul class="up-l"><li><a href="/registration/">Registration and tuition</a></li><li><a href="/location/">Location and travel</a></li><li><a href="/what-to-bring/">What to bring</a></li><li><a href="/faq/">Questions and answers</a></li></ul>
 </div><div>
 <h3>Teachers</h3>

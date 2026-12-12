@@ -20,6 +20,14 @@ content:
           - {name: text, label: Message, type: string}
           - {name: button_label, label: Button label, type: string}
           - {name: button_url, label: Button link, type: string}
+      - name: registration
+        label: Registration
+        type: object
+        fields:
+          - {name: open, label: Registration is open (shows the form and payment links), type: boolean}
+          - {name: opens, label: 'Opening date shown before it opens (for example January 1, 2027)', type: string}
+          - {name: form_url, label: Registration form link, type: string}
+          - {name: payment_url, label: Tuition payment link, type: string}
       - name: event
         label: This year's school
         type: object

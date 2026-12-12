@@ -1,6 +1,8 @@
 (function(){
 var b=document.getElementById('mt'),n=document.getElementById('nav');
 if(b)b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+/* phone menu: Escape closes it and puts focus back on the Menu button */
+if(b)document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.focus()}});
 document.querySelectorAll('iframe.emb').forEach(function(f){function fit(){try{var d=f.contentDocument;f.style.height=Math.max(d.body.scrollHeight,d.body.offsetHeight)+2+'px'}catch(e){}}f.addEventListener('load',function(){fit();setTimeout(fit,500);setTimeout(fit,2000)});window.addEventListener('resize',fit)});
 /* close menus when clicking elsewhere */
 document.addEventListener('click',function(e){document.querySelectorAll('details.pop[open],.nav details[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open')})});
