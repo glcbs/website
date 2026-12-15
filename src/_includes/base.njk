@@ -34,10 +34,11 @@
 
 <header class="top"><div class="w">
 <a class="logo" href="/" aria-label="{{ site.name }}, home">{{ site.short_name }}</a>
+<a class="sr-m" href="/search/" aria-label="Search this site"{% if page.url == "/search/" %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></a>
 <button id="mt" aria-expanded="false" aria-controls="nav">Menu</button>
 <nav aria-label="Main"><ul class="nav" id="nav">
 {% for n in nav %}<li><a href="{{ n[1] }}"{% if page.url == n[1] or (n[0] == "History" and page.url.indexOf("/archive/") == 0) %} aria-current="page"{% endif %}>{{ n[0] }}</a></li>{% endfor %}
-<li><a class="sr" href="/search/" aria-label="Search this site"{% if page.url == "/search/" %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Search</span></a></li>
+<li class="nv-sr"><a class="sr" href="/search/" aria-label="Search this site"{% if page.url == "/search/" %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></a></li>
 </ul></nav>
 </div></header>
 <main id="main">

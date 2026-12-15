@@ -96,7 +96,8 @@ h2{font-size:32px}h3,.c h3{font-size:21px}summary,details.yr summary{font-size:2
 a.c{transition:transform .16s ease-out}a.c:hover{transform:translateY(-2px)}
 .nav a,.nav summary{font-size:15px;padding:8px 10px}.nav a[aria-current]{background:none;box-shadow:inset 0 -3px var(--accent);border-radius:0}
 .nav .sr{display:flex;align-items:center;gap:8px}.nav .sr span{display:none}
-@media(max-width:900px){.nav .sr span{display:inline}}
+.sr-m{display:none;color:#fff;padding:8px;margin-left:auto;border-radius:6px}.sr-m:hover{background:var(--deep)}
+@media(max-width:900px){.sr-m{display:flex}.nv-sr{display:none}}
 @media(max-width:600px){h2{font-size:27px}.hero{min-height:250px;padding:44px 0 56px}.hero.home{min-height:440px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
