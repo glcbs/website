@@ -1,0 +1,66 @@
+---
+layout: base.njk
+permalink: /register/
+title: Register for GLCBS
+seo_title: Register for GLCBS
+description: Register your household for the Great Lakes Christadelphian Bible School.
+heading: Register for GLCBS
+lead: One form for your whole household. Add each person, answer a few questions about their stay, and the amount due adds up as you go.
+plain: true
+noindex: true
+cta: false
+---
+<link rel="stylesheet" href="/assets/register.css?v={{ build.stamp }}">
+<section class="wh"><div class="w rg">
+{% if regform.test %}<p class="note rg-test"><b>Test version.</b> This form is a draft for the committee to try. Nothing you enter here registers anyone, and no payment is taken.</p>{% endif %}
+<ol class="rg-steps" aria-label="Steps"><li data-s="1" aria-current="step">Your household</li><li data-s="2">Who is coming</li><li data-s="3">Review and total</li></ol>
+<form id="rg" name="{{ regform.form_name }}" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+<input type="hidden" name="form-name" value="{{ regform.form_name }}">
+<input type="hidden" name="subject" value="GLCBS registration: %{submissionId}">
+<p hidden><label>Leave this empty <input name="bot-field"></label></p>
+<input type="hidden" name="people_count"><input type="hidden" name="total"><input type="hidden" name="payment_items"><input type="hidden" name="summary"><input type="hidden" name="attendees_csv"><input type="hidden" name="attendees_json">
+
+<fieldset class="rg-step" data-step="1"><legend><h2>Your household</h2></legend>
+<p class="rg-hint">The person filling this in. We send the confirmation and any questions to this email.</p>
+<div class="rg-grid">
+<label>First name<input name="contact_first" required autocomplete="given-name"></label>
+<label>Last name<input name="contact_last" required autocomplete="family-name"></label>
+<label>Email<input name="email" type="email" required autocomplete="email"></label>
+<label>Phone<input name="phone" type="tel" required autocomplete="tel"></label>
+<label class="rg-wide">Street address<input name="street" autocomplete="street-address"></label>
+<label>City<input name="city" autocomplete="address-level2"></label>
+<label>State or province<input name="state" autocomplete="address-level1"></label>
+<label>ZIP or postal code<input name="zip" autocomplete="postal-code"></label>
+<label>Country<select name="country" data-if="country">{% for c in regform.countries %}<option>{{ c }}</option>{% endfor %}</select></label>
+<label data-show="country=Other">Which country?<input name="country_other"></label>
+<label>Ecclesia or church<input name="ecclesia"></label>
+</div>
+<div class="rg-grid">
+<label>Emergency contact (not attending)<input name="emergency_name" required></label>
+<label>Emergency contact phone<input name="emergency_phone" type="tel" required></label>
+</div>
+<div class="rg-q"><span>Is this your household's first time at GLCBS?</span><label><input type="radio" name="first_time" value="Yes"> Yes</label><label><input type="radio" name="first_time" value="No" checked> No</label></div>
+<div class="br"><button type="button" class="b bd" data-go="2">Next: who is coming</button></div>
+</fieldset>
+
+<fieldset class="rg-step" data-step="2" hidden><legend><h2>Who is coming</h2></legend>
+<p class="rg-hint">Add everyone in your household who is coming, including yourself if you are attending. Questions change to fit each person's age and stay.</p>
+<div id="rg-people"></div>
+<button class="b bo rg-add" id="rg-add" type="button">+ Add another person</button>
+<div class="c rg-house" id="rg-adjoin" hidden><h3>Rooms for your household</h3><div class="rg-q"><span>Would your household like rooms next to each other (adjoining rooms, family only)?</span><label><input type="radio" name="adjoining" value="Yes"> Yes</label><label><input type="radio" name="adjoining" value="No" checked> No</label></div></div>
+<div class="rg-run"><span>Amount due so far</span><b id="rg-run">$0.00</b></div>
+<div class="br"><button type="button" class="b bo" data-go="1">Back</button><button type="button" class="b bd" data-go="3">Next: review and total</button></div>
+</fieldset>
+
+<fieldset class="rg-step" data-step="3" hidden><legend><h2>Review and total</h2></legend>
+<div id="rg-review"></div>
+<div class="rg-q"><span>Would you like to ask about financial assistance? The treasurer will contact you, and you can still register now.</span><label><input type="radio" name="financial_assistance" value="Yes"> Yes</label><label><input type="radio" name="financial_assistance" value="No" checked> No</label></div>
+<label class="rg-full">Anything else the registrar should know?<textarea name="other_needs" rows="3"></textarea></label>
+<div class="br"><button type="button" class="b bo" data-go="2">Back</button><button type="submit" class="b bd" id="rg-send">Send registration</button></div>
+<p class="rg-hint">Next you will see how to pay your total online.</p>
+</fieldset>
+</form>
+<div id="rg-done" hidden></div>
+</div></section>
+<script type="application/json" id="rg-data">{{ {form: regform, calc: calculator, tuition: site.tuition, event: site.event, check: registration.check_address} | dump | safe }}</script>
+<script src="/assets/register.js?v={{ build.stamp }}" defer></script>

@@ -523,3 +523,23 @@ content:
         fields:
           - {name: label, label: Label, type: string}
           - {name: url, label: Link, type: string}
+  - name: regform
+    label: Registration form (2027 draft)
+    type: file
+    path: src/_data/regform.yml
+    fields:
+      - {name: test, label: Test mode, type: boolean, description: 'While on, the form shows a test notice and the registrar table after sending. Turn off before it goes live.'}
+      - {name: payment_url, label: Payment page link, type: string, description: 'The 2027 Zeffy page that people are sent to after registering.'}
+      - {name: payment_label, label: Payment button label, type: string}
+      - name: addons
+        label: Add-on prices
+        type: object
+        fields:
+          - {name: linens, label: Linens (dollars), type: number}
+          - {name: fridge, label: Medical fridge for the week (dollars), type: number}
+          - {name: cap_at_full_week, label: Part of the week never costs more than the full week, type: boolean}
+      - {name: shirts, label: T-shirt sizes, type: string, list: true}
+      - {name: diet, label: Dietary options, type: string, list: true}
+      - {name: activities, label: Activities, type: string, list: true}
+      - {name: sponsor_form_url, label: Sponsor form link, type: string}
+      - {name: registrar_email, label: Registrar email, type: string}

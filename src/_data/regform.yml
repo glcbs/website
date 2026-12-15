@@ -1,0 +1,54 @@
+# Draft 2027 registration form (page /register/). Prices for tuition come from
+# site.yml (tuition) and part-week rates from calculator.yml, so they stay in one place.
+test: true
+form_name: registration-2027-test
+payment_url: ''
+payment_label: Pay on Zeffy
+addons:
+  linens: 25
+  fridge: 40
+  # Part of the week never costs more than the full week tuition for that age.
+  cap_at_full_week: true
+weekend:
+  # First weekend only: Saturday dinner through Sunday lunch (Kate, June 2026)
+  label: First weekend only (Saturday dinner to Sunday lunch)
+  from_day: 0
+  to_day: 1
+  to_meal: L
+ages:
+- {label: '0 to 2', min: 0}
+- {label: '3 to 4', min: 3}
+- {label: '5', min: 5}
+- {label: '6', min: 6}
+- {label: '7', min: 7}
+- {label: '8', min: 8}
+- {label: '9', min: 9}
+- {label: '10', min: 10}
+- {label: '11', min: 11}
+- {label: '12', min: 12}
+- {label: '13', min: 13}
+- {label: '14', min: 14}
+- {label: '15', min: 15}
+- {label: '16', min: 16}
+- {label: '17', min: 17}
+- {label: '18 to 21', min: 18}
+- {label: '22 to 25', min: 22}
+- {label: '26 to 35', min: 26}
+- {label: '36 to 50', min: 36}
+- {label: '51 to 75', min: 51}
+- {label: '76 and up', min: 76}
+countries: [USA, Canada, United Kingdom, Australia, Bahamas, Haiti, Cameroon, Mexico, Other]
+shirts: [Youth XS, Youth S, Youth M, Youth L, Adult XS, Adult S, Adult M, Adult L, Adult XL, Adult 2XL, Adult 3XL]
+diet: [Dairy free, Gluten free, Vegetarian, Nut allergy]
+volunteer:
+- group: Teaching
+  items: [Youth class teacher (ages 3 to 16), Youth class assistant, Young adult class (ages 17 to 25), Adult teacher, Morning theme exhortation, Evening presentation, Sunday exhortation]
+- group: Activities
+  items: [Kids Field Day assistant, Tie dye assistant, Tie dye coordinator, Nursery assistant, Nursery coordinator, Tea and games host, Morning or evening Bible readings, Middle or high school evening devotion coordinator, Evening breakout discussion moderator, Adult afternoon activities coordinator]
+- group: Music
+  items: [Piano, Guitar, Other instrument, Adult choir leader, Junior choir leader (12 to 16), Junior choir assistant, Morning musical praise leader (3 to 12), Morning musical praise assistant, Praise and Performance coordinator and presider]
+- group: General
+  items: [Golf cart driver, Presider, Medical, nurse or first aid, Registration greeter or move in help, Fort Wayne airport pickup or drop off]
+activities: [Volleyball, Pickleball, Yoga, Ultimate frisbee, Soccer, Track, CrossFit, Golf, Swim day, Tea and games, Crafts, Children's sports and games, Adult choir, Hymn sing, Card tournament, Praise and Performance (performing), Evening breakout groups]
+sponsor_form_url: https://drive.google.com/file/d/1Y1Zh9A7kduDRL5B6vOl7zi2IoXd4WKMf/view?usp=sharing
+registrar_email: registrar@glcbs.org
