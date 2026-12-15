@@ -4,11 +4,14 @@ Source for www.glcbs.org, the Great Lakes Christadelphian Bible School.
 
 ## Editing content
 
-Committee members edit the site at app.pagescms.org. The forms there are defined in `.pages.yml` and save to the files in `src/_data`:
+Committee members edit the site at app.pagescms.org (a plain guide for them is in `EDITING.md`). The forms there are defined in `.pages.yml` and save to the files in `src/_data`. Each save is a commit to `main`, so it goes live with the next Netlify build. `settings.content.merge` is on, so a save never drops keys that a form does not show; still add new keys to `.pages.yml` when you add them to a data file.
 
 | File | What it holds |
 |---|---|
 | `site.yml` | Dates, theme verse, teachers, tuition, links, announcement bar |
+| `home.yml` | Home page wording, the What the week is like cards |
+| `registration.yml` | Registration notes, check address, tax status (FMV) |
+| `contactpage.yml` | Other ways to reach us on the Contact page |
 | `faq.yml` | Questions and answers (FAQ page and home page) |
 | `location.yml` | Location page text, campus places, airports |
 | `bring.yml` | What to Bring page |

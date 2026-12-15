@@ -1,4 +1,9 @@
 # Pages CMS configuration: what the committee can edit at app.pagescms.org
+# Each save is a commit to main, and Netlify puts it live in about a minute.
+# merge: keep any keys in a file that the forms below do not show, so a save never drops them.
+settings:
+  content:
+    merge: true
 media:
   input: src/assets/uploads
   output: /assets/uploads
@@ -10,13 +15,13 @@ content:
     fields:
       - {name: name, label: Site name, type: string}
       - {name: short_name, label: Short name, type: string}
-      - {name: url, label: Site address, type: string}
+      - {name: url, label: Site address, type: string, description: 'Leave as is unless the domain changes.'}
       - {name: description, label: Description (footer and search engines), type: text}
       - name: banner
         label: Announcement bar
         type: object
         fields:
-          - {name: show, label: Show the bar, type: boolean}
+          - {name: show, label: Show the bar, type: boolean, description: 'A strip across the top of every page, for news or a short notice.'}
           - {name: text, label: Message, type: string}
           - {name: button_label, label: Button label, type: string}
           - {name: button_url, label: Button link, type: string}
@@ -24,7 +29,7 @@ content:
         label: Registration
         type: object
         fields:
-          - {name: open, label: Registration is open (shows the form and payment links), type: boolean}
+          - {name: open, label: Registration is open (shows the form and payment links), type: boolean, description: 'Turn on when registration opens. The home page, Registration page and buttons switch over by themselves.'}
           - {name: opens, label: 'Opening date shown before it opens (for example January 1, 2027)', type: string}
           - {name: form_url, label: Registration form link, type: string}
           - {name: payment_url, label: Tuition payment link, type: string}
@@ -33,11 +38,11 @@ content:
         type: object
         fields:
           - {name: year, label: Year, type: number}
-          - {name: dates, label: Dates, type: string}
+          - {name: dates, label: Dates, type: string, description: 'Written like July 3 to 10, 2027 (end with a comma and the year).'}
           - {name: dates_note, label: Dates note, type: string}
           - {name: place, label: Place, type: string}
           - {name: place_note, label: Place note, type: string}
-          - {name: start, label: 'First day (YYYY-MM-DD, for search engines)', type: string}
+          - {name: start, label: 'First day (YYYY-MM-DD, for search engines)', type: string, description: 'For example 2027-07-03.'}
           - {name: end, label: 'Last day (YYYY-MM-DD, for search engines)', type: string}
       - name: theme
         label: Theme verse
@@ -45,7 +50,7 @@ content:
         fields:
           - {name: label, label: Label, type: string}
           - {name: reference, label: Reference, type: string}
-          - {name: lines, label: Lines of the verse, type: string, list: true}
+          - {name: lines, label: Lines of the verse, type: string, list: true, description: 'One line of the verse per box, as it should break on the page.'}
       - {name: newsletter_url, label: Newsletter signup link, type: string}
       - {name: donate_url, label: Donation link, type: string}
       - {name: facebook_url, label: Facebook link, type: string}
@@ -66,7 +71,53 @@ content:
         fields:
           - {name: ages, label: Ages, type: string}
           - {name: price, label: Price, type: string}
-      - {name: tuition_note, label: Tuition note, type: text}
+      - {name: tuition_note, label: Tuition note, type: text, description: 'Use **two stars** around words for bold, and [text](https://address) for a link.'}
+  - name: home
+    label: Home page
+    type: file
+    path: src/_data/home.yml
+    fields:
+      - {name: description, label: Description for search engines and link previews, type: text, description: 'One or two sentences. Update the year and dates each year.'}
+      - {name: tagline, label: Line under the school name, type: string}
+      - {name: year_label, label: Small label above GLCBS and the year, type: string, description: 'For example Our 60th year. Leave empty to hide it.'}
+      - {name: week_heading, label: What the week is like heading, type: string, description: 'Also used on the second button in the header.'}
+      - {name: week_intro, label: What the week is like introduction, type: text}
+      - name: week_cards
+        label: What the week is like cards
+        type: object
+        list: true
+        fields:
+          - {name: title, label: Title, type: string}
+          - {name: text, label: Text, type: text}
+          - {name: photo, label: Photo, type: select, options: {values: [bench, children-circle, class-youth, dining-room, friends, lawn-games, piano, pickleball, recital-hall, school-picture, switzer-center, tie-dye-bottle, tie-dye-buckets, tie-dye-group, tie-dye-under-trees, volleyball, walking-to-assembly, walking-together, watching-field-day]}}
+          - {name: photo_alt, label: Photo description for screen readers, type: string}
+      - {name: sixty_heading, label: Anniversary heading, type: string}
+      - {name: sixty_text, label: Anniversary text, type: text}
+      - {name: listen_heading, label: Recordings heading, type: string}
+      - {name: listen_text, label: Recordings text, type: text}
+  - name: registration_page
+    label: Registration page
+    type: file
+    path: src/_data/registration.yml
+    fields:
+      - {name: notes, label: Important registration notes, type: text, list: true, description: 'One note per box. Use **two stars** around words for bold, and [text](https://address) or [email](mailto:name@glcbs.org) for links.'}
+      - {name: support_heading, label: Donations heading, type: string}
+      - {name: support_text, label: Donations text, type: text}
+      - {name: check_address, label: Mailing address for checks, type: string, list: true, description: 'One line of the address per box.'}
+      - {name: tax_status, label: Tax status paragraphs, type: text, list: true, description: 'Update the year and the Fair Market Value each year.'}
+  - name: contact_page
+    label: Contact page (other ways to reach us)
+    type: file
+    path: src/_data/contactpage.yml
+    fields:
+      - name: other
+        label: Other email addresses
+        type: object
+        list: true
+        fields:
+          - {name: title, label: Title, type: string}
+          - {name: text, label: Text, type: string}
+          - {name: email, label: Email, type: string}
   - name: faq
     label: Questions and answers (FAQ page)
     type: file
@@ -225,6 +276,14 @@ content:
     type: file
     path: src/_data/history.yml
     fields:
+      - name: eras
+        label: Eras (the History page's groups)
+        type: object
+        list: true
+        fields:
+          - {name: id, label: Era ID (do not change), type: string}
+          - {name: name, label: Name, type: string}
+          - {name: span, label: Years, type: string}
       - name: places
         label: Places
         type: object
@@ -253,6 +312,7 @@ content:
         fields:
           - {name: year, label: Year, type: number}
           - {name: verse, label: Theme verse, type: string}
+          - {name: note, label: 'Note (for example No school was held this year)', type: string}
           - {name: source, label: 'Source note (leave empty unless the list comes from the tape catalog)', type: string}
           - name: adult
             label: Adult classes
@@ -269,6 +329,16 @@ content:
               - {name: name, label: Teacher, type: string}
               - {name: title, label: Class title, type: string}
       - {name: facts, label: Did you know facts, type: text, list: true}
+      - name: clippings
+        label: Original notices (pictures)
+        type: object
+        list: true
+        fields:
+          - {name: id, label: 'Picture file name (in src/assets/img/history, without .webp)', type: string}
+          - {name: title, label: Title, type: string}
+          - {name: date, label: Date, type: string}
+          - {name: source, label: Source, type: string}
+          - {name: era, label: Era, type: select, options: {values: [found, rock, way, lake, man]}}
       - {name: founders, label: Founders, type: string, list: true}
       - {name: committee, label: First committee, type: string, list: true}
       - name: sources

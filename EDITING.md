@@ -1,0 +1,47 @@
+# Editing the GLCBS website
+
+You can change the words, dates and links on glcbs.org from a web browser. You do not need to know any code.
+
+## Signing in
+
+1. Nicolas sends you an invitation from Pages CMS. It arrives by email.
+2. Open the link in that email and sign in with the same email address. You do not need a GitHub account.
+3. Next time, go to app.pagescms.org and sign in the same way.
+
+## Making a change
+
+1. Pick a section on the left, for example **Site settings** or **Home page**.
+2. Change the text in the form.
+3. Press **Save**. The website updates by itself about a minute later.
+
+Every save is kept, so a mistake can always be put back. If something looks wrong, tell Nicolas.
+
+## Where things are
+
+| To change | Open | Field |
+|---|---|---|
+| Dates, place, year | Site settings | This year's school |
+| Theme verse | Site settings | Theme verse (one line of the verse per box) |
+| Teachers on the home page | Site settings | Teachers |
+| Open registration | Site settings | Registration: turn on "Registration is open", and fill in the form and payment links |
+| A notice across the top of every page | Site settings | Announcement bar: turn on "Show the bar" |
+| Tuition prices | Site settings | Tuition |
+| Donation and newsletter links | Site settings | Donation link, Newsletter signup link |
+| Home page wording | Home page | |
+| Registration notes, check address, tax note | Registration page | |
+| Committee emails | Committee contacts | |
+| Rides and photo emails | Contact page | |
+| Questions and answers | Questions and answers (FAQ page) | |
+| Schedule, classes | 2027 schedule | |
+| Packing list, check-in | What to Bring page | |
+| Campus, airports | Location page | |
+| Meal and overnight rates | Partial week calculator | |
+| Past years, recordings, photos | Archive year pages, Recordings by year, Group photos | |
+
+## Good to know
+
+- **Bold and links:** where a field says so, put two stars around words for **bold**, and write a link as [words to show](https://address).
+- **Fields marked "do not change"** are used to link parts of the page together. Leave them as they are.
+- **Each year:** update the year and dates in Site settings, the description and year label on the Home page, and the tax year and Fair Market Value on the Registration page.
+- **Photos:** the Location page takes uploaded photos. Other photos on the site are changed by Nicolas.
+- Page layout, colors and the privacy policy are not in the editor. Ask Nicolas for those.
