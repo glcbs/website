@@ -2,6 +2,8 @@
 
 You can change the words, dates and links on glcbs.org from a web browser. You do not need to know any code.
 
+The same notes are inside the editor: open **Start here: how to edit** at the top of the list on the left.
+
 ## Signing in
 
 1. Nicolas sends an invitation from Pages CMS to your @glcbs.org email address.

@@ -1,0 +1,31 @@
+# Help for committee members, shown in Pages CMS as "Start here: how to edit".
+# Not part of the built website.
+welcome: >-
+  This is where the GLCBS committee updates the words, dates and links on glcbs.org.
+  You do not need to know any code. These notes are for reading only.
+signing_in: |-
+  1. Go to app.pagescms.org.
+  2. Press Sign in with Google and choose your @glcbs.org account (the one you use for GLCBS email). You do not need a GitHub account or a new password.
+  3. The first time, use the link in your invitation email. Invitations expire after 24 hours, so ask Nicolas for a new one if yours has run out.
+finding: |-
+  The list on the left matches the pages of the website.
+  Site settings holds what appears on every page: this year's dates and place, the theme verse, teachers, tuition, registration links and the announcement bar across the top.
+  Each page then has its own entry: Home page, Registration page, Contact page, Questions and answers, 2027 schedule, What to Bring, Location, History and the archive pages.
+editing: |-
+  Open an entry and change the text in its boxes. The grey line under a box explains how to fill it in.
+  Where a box says so, put two stars around words for bold (**like this**) and write a link as [words to show](https://address).
+  Lists, such as questions or schedule lines, let you add, move and remove items.
+saving: |-
+  Press Save when you are done. The live website updates by itself about a minute later; refresh the page to see it.
+  Every save is kept in the site's history, so any mistake can be put back. If a page looks wrong after a save, tell Nicolas.
+photos: |-
+  Location page: each campus place has a Photo box where you can upload a picture.
+  Home page: each "What the week is like" card picks its photo from a list.
+  Other photos on the site are changed by Nicolas. Please use only photos GLCBS has permission to use.
+careful: |-
+  Leave any box marked "do not change" as it is. It links parts of the site together.
+  Dates for search engines are written YYYY-MM-DD, for example 2027-07-03.
+  Each new year, update: Site settings (year, dates, first and last day), the Home page description and year label, and the tax year and Fair Market Value on the Registration page.
+  Page layout, colors and the privacy policy are not in the editor.
+questions: >-
+  Ask Nicolas Pratt, Treasurer, at npratt@glcbs.org.

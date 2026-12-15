@@ -8,6 +8,19 @@ media:
   input: src/assets/uploads
   output: /assets/uploads
 content:
+  - name: help
+    label: 'Start here: how to edit'
+    type: file
+    path: cms/how-to-edit.yml
+    fields:
+      - {name: welcome, label: Welcome, type: text, readonly: true}
+      - {name: signing_in, label: 1. Signing in, type: text, readonly: true}
+      - {name: finding, label: 2. Finding a page, type: text, readonly: true}
+      - {name: editing, label: 3. Making a change, type: text, readonly: true}
+      - {name: saving, label: 4. Saving and going live, type: text, readonly: true}
+      - {name: photos, label: 5. Photos, type: text, readonly: true}
+      - {name: careful, label: 6. Things to be careful with, type: text, readonly: true}
+      - {name: questions, label: 7. Questions, type: text, readonly: true}
   - name: site
     label: Site settings
     type: file
@@ -16,7 +29,7 @@ content:
       - {name: name, label: Site name, type: string}
       - {name: short_name, label: Short name, type: string}
       - {name: url, label: Site address, type: string, description: 'Leave as is unless the domain changes.'}
-      - {name: description, label: Description (footer and search engines), type: text}
+      - {name: description, label: Description (footer and search engines), type: text, description: 'Shown in the footer and in search results. One or two sentences.'}
       - name: banner
         label: Announcement bar
         type: object
@@ -24,15 +37,15 @@ content:
           - {name: show, label: Show the bar, type: boolean, description: 'A strip across the top of every page, for news or a short notice.'}
           - {name: text, label: Message, type: string}
           - {name: button_label, label: Button label, type: string}
-          - {name: button_url, label: Button link, type: string}
+          - {name: button_url, label: Button link, type: string, description: 'Full web address starting with https://. Leave empty for no button.'}
       - name: registration
         label: Registration
         type: object
         fields:
           - {name: open, label: Registration is open (shows the form and payment links), type: boolean, description: 'Turn on when registration opens. The home page, Registration page and buttons switch over by themselves.'}
           - {name: opens, label: 'Opening date shown before it opens (for example January 1, 2027)', type: string}
-          - {name: form_url, label: Registration form link, type: string}
-          - {name: payment_url, label: Tuition payment link, type: string}
+          - {name: form_url, label: Registration form link, type: string, description: 'Full web address starting with https://.'}
+          - {name: payment_url, label: Tuition payment link, type: string, description: 'Full web address starting with https://.'}
       - name: event
         label: This year's school
         type: object
@@ -43,7 +56,7 @@ content:
           - {name: place, label: Place, type: string}
           - {name: place_note, label: Place note, type: string}
           - {name: start, label: 'First day (YYYY-MM-DD, for search engines)', type: string, description: 'For example 2027-07-03.'}
-          - {name: end, label: 'Last day (YYYY-MM-DD, for search engines)', type: string}
+          - {name: end, label: 'Last day (YYYY-MM-DD, for search engines)', type: string, description: 'For example 2027-07-10.'}
       - name: theme
         label: Theme verse
         type: object
@@ -51,8 +64,8 @@ content:
           - {name: label, label: Label, type: string}
           - {name: reference, label: Reference, type: string}
           - {name: lines, label: Lines of the verse, type: string, list: true, description: 'One line of the verse per box, as it should break on the page.'}
-      - {name: newsletter_url, label: Newsletter signup link, type: string}
-      - {name: donate_url, label: Donation link, type: string}
+      - {name: newsletter_url, label: Newsletter signup link, type: string, description: 'Full web address starting with https://.'}
+      - {name: donate_url, label: Donation link, type: string, description: 'Full web address starting with https://.'}
       - {name: facebook_url, label: Facebook link, type: string}
       - {name: instagram_url, label: Instagram link, type: string}
       - {name: youtube_url, label: YouTube link, type: string}
@@ -131,8 +144,8 @@ content:
         list: true
         fields:
           - {name: q, label: Question, type: string}
-          - {name: a, label: 'Answer (links: [text](address))', type: text}
-          - {name: home, label: Also show on the home page, type: boolean}
+          - {name: a, label: 'Answer (links: [text](address))', type: text, description: 'Use **two stars** around words for bold.'}
+          - {name: home, label: Also show on the home page, type: boolean, description: 'Turn on to list this question on the home page too.'}
   - name: contacts
     label: Committee contacts
     type: file
@@ -140,7 +153,7 @@ content:
     list: true
     fields:
       - {name: role, label: Role, type: string}
-      - {name: about, label: What to contact them about, type: string}
+      - {name: about, label: What to contact them about, type: string, description: 'A few words, for example Registration and payments.'}
       - {name: email, label: Email, type: string}
   - name: recordings
     label: Recordings by year
@@ -149,7 +162,7 @@ content:
     list: true
     fields:
       - {name: year, label: Year, type: number}
-      - {name: recordings_url, label: Recordings link (leave empty if none), type: string}
+      - {name: recordings_url, label: Recordings link (leave empty if none), type: string, description: 'Full web address starting with https://.'}
       - name: sections
         label: Sections
         type: object
@@ -164,7 +177,7 @@ content:
     list: true
     fields:
       - {name: year, label: Year, type: number}
-      - {name: drive_id, label: Google Drive file ID, type: string}
+      - {name: drive_id, label: Google Drive file ID, type: string, description: 'From the photo''s Google Drive share link: the code between /d/ and /view. The photo must be shared with anyone who has the link.'}
   - name: choir
     label: Adult choir
     type: file
@@ -221,7 +234,7 @@ content:
     fields:
       - {name: title, label: Title, type: string}
       - {name: dates, label: Dates, type: string}
-      - {name: draft, label: Show the draft notice, type: boolean}
+      - {name: draft, label: Show the draft notice, type: boolean, description: 'Turn off once the schedule is final.'}
       - {name: draft_note, label: Draft notice text, type: text}
       - name: days
         label: Days
@@ -289,7 +302,7 @@ content:
         type: object
         list: true
         fields:
-          - {name: era, label: Era ID, type: string}
+          - {name: era, label: Era ID, type: string, description: 'Must match an Era ID from the Eras list above.'}
           - {name: title, label: Place, type: string}
           - {name: years, label: Years, type: string}
           - {name: body, label: Story, type: text}
@@ -359,6 +372,7 @@ content:
       - name: rates
         label: Rates in dollars
         type: object
+        description: 'Numbers only, without the dollar sign.'
         fields:
           - {name: breakfast, label: Breakfast, type: number}
           - {name: lunch, label: Lunch, type: number}
@@ -370,7 +384,7 @@ content:
         list: true
         fields:
           - {name: label, label: Day (for example Sat Jul 3), type: string}
-          - {name: meals, label: "Meals served (letters B, L, D)", type: string}
+          - {name: meals, label: "Meals served (letters B, L, D)", type: string, description: 'For example BLD for all three meals, or D for dinner only.'}
       - {name: note, label: Note under the calculator, type: text}
   - name: bring
     label: What to Bring page
@@ -405,7 +419,7 @@ content:
     path: src/_data/location.yml
     fields:
       - {name: venue, label: Venue, type: string}
-      - {name: venue_url, label: Venue website, type: string}
+      - {name: venue_url, label: Venue website, type: string, description: 'Full web address starting with https://.'}
       - {name: intro, label: Introduction, type: text}
       - {name: address, label: Address, type: string}
       - name: highlights
@@ -436,7 +450,7 @@ content:
         fields:
           - {name: title, label: Title, type: string}
           - {name: text, label: Text, type: text}
-          - {name: url, label: Airport website address, type: string}
+          - {name: url, label: Airport website address, type: string, description: 'Full web address starting with https://.'}
           - {name: url_label, label: Name shown on the website link, type: string}
       - name: travel_notes
         label: Travel notes
@@ -491,7 +505,7 @@ content:
           - {name: day, label: Day, type: string}
           - {name: title, label: Title, type: string}
           - {name: speaker, label: Speaker, type: string}
-      - {name: live_url, label: YouTube link, type: string}
+      - {name: live_url, label: YouTube link, type: string, description: 'Full web address starting with https://.'}
       - {name: volunteers, label: Volunteers text, type: text}
       - name: info_cards
         label: Extra information cards
