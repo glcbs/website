@@ -4,9 +4,11 @@ You can change the words, dates and links on glcbs.org from a web browser. You d
 
 ## Signing in
 
-1. Nicolas sends you an invitation from Pages CMS. It arrives by email.
-2. Open the link in that email and sign in with the same email address. You do not need a GitHub account.
-3. Next time, go to app.pagescms.org and sign in the same way.
+1. Nicolas sends an invitation from Pages CMS to your @glcbs.org email address.
+2. Open the link in that email and press **Sign in with Google**. Choose your @glcbs.org account (the same one you use for GLCBS email). You do not need a GitHub account or a new password.
+3. Next time, go to app.pagescms.org and press **Sign in with Google** again.
+
+If you do not have a @glcbs.org account, Nicolas can invite your own email instead, and you sign in with **Continue with email** and the code it sends.
 
 ## Making a change
 
