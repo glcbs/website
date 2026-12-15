@@ -51,8 +51,10 @@ places:
 - title: Residence halls
   text: The dormitories are air conditioned, with rooms for families and for individuals.
   used_for: Where everyone stays
-  photo_source: https://www.manchester.edu/wp-content/uploads/2025/08/oakwoodhall-header-web.jpg
-  photo_alt: Oakwood Hall, a residence hall at Manchester University
+  photo: /assets/img/glcbs/walking-together.jpg
+  photo_small: /assets/img/glcbs/walking-together-s.jpg
+  photo_credit: Leslie Johnson
+  photo_alt: Families walking together across campus
 - title: PERC gym
   text: The gym is open in the afternoons for all ages.
   used_for: Open gym and the volleyball tournament
