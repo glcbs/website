@@ -32,14 +32,14 @@
 {% if site.banner.show %}<div class="bar">{{ site.banner.text }}{% if site.banner.button_label %}<a href="{{ site.banner.button_url }}" target="_blank" rel="noopener">{{ site.banner.button_label }}</a>{% endif %}</div>{% endif %}
 {% set nav = [["Registration","/registration/"],["What to Bring","/what-to-bring/"],["Location","/location/"],["Questions","/faq/"],["History","/archive/glcbs-history/"],["Contact","/contact/"]] %}
 
-<div class="top"><div class="w">
+<header class="top"><div class="w">
 <a class="logo" href="/" aria-label="{{ site.name }}, home">{{ site.short_name }}</a>
 <button id="mt" aria-expanded="false" aria-controls="nav">Menu</button>
-<ul class="nav" id="nav">
+<nav aria-label="Main"><ul class="nav" id="nav">
 {% for n in nav %}<li><a href="{{ n[1] }}"{% if page.url == n[1] or (n[0] == "History" and page.url.indexOf("/archive/") == 0) %} aria-current="page"{% endif %}>{{ n[0] }}</a></li>{% endfor %}
 <li><a class="sr" href="/search/" aria-label="Search this site"{% if page.url == "/search/" %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Search</span></a></li>
-</ul>
-</div></div>
+</ul></nav>
+</div></header>
 <main id="main">
 {% if heading and plain %}<div class="pt"><div class="w"><h1>{{ heading }}</h1>{% if lead %}<p class="l">{{ lead }}</p>{% endif %}</div></div>{% elif heading %}<header class="hero hero-{{ hero or 'a' }}{% if header_clips %} hero-clips{% endif %}"{% if header_photo %} style="--hero:url({{ header_photo }})"{% elif header and headerPhotos[header] %} style="--hero:url({{ headerPhotos[header] }})"{% endif %}>{% if header_clips %}<div class="hc" aria-hidden="true">{% for c in header_clips %}<img src="/assets/img/history/{{ c }}.webp" alt="">{% endfor %}</div>{% endif %}<div class="w"><h1>{{ heading }}</h1>{% if lead %}<p class="l">{{ lead }}</p>{% endif %}</div>{% if header_credit %}<span class="hcr">Photo: {{ header_credit }}</span>{% endif %}</header>{% endif %}
 {{ content | safe }}
