@@ -16,11 +16,12 @@ content:
       - {name: welcome, label: Welcome, type: text, readonly: true}
       - {name: signing_in, label: 1. Signing in, type: text, readonly: true}
       - {name: finding, label: 2. Finding a page, type: text, readonly: true}
-      - {name: editing, label: 3. Making a change, type: text, readonly: true}
-      - {name: saving, label: 4. Saving and going live, type: text, readonly: true}
-      - {name: photos, label: 5. Photos, type: text, readonly: true}
-      - {name: careful, label: 6. Things to be careful with, type: text, readonly: true}
-      - {name: questions, label: 7. Questions, type: text, readonly: true}
+      - {name: edit_mode, label: 3. Edit buttons on the website, type: text, readonly: true}
+      - {name: editing, label: 4. Making a change, type: text, readonly: true}
+      - {name: saving, label: 5. Saving and going live, type: text, readonly: true}
+      - {name: photos, label: 6. Photos, type: text, readonly: true}
+      - {name: careful, label: 7. Things to be careful with, type: text, readonly: true}
+      - {name: questions, label: 8. Questions, type: text, readonly: true}
   - name: site
     label: Site settings
     type: file

@@ -1,4 +1,7 @@
 (function(){
+/* edit mode for editors: ?edit turns it on (remembered on this device), ?edit=off turns it off. Visitors never load edit.js. */
+try{var eq=location.search,eon=localStorage.getItem('glcbs-edit')==='1';if(/[?&]edit=off(&|$)/.test(eq)){localStorage.removeItem('glcbs-edit');eon=false}else if(/[?&]edit(=[^&]*)?(&|$)/.test(eq)){localStorage.setItem('glcbs-edit','1');eon=true}
+if(eon){var es=document.createElement('script'),ev=document.currentScript&&document.currentScript.src.split('?')[1];es.src='/assets/edit.js'+(ev?'?'+ev:'');document.body.appendChild(es)}}catch(e){}
 var b=document.getElementById('mt'),n=document.getElementById('nav');
 if(b)b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
 /* phone menu: Escape closes it and puts focus back on the Menu button */

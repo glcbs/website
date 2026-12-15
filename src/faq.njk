@@ -13,7 +13,7 @@ cta: true
 ---
 <section class="wh fq-bar"><div class="w"><label class="sf" for="fq"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><input id="fq" type="search" placeholder="Search the questions, for example linens or airport" autocomplete="off"><span class="vh">Search the questions</span></label>
 <nav class="days" aria-label="Question groups" style="margin-top:16px">{% for g in faq %}<a href="#{{ g.group | slug }}">{{ g.group }}</a>{% endfor %}</nav><p id="fq-n" class="fq-n" aria-live="polite"></p></div></section>
-<section><div class="w">
+<section data-cms="faq"><div class="w">
 {% for g in faq %}<div class="fq-g" id="{{ g.group | slug }}"><h2>{{ g.group }}</h2>
 {% for f in g.items %}<details class="fq" id="{{ f.q | slug }}"><summary class="s">{{ f.q }}</summary><p>{{ f.a | mdi | safe }}</p></details>
 {% endfor %}</div>

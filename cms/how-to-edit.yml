@@ -11,6 +11,11 @@ finding: |-
   The list on the left matches the pages of the website.
   Site settings holds what appears on every page: this year's dates and place, the theme verse, teachers, tuition, registration links and the announcement bar across the top.
   Each page then has its own entry: Home page, Registration page, Contact page, Questions and answers, 2027 schedule, What to Bring, Location, History and the archive pages.
+edit_mode: |-
+  You can also start from the website itself. Open any page of glcbs.org and add ?edit to the end of the address, for example www.glcbs.org/?edit or www.glcbs.org/location/?edit.
+  Each part of the page you can change then shows an orange Edit button. It opens the right entry here in a new tab, and its small print names the boxes to change.
+  Edit mode stays on for that browser while you move around the site. Press Turn off edit mode at the bottom of the page, or add ?edit=off to an address, to turn it off. Visitors never see the buttons.
+  Text with no Edit button is part of the page design. Ask Nicolas to change it.
 editing: |-
   Open an entry and change the text in its boxes. The grey line under a box explains how to fill it in.
   Where a box says so, put two stars around words for bold (**like this**) and write a link as [words to show](https://address).
