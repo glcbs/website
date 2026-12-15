@@ -5,15 +5,15 @@ title: Great Lakes Christadelphian Bible School
 description: A week of Bible study and fellowship for the whole family each summer at Manchester University in North Manchester, Indiana. GLCBS 2027 is July 3 to 10.
 cta: false
 ---
-{% from "photos.njk" import row %}
-<header class="hero home"><div class="w"><h1>{{ site.name }}</h1><p class="l">A week of Bible study and fellowship for the whole family, every summer since 1968.</p><div class="br"><a class="b bs" href="#upcoming">GLCBS {{ site.event.year }}</a><a class="tl" href="#listen">Listen to past classes</a></div></div></header>
+<header class="hero home"><div class="w"><h1>{{ site.name }}</h1><p class="l">A week of Bible study and fellowship for the whole family, every summer since 1968.</p><div class="br"><a class="b bs" href="#upcoming">GLCBS {{ site.event.year }}</a><a class="b bg" href="#week">What the week is like</a></div></div></header>
 
 <section class="wh" id="upcoming"><div class="w"><div class="up"><div>
+<p class="up-k">Our 60th year</p>
 <h2>GLCBS {{ site.event.year }}</h2>
 <p class="up-d s">{{ site.event.dates }}</p>
 <p class="up-p">{{ site.event.dates_note }} at {{ site.event.place }}, {{ site.event.place_note }}. {% if site.registration.open %}Registration is open.{% else %}Registration opens {{ site.registration.opens }}.{% endif %}</p>
 <div class="br">{% if site.registration.open %}<a class="b bd" href="/registration/">Register now</a>{% else %}<a class="b bd" target="_blank" rel="noopener" href="{{ site.newsletter_url }}">Get registration updates</a>{% endif %}<a class="b bo" href="/schedule/">See the schedule</a></div>
-<ul class="up-l"><li><a href="/registration/">Registration and tuition</a></li><li><a href="/location/">Location and travel</a></li><li><a href="/what-to-bring/">What to bring</a></li><li><a href="/faq/">Questions and answers</a></li></ul>
+<p class="up-s">Plan ahead: <a href="/registration/">registration</a>, <a href="/location/">location</a>, <a href="/what-to-bring/">what to bring</a> and <a href="/faq/">questions</a>.</p>
 </div><div>
 <h3>Teachers</h3>
 <ul class="tn up-t">{% for t in site.teachers %}<li><b>{{ t.name }}</b><span>{{ t.from }}</span></li>{% endfor %}</ul>
@@ -22,8 +22,7 @@ cta: false
 
 <section id="week"><div class="w"><div class="hd"><h2>What the week is like</h2><p>Families, young people and grandparents spend a week together on a quiet campus. Mornings are for Bible classes at every age. The rest of the day is for meals together, sports, choir and time with friends.</p></div>
 <div class="g3">{% for c in [["class-youth","Teenagers smiling in their classroom before a morning class","Mornings in class","Three teachers lead the adult classes, with separate classes for young adults and a youth program from pre-kindergarten through high school."],["dining-room","Families eating together in the university dining room","Meals together","Everyone eats together in the university dining room, with snacks and fellowship there in the evening."],["lawn-games","Children playing games on the campus lawn","Afternoons and evenings","Sports, choir practice and Bible readings in the afternoon. Assemblies, quiz night and fellowship in the evening."]] %}<article class="pc np"><img loading="lazy" src="/assets/img/glcbs/{{ c[0] }}-s.jpg" width="900" height="600" alt="{{ c[1] }}"><div><h3>{{ c[2] }}</h3><p>{{ c[3] }}</p></div></article>{% endfor %}</div>
-{{ row("week", [["walking-together","Walking across campus together after an assembly"],["school-picture","The Bible school picture in front of Funderburg Library"],["watching-field-day","Families watching Field Day from the steps"],["bench","Catching up on a bench in the evening"]]) }}
-<p class="note" style="margin-top:24px">New to GLCBS? Everyone is welcome. The <a href="/faq/">questions and answers</a> page covers cost, travel and what to pack.</p></div></section>
+</div></section>
 
 <section class="sixty"><div class="w r"><div class="n s" aria-hidden="true">60</div><div class="x"><h2>Sixty years of GLCBS</h2><p>Twenty-two brothers and sisters met in Crystal Lake, Illinois, in August 1967 and voted to start a Midwest Bible school. GLCBS {{ site.event.year }} marks 60 years, from Rockford College to Manchester University.</p><div class="br"><a class="b bd" href="/archive/glcbs-history/">Explore the history</a><a class="b bo" href="/archive/glcbs-history/#questions">Share a memory</a></div></div></div></section>
 

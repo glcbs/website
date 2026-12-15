@@ -236,3 +236,9 @@ img{background:var(--surface2)}
 /* history: keep the gold stripe above the clippings overlay, and give the ask box room under the header */
 .hero-clips:after{z-index:3}
 @media(max-width:600px){.tu{grid-template-columns:1fr 1fr}}
+
+/* Homepage, Dec 2026: 60th year label, links sentence, header photo framed on the campus */
+.up-k{margin:0 0 6px;font-size:14px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-text)}
+.up-s{margin:22px 0 0;font-size:17px;color:var(--muted)}.up-s a{font-weight:600}
+.hero.home{background-repeat:no-repeat;background-size:auto,max(100%,2436px) auto;background-position:0 0,center 90%}
+@media(max-width:760px){.hero.home{background-size:auto,auto 140%;background-position:0 0,center 90%}}
