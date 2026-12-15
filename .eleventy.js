@@ -12,6 +12,10 @@ module.exports = function (cfg) {
   cfg.addFilter("json", (v) => JSON.stringify(v).replace(/</g, "\\u003c"));
   cfg.addFilter("strip", strip);
   cfg.addFilter("plain", (s) => strip(md.renderInline(String(s || ""))));
+  // Lowest and highest tuition from site.yml ("Free" counts as 0), for the Event offer.
+  const prices = (t) => (t || []).map((x) => (/free/i.test(x.price) ? 0 : Number(String(x.price).replace(/[^0-9.]/g, "")))).filter((n) => !isNaN(n));
+  cfg.addFilter("tuitionLow", (t) => Math.min(...prices(t)));
+  cfg.addFilter("tuitionHigh", (t) => Math.max(...prices(t)));
   cfg.addFilter("slug", (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60));
   return { dir: { input: "src", output: "_site", includes: "_includes", data: "_data" }, htmlTemplateEngine: "njk", markdownTemplateEngine: "njk" };
 };
