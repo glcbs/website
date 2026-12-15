@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{% if page.url == "/" %}{{ site.name }} (GLCBS){% else %}{{ seo_title or title }} | {{ site.name }}{% endif %}</title>
-{% set desc = description or lead or site.description %}{% set share = header_photo or (headerPhotos[header] if header and headerPhotos[header] else "/assets/img/hero-campus.jpg") %}
+{% set desc = description or lead or site.description %}{% set share = og_image or header_photo or (headerPhotos[header] if header and headerPhotos[header] else "/assets/img/hero-campus.jpg") %}
 <meta name="description" content="{{ desc }}">
 {% if noindex or build.preview %}<meta name="robots" content="noindex">
 {% endif %}<link rel="canonical" href="{{ site.url }}{{ page.url }}">
@@ -15,7 +15,11 @@
 <meta property="og:description" content="{{ desc }}">
 <meta property="og:url" content="{{ site.url }}{{ page.url }}">
 <meta property="og:image" content="{{ site.url }}{{ share }}">
+{% if og_image %}<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+{% endif %}<meta property="og:image:alt" content="{{ seo_title or title or site.name }}, {{ site.name }}">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{{ site.url }}{{ share }}">
 <meta name="theme-color" content="#6E1F2B">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">

@@ -3,6 +3,7 @@ layout: base.njk
 pagination: {data: years, size: 1, alias: y}
 permalink: "/archive/glcbs-{{ y.year }}/"
 eleventyComputed:
+  og_image: "/assets/img/og/glcbs-{{ y.year }}.jpg"
   title: "GLCBS {{ y.year }}"
   heading: "GLCBS {{ y.year }}"
   lead: "{{ y.summary }}"
