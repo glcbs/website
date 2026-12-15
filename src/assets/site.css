@@ -251,3 +251,6 @@ img{background:var(--surface2)}
 @media(max-width:600px){footer{padding:44px 0 24px}footer .r{gap:28px 20px}footer .a{flex-basis:100%}footer nav{flex:1 1 140px;gap:0}footer nav b{margin-bottom:4px}footer nav a{display:block;padding:9px 0}.fb{margin-top:28px;flex-direction:column}}
 @media(max-width:480px){section{padding:44px 0}.w{padding:0 20px}#week .g3{margin:0 -20px;padding:0 20px 10px;scroll-padding:0 20px}h2{font-size:26px}ul.lk li a{padding:14px 16px}}
 @media(max-width:600px){.calc .days{flex-wrap:wrap;overflow:visible;gap:8px}.calc .cs{gap:0}.calc .cd{flex:1 0 30px;gap:4px}.calc .cd small{font-size:12px}.calc .ch{width:24px;height:22px;font-size:13px}.calc .mn{display:none}.calc-total{padding:16px 18px}.calc-total b{font-size:28px}}
+
+/* footer social icons (Dec 2026) */
+footer .soc{list-style:none;margin:20px 0 0;padding:0;display:flex;gap:12px}footer .soc a{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--band-line);color:#fff;text-decoration:none;transition:background .15s,color .15s,border-color .15s}footer .soc a:hover{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}footer .soc svg{width:22px;height:22px;display:block}
