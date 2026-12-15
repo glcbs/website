@@ -242,3 +242,12 @@ img{background:var(--surface2)}
 .up-s{margin:22px 0 0;font-size:17px;color:var(--muted)}.up-s a{font-weight:600}
 .hero.home{background-repeat:no-repeat;background-size:auto,max(100%,2436px) auto;background-position:0 0,center 90%}
 @media(max-width:760px){.hero.home{background-size:auto,auto 140%;background-position:0 0,center 90%}}
+/* phone polish (Dec 2026): bigger menu rows, homepage photo framing, swipeable week cards, easier footer links, calculator fits a phone */
+@media(max-width:900px){#mt{font-size:16px;padding:9px 16px;min-height:44px}.sr-m{padding:11px}.top .w{gap:4px}.nav{padding:4px 24px 20px;box-shadow:0 14px 28px rgba(0,0,0,.28);max-height:calc(100vh - 64px);overflow-y:auto}.nav li+li{border-top:1px solid rgba(255,255,255,.16)}.nav a,.nav summary{font-size:18px;padding:15px 2px;border-radius:0}.nav a[aria-current]{box-shadow:inset 4px 0 var(--accent);padding-left:14px}}
+@media(max-width:760px){.hero.home{background-size:auto,cover;background-position:0 0,50% 100%}}
+@media(max-width:600px){.hero.home{min-height:0;padding:56px 0 64px}.hero.home .br{margin-top:20px}.hero.home .b{flex:1 1 auto;text-align:center}}
+@media(max-width:600px){#week .g3{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -24px;padding:0 24px 10px;scroll-padding:0 24px}#week .pc{flex:0 0 84%;scroll-snap-align:start}#week .pc>div{padding:16px 18px 20px}}
+@media(max-width:480px){.up-t{grid-template-columns:1fr;gap:10px}.up-t li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px;border-bottom:1px solid var(--line);padding-bottom:10px}}
+@media(max-width:600px){footer{padding:44px 0 24px}footer .r{gap:28px 20px}footer .a{flex-basis:100%}footer nav{flex:1 1 140px;gap:0}footer nav b{margin-bottom:4px}footer nav a{display:block;padding:9px 0}.fb{margin-top:28px;flex-direction:column}}
+@media(max-width:480px){section{padding:44px 0}.w{padding:0 20px}#week .g3{margin:0 -20px;padding:0 20px 10px;scroll-padding:0 20px}h2{font-size:26px}ul.lk li a{padding:14px 16px}}
+@media(max-width:600px){.calc .days{flex-wrap:wrap;overflow:visible;gap:8px}.calc .cs{gap:0}.calc .cd{flex:1 0 30px;gap:4px}.calc .cd small{font-size:12px}.calc .ch{width:24px;height:22px;font-size:13px}.calc .mn{display:none}.calc-total{padding:16px 18px}.calc-total b{font-size:28px}}

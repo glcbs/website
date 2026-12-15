@@ -4,6 +4,9 @@ try{var eq=location.search,eon=localStorage.getItem('glcbs-edit')==='1';if(/[?&]
 if(eon){var es=document.createElement('script'),ev=document.currentScript&&document.currentScript.src.split('?')[1];es.src='/assets/edit.js'+(ev?'?'+ev:'');document.body.appendChild(es)}}catch(e){}
 var b=document.getElementById('mt'),n=document.getElementById('nav');
 if(b)b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+/* phone menu: a tap outside it, or on one of its links, closes it */
+if(b)document.addEventListener('click',function(e){if(n.classList.contains('open')&&!n.contains(e.target)&&!b.contains(e.target)){n.classList.remove('open');b.setAttribute('aria-expanded','false')}});
+if(n)n.addEventListener('click',function(e){if(e.target.closest('a')&&n.classList.contains('open')){n.classList.remove('open');b.setAttribute('aria-expanded','false')}});
 /* phone menu: Escape closes it and puts focus back on the Menu button */
 if(b)document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.focus()}});
 document.querySelectorAll('iframe.emb').forEach(function(f){function fit(){try{var d=f.contentDocument;f.style.height=Math.max(d.body.scrollHeight,d.body.offsetHeight)+2+'px'}catch(e){}}f.addEventListener('load',function(){fit();setTimeout(fit,500);setTimeout(fit,2000)});window.addEventListener('resize',fit)});
