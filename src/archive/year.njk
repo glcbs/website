@@ -1,6 +1,6 @@
 ---
 layout: base.njk
-pagination: {data: years, size: 1, alias: y}
+pagination: {data: years, size: 1, alias: y, addAllPagesToCollections: true}
 permalink: "/archive/glcbs-{{ y.year }}/"
 eleventyComputed:
   og_image: "/assets/img/og/glcbs-{{ y.year }}.jpg"
