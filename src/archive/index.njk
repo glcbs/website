@@ -1,0 +1,19 @@
+---
+og_image: /assets/img/og/history.jpg
+layout: base.njk
+permalink: /archive/
+title: Past years
+seo_title: Past Years of GLCBS
+description: Classes, teachers, theme verses and resources from recent Great Lakes Christadelphian Bible School weeks, with recordings back to 2011 and group photos back to 1975.
+heading: Past years
+lead: Look back at recent weeks of GLCBS, with the classes, teachers, theme verses and resources from each summer.
+hero: b
+plain: true
+cta: true
+---
+<section class="wh"><div class="w"><div class="hd"><h2>Recent weeks</h2><p>Each week has its own page with its classes, teachers, resources and recordings.</p></div>
+<div class="g2">{% for y in years %}<a class="c" href="/archive/glcbs-{{ y.year }}/"><h3>GLCBS {{ y.year }}</h3><p class="uf">{{ y.summary.split(". ")[0] }}</p>{% if y.theme_reference %}<p>Theme verse: {{ y.theme_reference }}</p>{% endif %}{% if y.adult_classes %}<p>Adult classes: {% for c in y.adult_classes %}{{ c.teacher }}{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}<span class="em">See GLCBS {{ y.year }}</span></a>{% endfor %}</div></div></section>
+<section class="sand"><div class="w"><div class="hd"><h2>Earlier years</h2><p>For summers before {{ years[years.length - 1].year }}, these pages go back much further.</p></div>
+<div class="g3"><a class="c" href="/archive/glcbs-history/#explore"><h3>History</h3><p>Pick any summer from 1967 on to see where the school met and who taught.</p><span class="em">Explore the history</span></a>
+<a class="c" href="/archive/recordings/"><h3>Recordings</h3><p>Class recordings, free to hear, year by year back to 2011.</p><span class="em">Browse all recordings</span></a>
+<a class="c" href="/archive/group-photos/"><h3>Group photos</h3><p>The Bible school picture from each summer, back to 1975.</p><span class="em">See group photos</span></a></div></div></section>
