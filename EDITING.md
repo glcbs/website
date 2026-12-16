@@ -43,6 +43,7 @@ Every save is kept, so a mistake can always be put back. If something looks wron
 | Donation and newsletter links | Site settings | Donation link, Newsletter signup link |
 | Home page wording | Home page | |
 | Registration notes, check address, tax note | Registration page | |
+| Donate page wording | Donate page | |
 | Committee emails | Committee contacts | |
 | Rides and photo emails | Contact page | |
 | Questions and answers | Questions and answers (FAQ page) | |

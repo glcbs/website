@@ -10,7 +10,7 @@ signing_in: |-
 finding: |-
   The list on the left matches the pages of the website.
   Site settings holds what appears on every page: this year's dates and place, the theme verse, teachers, tuition, registration links and the announcement bar across the top.
-  Each page then has its own entry: Home page, Registration page, Contact page, Questions and answers, 2027 schedule, What to Bring, Location, History and the archive pages.
+  Each page then has its own entry: Home page, Registration page, Donate page, Contact page, Questions and answers, 2027 schedule, What to Bring, Location, History and the archive pages.
 edit_mode: |-
   You can also start from the website itself. Open any page of glcbs.org and add ?edit to the end of the address, for example www.glcbs.org/?edit or www.glcbs.org/location/?edit.
   Each part of the page you can change then shows an orange Edit button. It opens the right entry here in a new tab, and its small print names the boxes to change.
