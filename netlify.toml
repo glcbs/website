@@ -22,3 +22,7 @@
   for = "/assets/*"
   [headers.values]
     Cache-Control = "public, max-age=86400"
+
+# Sends changed pages to IndexNow after each production deploy.
+[[plugins]]
+  package = "/netlify/plugins/indexnow"
