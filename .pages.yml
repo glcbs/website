@@ -140,6 +140,7 @@ content:
       - {name: check_text, label: Check note (the mailing address is on the Registration page), type: text}
       - {name: tax_heading, label: Nonprofit status heading, type: string}
       - {name: tax_text, label: Nonprofit status text, type: text}
+      - {name: ein, label: Tax ID number (EIN), type: string, description: 'Shows as "EIN:" under the Nonprofit status text. Leave empty to hide it.'}
       - {name: other_heading, label: Other ways to help heading, type: string}
       - {name: other_text, label: Other ways to help text, type: text}
   - name: contact_page
