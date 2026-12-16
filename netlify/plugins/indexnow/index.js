@@ -20,8 +20,18 @@ function htmlFiles(dir, out = []) {
 }
 
 module.exports = {
-  async onSuccess({ constants, utils }) {
+  async onSuccess(args) {
     if (process.env.CONTEXT !== "production") return;
+    try {
+      await ping(args);
+    } catch (e) {
+      console.log("IndexNow: skipped, " + e.message);
+    }
+  },
+};
+
+async function ping({ constants, utils }) {
+  {
     const publish = constants.PUBLISH_DIR;
     // Only pages that are in the sitemap (skips 404, search and noindex pages).
     const sitemap = fs.readFileSync(path.join(publish, "sitemap.xml"), "utf8");
@@ -57,5 +67,5 @@ module.exports = {
     } catch (e) {
       console.log("IndexNow: could not reach api.indexnow.org: " + e.message);
     }
-  },
-};
+  }
+}
