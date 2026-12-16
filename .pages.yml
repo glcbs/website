@@ -44,7 +44,7 @@ content:
         type: object
         fields:
           - {name: open, label: Registration is open (shows the form and payment links), type: boolean, description: 'Turn on when registration opens. The home page, Registration page and buttons switch over by themselves.'}
-          - {name: opens, label: 'Opening date shown before it opens (for example January 1, 2027)', type: string}
+          - {name: opens, label: 'Opening date shown before it opens (for example January 1, 2027)', type: string, description: 'Write it as month, day and year, like January 1, 2027. Google also reads this date as when registration opens.'}
           - {name: form_url, label: Registration form link, type: string, description: 'Full web address starting with https://.'}
           - {name: payment_url, label: Tuition payment link, type: string, description: 'Full web address starting with https://.'}
       - name: event
