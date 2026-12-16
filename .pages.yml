@@ -126,6 +126,7 @@ content:
     fields:
       - {name: intro, label: Introduction, type: text, description: 'Use **two stars** around words for bold, and [text](https://address) for a link. The donation link itself is in Site settings.'}
       - {name: button_label, label: Donate button label, type: string}
+      - {name: status_line, label: Line under the Donate buttons, type: string}
       - {name: give_heading, label: What your gift does heading, type: string}
       - name: give_cards
         label: What your gift does cards
@@ -137,7 +138,8 @@ content:
       - {name: when_heading, label: Give any time heading, type: string}
       - {name: when_text, label: Give any time text, type: text}
       - {name: check_text, label: Check note (the mailing address is on the Registration page), type: text}
-      - {name: tax_text, label: Tax status text, type: text}
+      - {name: tax_heading, label: Nonprofit status heading, type: string}
+      - {name: tax_text, label: Nonprofit status text, type: text}
       - {name: other_heading, label: Other ways to help heading, type: string}
       - {name: other_text, label: Other ways to help text, type: text}
   - name: contact_page

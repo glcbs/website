@@ -11,6 +11,8 @@ give_cards:
 check_text: Online gifts can be made with the Donate online button. If you would prefer to send a check, please mail it to
 when_heading: Give any time of year
 when_text: Donations are accepted at any time throughout the year, including during the week of the Bible school.
-tax_text: Donations to GLCBS are tax-deductible within the parameters of U.S. income tax laws. For how this works for tuition payments, see [GLCBS tax status](/registration/#tax-status). For questions about your specific tax situation, please consult a qualified tax advisor or CPA.
+status_line: GLCBS is a 501(c)(3) nonprofit, so your gift is tax-deductible as allowed by law.
+tax_heading: Nonprofit status
+tax_text: Great Lakes Christadelphian Bible School is recognized by the IRS as a tax-exempt nonprofit under section 501(c)(3) of the Internal Revenue Code and as a public charity under section 509(a)(2). Donations are tax-deductible as allowed by U.S. tax law. For how this works for tuition payments, see [GLCBS tax status](/registration/#tax-status). For questions about your specific tax situation, please consult a qualified tax advisor or CPA.
 other_heading: Other ways to help
 other_text: Volunteer time helps keep the week running too. If you would like to serve, [contact the committee](/contact/). Questions about giving? Email the Treasurer at [treasurer@glcbs.org](mailto:treasurer@glcbs.org).
