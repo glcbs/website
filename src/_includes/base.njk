@@ -6,7 +6,8 @@
 <title>{% if page.url == "/" %}{{ site.name }} (GLCBS) in the Midwest{% else %}{{ seo_title or title }} | {{ site.name }}{% endif %}</title>
 {% set desc = description or lead or site.description %}{% set share = og_image or header_photo or (headerPhotos[header] if header and headerPhotos[header] else "/assets/img/hero-campus.jpg") %}
 <meta name="description" content="{{ desc }}">
-{% if noindex or build.preview %}<meta name="robots" content="noindex">
+{% if page.url == "/" %}<meta name="msvalidate.01" content="C9F27DF68951CFDB1790148B30A425FD">
+{% endif %}{% if noindex or build.preview %}<meta name="robots" content="noindex">
 {% endif %}<link rel="canonical" href="{{ site.url }}{{ page.url }}">
 <meta property="og:site_name" content="{{ site.name }}">
 <meta property="og:locale" content="en_US">
