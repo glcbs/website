@@ -260,3 +260,5 @@ footer .soc{list-style:none;margin:20px 0 0;padding:0;display:flex;gap:12px}foot
 .pt-has .l{margin-top:14px;font-size:20px;line-height:1.5;max-width:34ch;text-wrap:pretty}
 .pt-ph{margin:24px 0 0;max-width:440px}.pt-ph img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}.pt-ph figcaption{margin-top:8px;font-size:14px;color:var(--muted)}
 @media(min-width:861px){.pt .pt-has{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,420px);column-gap:56px;align-items:center}.pt-has .pt-ph{margin:0}}
+/* Past years cards: two across with each year's photo */
+.pyc{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}.pyc .c img{display:block;width:100%;height:auto;border-radius:8px;margin:0 0 16px;border:1px solid var(--line)}

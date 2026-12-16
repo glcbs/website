@@ -530,7 +530,6 @@ content:
           - {name: title, label: Title, type: string}
           - {name: speaker, label: Speaker, type: string}
       - {name: live_url, label: YouTube link, type: string, description: 'Full web address starting with https://.'}
-      - {name: volunteers, label: Volunteers text, type: text}
       - name: info_cards
         label: Extra information cards
         type: object
