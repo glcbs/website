@@ -254,6 +254,6 @@ img{background:var(--surface2)}
 
 /* footer social icons (Dec 2026) */
 footer .soc{list-style:none;margin:20px 0 0;padding:0;display:flex;gap:12px}footer .soc a{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--band-line);color:#fff;text-decoration:none;transition:background .15s,color .15s,border-color .15s}footer .soc a:hover{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}footer .soc svg{width:22px;height:22px;display:block}
-/* group photo at the top of each week page */
-.yph{background:var(--surface);padding:20px 0 44px}.yph figure{margin:0;max-width:720px}.yph img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}.yph figcaption{margin-top:10px;font-size:15px;color:var(--muted)}
-@media(max-width:600px){.yph{padding:16px 0 32px}}
+/* group photo beside the title on each week page */
+.pt-ph{margin:20px 0 0;max-width:440px}.pt-ph img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}.pt-ph figcaption{margin-top:8px;font-size:14px;color:var(--muted)}
+@media(min-width:861px){.pt .pt-has{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,400px);column-gap:48px;align-items:start}.pt-has h1,.pt-has .l{grid-column:1}.pt-has .pt-ph{grid-column:2;grid-row:1 / span 2;margin:0}}
