@@ -1,0 +1,165 @@
+---
+layout: base.njk
+permalink: /registration-review/
+title: 2027 registration review
+seo_title: 2027 registration review
+description: A walkthrough of the draft 2027 registration form and records, for the registrar to review and leave notes.
+heading: 2027 registration review
+lead: A walk through the draft 2027 form, step by step, and the records it would give the registrar. Leave a note under any part that needs changing. Each note is sent to the committee as soon as you press Send.
+plain: true
+noindex: true
+cta: false
+---
+{% macro note(id, label) %}
+<form class="rv-n" name="registration-review" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/registration-review/?sent=1#{{ id }}">
+<input type="hidden" name="form-name" value="registration-review">
+<input type="hidden" name="section" value="{{ label }}">
+<input type="hidden" name="name" value="">
+<p hidden><label>Leave this empty <input name="bot-field"></label></p>
+<label for="n-{{ id }}">Your notes on {{ label | lower }}</label>
+<textarea id="n-{{ id }}" name="note" rows="3" placeholder="What is missing, wrong, or should be asked differently?"></textarea>
+<div class="rv-a"><button class="b" type="submit">Send note</button><span class="rv-m" role="status"></span></div>
+<ul class="rv-sent" hidden></ul>
+</form>
+{% endmacro %}
+{% set rt = calculator.rates %}
+<link rel="stylesheet" href="/assets/review.css?v={{ build.stamp }}">
+<section class="wh"><div class="w rv">
+
+<div class="rv-who">
+<label for="rv-name">Your name <small>Added to each note you send, so we know who it is from.</small></label>
+<input id="rv-name" type="text" autocomplete="name">
+<p class="rv-tip">Notes you send from this phone or computer are listed under each box, so you can see what you have already said. Nothing here registers anyone.</p>
+</div>
+
+<nav class="rv-toc" aria-label="Sections">
+<a href="#household">Household</a><a href="#person">Each person</a><a href="#stay">Stay</a><a href="#housing">Housing</a><a href="#review">Review and pay</a><a href="#records">Records</a><a href="#days">Nights and meals</a><a href="#beds">Halls and beds</a><a href="#reports">Reports</a><a href="#june">June list</a><a href="#questions">Questions</a><a href="#other">Anything else</a>
+</nav>
+
+<div class="rv-s" id="household">
+<span class="rv-k">Form · Step 1</span>
+<h2>The household</h2>
+<p>One person fills in the form for the whole household. These are asked once.</p>
+<ul class="rv-q"><li>Name, email and phone</li><li>Mailing address and country</li><li>Ecclesia or church</li><li>Emergency contact who is not attending</li><li>First time at GLCBS?</li></ul>
+{{ note("household", "The household") }}
+</div>
+
+<div class="rv-s" id="person">
+<span class="rv-k">Form · Step 2, repeats for each person</span>
+<h2>Each person</h2>
+<p>The family presses “Add another person” for each one. The questions change with the answers.</p>
+<ul class="rv-q"><li>First and last name</li><li>Age on the first day (in bands, so young children are exact)</li><li>Gender</li><li>T-shirt size</li></ul>
+<div class="rv-f">
+<div class="rv-b"><strong>Under 18</strong>Is a parent or guardian attending? If not: the sponsor's name and email, and a reminder to send the sponsorship form to the registrar.</div>
+<div class="rv-b"><strong>13 or older</strong>Baptized? Then an optional, folded section for volunteering (teaching, activities, music, general) and activities they plan to join.</div>
+<div class="rv-b"><strong>Everyone</strong>Dietary needs: dairy free, gluten free, vegetarian, nut allergy, or other.</div>
+</div>
+{{ note("person", "Each person") }}
+</div>
+
+<div class="rv-s" id="stay">
+<span class="rv-k">Form · Step 2</span>
+<h2>How long they are staying</h2>
+<div class="rv-f">
+<div class="rv-b"><strong>Full week</strong>Tuition by age.</div>
+<div class="rv-b"><strong>Part of the week</strong>Arriving day and first meal, leaving day and last meal. Meals and nights are counted.</div>
+<div class="rv-b"><strong>First weekend only</strong>Saturday dinner to Sunday lunch, one night.</div>
+<div class="rv-b"><strong>Meals only</strong>Tick each meal. No room questions.</div>
+</div>
+<div class="rv-t"><table>
+<thead><tr><th>Full week tuition</th><th class="n">Price</th></tr></thead>
+<tbody>{% for t in site.tuition %}<tr><td>{{ t.ages }}</td><td class="n">{{ t.price }}</td></tr>{% endfor %}</tbody>
+</table>
+<table>
+<thead><tr><th>Part of the week</th><th class="n">Price</th></tr></thead>
+<tbody><tr><td>Breakfast</td><td class="n">${{ rt.breakfast }}</td></tr><tr><td>Lunch or dinner</td><td class="n">${{ rt.lunch }}</td></tr><tr><td>Each night</td><td class="n">${{ rt.night }}</td></tr><tr><td>First weekend only</td><td class="n">${{ rt.dinner + rt.breakfast + rt.lunch + rt.night }}</td></tr></tbody>
+</table></div>
+<p class="rv-p">The prices are this year's amounts on the website until the 2027 prices are set. A part week never costs more than the full week for that age, and under 5 is always free.</p>
+{{ note("stay", "Length of stay and prices") }}
+</div>
+
+<div class="rv-s" id="housing">
+<span class="rv-k">Form · Step 2</span>
+<h2>Housing questions</h2>
+<p>Asked for everyone staying overnight, which is every choice except meals only.</p>
+<ul class="rv-q"><li>Who in the household to room with, plus any other names</li><li>Linens, $25</li><li>Accessible room, and what they need</li><li>Medical fridge, $40 for the week (5 available)</li><li>When two or more in the household stay overnight: would they like adjoining rooms?</li></ul>
+{{ note("housing", "Housing questions") }}
+</div>
+
+<div class="rv-s" id="review">
+<span class="rv-k">Form · Step 3</span>
+<h2>Review, total and payment</h2>
+<ul class="rv-q"><li>Each person's cost, line by line, and the household total</li><li>Ask about financial assistance</li><li>Anything else the registrar should know</li></ul>
+<p>After sending, the family sees their total and the exact items to choose on the Zeffy payment page, so the amounts match. They can mail a check instead. If they asked about financial assistance, the treasurer contacts them before they pay.</p>
+{{ note("review", "Review and payment") }}
+</div>
+
+<div class="rv-s" id="records">
+<span class="rv-k">What you receive</span>
+<h2>The registration records</h2>
+<p>Each form becomes one household and one row per person, in one Google Sheet. Every person row carries a household number, so a family stays together when you sort or filter.</p>
+<div class="rv-f">
+<div class="rv-b"><strong>Households</strong>Household number, contact, email, home, ecclesia, number of people, total, paid, balance, how they pay, assistance requested, date sent.</div>
+<div class="rv-b"><strong>People</strong>Person number, household, name, age, age group, stay, arrives, leaves, room with, linens, fridge, room needs, diet, sponsor, volunteering, cost, bed.</div>
+<div class="rv-b"><strong>Payments</strong>Zeffy receipts and checks, matched by the household number the family copies into Zeffy.</div>
+</div>
+<p class="rv-p">Roommate requests are checked both ways. When two people name each other the row says “Match”. A one-sided request, or a name that has not registered, is flagged for you.</p>
+{{ note("records", "The registration records") }}
+</div>
+
+<div class="rv-s" id="days">
+<span class="rv-k">What you receive</span>
+<h2>Nights and meals</h2>
+<p>For part-week, first weekend and meals-only people, one line per person per day shows breakfast, lunch, dinner and whether they sleep on site. Full week people count for every night and meal. These add up into the daily counts for Manchester.</p>
+<div class="rv-t"><table class="rv-d">
+<thead><tr><th>Example</th>{% for d in calculator.days %}<th>{{ d.label | replace(" Jul ", " ") }}</th>{% endfor %}</tr></thead>
+<tbody><tr><td>Part week, Sunday dinner to Wednesday lunch</td><td></td><td>D · night</td><td>BLD · night</td><td>BLD · night</td><td>BL</td><td></td><td></td><td></td></tr>
+<tr><td>First weekend only</td><td>D · night</td><td>BL</td><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody>
+</table></div>
+{{ note("days", "Nights and meals") }}
+</div>
+
+<div class="rv-s" id="beds">
+<span class="rv-k">What you receive</span>
+<h2>Halls and beds</h2>
+<p>Every bed gets its own line, taken from your Oakwood, Helman and Garver room sheets, so beds are assigned in the same rooms you use now.</p>
+<div class="rv-t"><table>
+<thead><tr><th>Hall</th><th>Layout</th><th class="n">Rooms</th><th class="n">Beds</th></tr></thead>
+<tbody>
+<tr><td>Oakwood</td><td>3 floors, suites of A and B rooms with 2 beds each, plus a few single rooms</td><td class="n">69</td><td class="n">133</td></tr>
+<tr><td>Helman</td><td>Same layout as Oakwood</td><td class="n">69</td><td class="n">133</td></tr>
+<tr><td>Garver</td><td>Ground and 3 floors, corridor rooms, mostly doubles, a few triples and one 4-bed room; two wings per floor</td><td class="n">137</td><td class="n">278</td></tr>
+</tbody></table></div>
+<p class="rv-p">Each bed has a number like OAK-105A-1. A bed assignment row has the same columns as your dorm sheets: first name, last name, room, key code, superscript, date and time out, initials, date and time in, initials, plus the person number and nights. Conference staff rooms (Oakwood and Helman 112, 202 and 316; Garver 48 and 116) start out held.</p>
+{{ note("beds", "Halls and beds") }}
+</div>
+
+<div class="rv-s" id="reports">
+<span class="rv-k">What you receive</span>
+<h2>Reports</h2>
+<ul class="rv-q"><li>Friday arrivals, with time, hall and room</li><li>Nightly headcount by hall</li><li>Meal counts by day</li><li>Roommate requests to sort out</li><li>Sponsor forms missing</li><li>Balances due and assistance requests</li><li>Accessible rooms, diets and allergies</li><li>A printable sheet for each hall floor</li></ul>
+{{ note("reports", "Reports") }}
+</div>
+
+<div class="rv-s" id="june">
+<span class="rv-k">Your June list</span>
+<h2>The five changes you asked for</h2>
+<ul class="rv-q rv-ok"><li>Sponsor name if under 18: asked when no parent or guardian is attending.</li><li>Arrival and departure for part-time: arriving meal and last meal.</li><li>First weekend only: its own choice.</li><li>Meals only: its own choice, with no room questions.</li><li>Automatic totals: per meal and per night, for each person and the household.</li></ul>
+{{ note("june", "Your June list") }}
+</div>
+
+<div class="rv-s" id="questions">
+<span class="rv-k">Questions for you</span>
+<h2>What we do not know yet</h2>
+<ul class="rv-q"><li>Which rooms are accessible in each hall? The room sheets do not mark them.</li><li>What does the Superscript column in the dorm sheets mean?</li><li>Are suites and Garver wings set as men's or women's each year, and who decides?</li><li>Do children 0 to 4 get their own bed, or share a parent's?</li><li>Are Helman 202 and 316 held every year, and for whom?</li><li>Should a bed be held for someone before they pay, and for how long?</li><li>Should first weekend only end at Sunday lunch, or at Monday breakfast as the website's calculator has it?</li></ul>
+{{ note("questions", "Questions for you") }}
+</div>
+
+<div class="rv-s" id="other">
+<h2>Anything else</h2>
+<p>Something we have not covered, or a report you build today that is not listed.</p>
+{{ note("other", "Anything else") }}
+</div>
+
+</div></section>
+<script src="/assets/review.js?v={{ build.stamp }}" defer></script>
