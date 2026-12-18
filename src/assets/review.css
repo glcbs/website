@@ -29,3 +29,4 @@
 .rv-sent li{background:var(--tint);color:var(--on-tint);border-radius:8px;padding:8px 12px;font-size:15px;white-space:pre-wrap}
 .rv-sent li small{display:block;opacity:.8;font-size:13px}
 @media(max-width:600px){.rv-s{padding:18px 16px 14px}.rv-s h2{font-size:24px}}
+.rv-s h3{font-size:1.1rem;margin:1.1rem 0 .4rem;color:var(--heading)}
