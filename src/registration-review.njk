@@ -5,7 +5,7 @@ title: 2027 registration review
 seo_title: 2027 registration review
 description: A walkthrough of the draft 2027 registration form and records, for the registrar to review and leave notes.
 heading: 2027 registration review
-lead: A walk through the draft 2027 form, step by step, and the records it would give the registrar. Leave a note under any part that needs changing. Each note is sent to the committee as soon as you press Send.
+lead: A walk through the draft 2027 form, step by step, and the records it would give the registrar. Leave a note under any part that needs changing. Each note is sent as soon as you press Send.
 plain: true
 noindex: true
 cta: false
@@ -16,7 +16,7 @@ cta: false
 <input type="hidden" name="section" value="{{ label }}">
 <input type="hidden" name="name" value="">
 <p hidden><label>Leave this empty <input name="bot-field"></label></p>
-<label for="n-{{ id }}">Your notes on {{ label | lower }}</label>
+<label for="n-{{ id }}">Your notes on {{ label | lower | replace("june", "June") }}</label>
 <textarea id="n-{{ id }}" name="note" rows="3" placeholder="What is missing, wrong, or should be asked differently?"></textarea>
 <div class="rv-a"><button class="b" type="submit">Send note</button><span class="rv-m" role="status"></span></div>
 <ul class="rv-sent" hidden></ul>
@@ -74,7 +74,7 @@ cta: false
 <thead><tr><th>Part of the week</th><th class="n">Price</th></tr></thead>
 <tbody><tr><td>Breakfast</td><td class="n">${{ rt.breakfast }}</td></tr><tr><td>Lunch or dinner</td><td class="n">${{ rt.lunch }}</td></tr><tr><td>Each night</td><td class="n">${{ rt.night }}</td></tr><tr><td>First weekend only</td><td class="n">${{ rt.dinner + rt.breakfast + rt.lunch + rt.night }}</td></tr></tbody>
 </table></div>
-<p class="rv-p">The prices are this year's amounts on the website until the 2027 prices are set. A part week never costs more than the full week for that age, and under 5 is always free.</p>
+<p class="rv-p">These are the prices on the website today, used here until the 2027 prices are confirmed. A part week never costs more than the full week for that age, and under 5 is always free.</p>
 {{ note("stay", "Length of stay and prices") }}
 </div>
 
