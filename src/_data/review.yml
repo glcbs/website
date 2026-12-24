@@ -1,0 +1,5 @@
+# Web app address of the Apps Script attached to the Google Sheet
+# "GLCBS 2027 registration review notes" (GLCBS Drive). Each note on
+# /registration-review/ is sent here as well as to Netlify Forms.
+# Leave empty to send to Netlify only. Script: tools/review-notes-apps-script.js
+sheet_url: ""

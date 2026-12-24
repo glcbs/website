@@ -2,6 +2,8 @@
   var KEY='glcbs-review-notes',NK='glcbs-review-name';
   var nm=document.getElementById('rv-name'),box=nm.closest('.rv-who'),prog=document.querySelector('.rv-prog');
   var forms=[].slice.call(document.querySelectorAll('form.rv-n'));
+  var SHEET=(document.querySelector('[data-sheet]')||{dataset:{}}).dataset.sheet||'';
+  function anyOk(ps){return new Promise(function(ok,no){var left=ps.length;ps.forEach(function(p){p.then(ok,function(){if(!--left)no()})})})}
   function load(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return {}}}
   function save(s){try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}}
   function sec(f){return f.elements.namedItem('section').value}
@@ -32,8 +34,9 @@
     ta.value=text;
     var body=new URLSearchParams(new FormData(f)).toString();
     btns.forEach(function(b){b.disabled=true});msg.textContent='Sending…';
-    fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body}).then(function(r){
-      if(!r.ok)throw new Error(r.status);
+    var toNetlify=fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body}).then(function(r){if(!r.ok)throw new Error(r.status)});
+    var toSheet=SHEET?fetch(SHEET,{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body}):Promise.reject(new Error('no sheet'));
+    anyOk([toNetlify,toSheet]).then(function(){
       var s=load();
       (s[sec(f)]=s[sec(f)]||[]).push({note:text,at:new Date().toLocaleString([], {month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})});
       save(s);ta.value='';show(f);progress();msg.textContent='Sent. Thank you.';
