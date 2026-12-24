@@ -30,3 +30,6 @@
 .rv-sent li small{display:block;opacity:.8;font-size:13px}
 @media(max-width:600px){.rv-s{padding:18px 16px 14px}.rv-s h2{font-size:24px}}
 .rv-s h3{font-size:1.1rem;margin:1.1rem 0 .4rem;color:var(--heading)}
+.rv-ql{margin:12px 0 0;padding-left:1.4em;display:grid;gap:14px}.rv-ql li::marker{font-weight:700;color:var(--heading)}
+.rv-qt{margin:0;font-weight:600;color:var(--heading)}.rv-ql .rv-n{margin-top:8px;padding-top:0;border-top:0}.rv-ql .rv-n label{font-size:15px;font-weight:500;color:var(--muted2)}
+.rv-who.rv-need input{border-color:var(--deep);outline:3px solid var(--deep)}

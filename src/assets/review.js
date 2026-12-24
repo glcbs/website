@@ -18,7 +18,10 @@
       var ta=f.elements.namedItem('note'),msg=f.querySelector('.rv-m'),btn=f.querySelector('button');
       var text=ta.value.trim();
       if(!text){msg.textContent='Type a note first.';ta.focus();return}
-      f.elements.namedItem('name').value=nm.value.trim();
+      var who=nm.value.trim(),box=nm.closest('.rv-who');
+      if(!who){msg.textContent='Add your name at the top of the page first.';box.classList.add('rv-need');nm.focus();box.scrollIntoView({behavior:'smooth',block:'center'});return}
+      box.classList.remove('rv-need');
+      f.elements.namedItem('name').value=who;
       var body=new URLSearchParams(new FormData(f)).toString();
       btn.disabled=true;msg.textContent='Sending…';
       fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body}).then(function(r){
