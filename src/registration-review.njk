@@ -5,12 +5,12 @@ title: 2027 registration review
 seo_title: 2027 registration review
 description: A walkthrough of the draft 2027 registration form and records, for the registrar to review and leave notes.
 heading: 2027 registration review
-lead: A walk through the draft 2027 form, step by step, and the records it would give the registrar. Leave a note under any part that needs changing. Each note is sent as soon as you press Send.
+lead: The draft 2027 registration form, step by step, and the records and reports it would give the registrar. Tell us what works and what should change.
 plain: true
 noindex: true
 cta: false
 ---
-{% macro note(id, part, rows=3, ph="What is missing, wrong, or should be asked differently?") %}
+{% macro note(id, part, rows=3, ph="What is missing, wrong, or should be asked differently?", ok=true) %}
 <form class="rv-n" name="registration-review" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/registration-review/?sent=1#{{ id }}">
 <input type="hidden" name="form-name" value="registration-review">
 <input type="hidden" name="section" value="{{ part }}">
@@ -18,7 +18,7 @@ cta: false
 <p hidden><label>Leave this empty <input name="bot-field"></label></p>
 <label for="n-{{ id }}">Your note</label>
 <textarea id="n-{{ id }}" name="note" rows="{{ rows }}" placeholder="{{ ph }}"></textarea>
-<div class="rv-a"><button class="b" type="submit">Send note</button><span class="rv-m" role="status"></span></div>
+<div class="rv-a">{% if ok %}<button class="b bo rv-ok-b" type="button">Looks right</button>{% endif %}<button class="b bd" type="submit">{% if ok %}Send note{% else %}Send answer{% endif %}</button><span class="rv-m" role="status"></span></div>
 <ul class="rv-sent" hidden></ul>
 </form>
 {% endmacro %}
@@ -27,14 +27,28 @@ cta: false
 <section class="wh"><div class="w rv">
 
 <div class="rv-who">
-<label for="rv-name">Your name <small>Needed before you send a note, so we know who it is from.</small></label>
+<h2 class="rv-h">How this works</h2>
+<ol class="rv-how"><li>Type your name below.</li><li>Read each part. If it is right, press <strong>Looks right</strong>. If not, write what should change and press <strong>Send note</strong>.</li><li>Answer the questions near the end that you can.</li></ol>
+<p class="rv-tip">Each part sends on its own, so you can stop and come back later on the same phone or computer. Nothing here registers anyone.</p>
+<label for="rv-name">Your name</label>
 <input id="rv-name" type="text" autocomplete="name">
-<p class="rv-tip">Notes you send from this phone or computer are listed under each box, so you can see what you have already said. Nothing here registers anyone.</p>
+<p class="rv-prog" aria-live="polite"></p>
 </div>
 
 <nav class="rv-toc" aria-label="Sections">
-<a href="#household">Household</a><a href="#person">Each person</a><a href="#stay">Stay</a><a href="#housing">Housing</a><a href="#review">Review and pay</a><a href="#records">Records</a><a href="#days">Nights and meals</a><a href="#beds">Halls and beds</a><a href="#reports">Reports</a><a href="#june">June list</a><a href="#questions">Questions</a><a href="#other">Anything else</a>
+<div><span>Start here</span><a href="#june">Your June list</a></div>
+<div><span>The form families fill in</span><a href="#household">Household</a><a href="#person">Each person</a><a href="#stay">Stay and prices</a><a href="#housing">Housing</a><a href="#review">Review and pay</a></div>
+<div><span>What you receive</span><a href="#records">Records</a><a href="#days">Nights and meals</a><a href="#beds">Halls and beds</a><a href="#reports">Reports</a></div>
+<div><span>For you</span><a href="#questions">Questions</a><a href="#other">Anything else</a></div>
 </nav>
+
+<div class="rv-s" id="june">
+<span class="rv-k">Start here</span>
+<h2>The five changes you asked for in June</h2>
+<p>All five are in the new form. Each one is shown in its place further down.</p>
+<ul class="rv-q rv-ok"><li>Sponsor name if under 18: asked when no parent or guardian is attending.</li><li>Arrival and departure for part-time: arriving meal and last meal.</li><li>First weekend only: its own choice.</li><li>Meals only: its own choice, with no room questions.</li><li>Automatic totals: per meal and per night, for each person and the household.</li></ul>
+{{ note("june", "Your June list") }}
+</div>
 
 <div class="rv-s" id="household">
 <span class="rv-k">Form · Step 1</span>
@@ -151,12 +165,6 @@ cta: false
 {{ note("reports", "Records: Reports") }}
 </div>
 
-<div class="rv-s" id="june">
-<span class="rv-k">Your June list</span>
-<h2>The five changes you asked for</h2>
-<ul class="rv-q rv-ok"><li>Sponsor name if under 18: asked when no parent or guardian is attending.</li><li>Arrival and departure for part-time: arriving meal and last meal.</li><li>First weekend only: its own choice.</li><li>Meals only: its own choice, with no room questions.</li><li>Automatic totals: per meal and per night, for each person and the household.</li></ul>
-{{ note("june", "Your June list") }}
-</div>
 
 <div class="rv-s" id="questions">
 <span class="rv-k">Questions for you</span>
@@ -164,27 +172,28 @@ cta: false
 <p>Answer whichever you can. Each answer is sent with its question.</p>
 <ol class="rv-ql">
 <li id="q1"><p class="rv-qt">Which rooms are accessible in each hall? The room sheets do not mark them.</p>
-{{ note("q1", "Question 1: Which rooms are accessible in each hall? The room sheets do not mark them.", 2, "Your answer") }}</li>
+{{ note("q1", "Question 1: Which rooms are accessible in each hall? The room sheets do not mark them.", 2, "Your answer", false) }}</li>
 <li id="q2"><p class="rv-qt">What does the Superscript column in the dorm sheets mean?</p>
-{{ note("q2", "Question 2: What does the Superscript column in the dorm sheets mean?", 2, "Your answer") }}</li>
+{{ note("q2", "Question 2: What does the Superscript column in the dorm sheets mean?", 2, "Your answer", false) }}</li>
 <li id="q3"><p class="rv-qt">Are suites and Garver wings set as men's or women's each year, and who decides?</p>
-{{ note("q3", "Question 3: Are suites and Garver wings set as men's or women's each year, and who decides?", 2, "Your answer") }}</li>
+{{ note("q3", "Question 3: Are suites and Garver wings set as men's or women's each year, and who decides?", 2, "Your answer", false) }}</li>
 <li id="q4"><p class="rv-qt">Do children 0 to 4 get their own bed, or share a parent's?</p>
-{{ note("q4", "Question 4: Do children 0 to 4 get their own bed, or share a parent's?", 2, "Your answer") }}</li>
+{{ note("q4", "Question 4: Do children 0 to 4 get their own bed, or share a parent's?", 2, "Your answer", false) }}</li>
 <li id="q5"><p class="rv-qt">Are Helman 202 and 316 held every year, and for whom?</p>
-{{ note("q5", "Question 5: Are Helman 202 and 316 held every year, and for whom?", 2, "Your answer") }}</li>
+{{ note("q5", "Question 5: Are Helman 202 and 316 held every year, and for whom?", 2, "Your answer", false) }}</li>
 <li id="q6"><p class="rv-qt">Should a bed be held for someone before they pay, and for how long?</p>
-{{ note("q6", "Question 6: Should a bed be held for someone before they pay, and for how long?", 2, "Your answer") }}</li>
+{{ note("q6", "Question 6: Should a bed be held for someone before they pay, and for how long?", 2, "Your answer", false) }}</li>
 <li id="q7"><p class="rv-qt">Should first weekend only end at Sunday lunch, or at Monday breakfast as the website's calculator has it?</p>
-{{ note("q7", "Question 7: Should first weekend only end at Sunday lunch, or at Monday breakfast as the website's calculator has it?", 2, "Your answer") }}</li>
+{{ note("q7", "Question 7: Should first weekend only end at Sunday lunch, or at Monday breakfast as the website's calculator has it?", 2, "Your answer", false) }}</li>
 </ol>
 </div>
 
 <div class="rv-s" id="other">
 <h2>Anything else</h2>
 <p>Something we have not covered, or a report you build today that is not listed.</p>
-{{ note("other", "Anything else") }}
+{{ note("other", "Anything else", 3, "Something we missed, or a report you make today that is not listed", false) }}
 </div>
 
+<p class="rv-end">That is everything. Thank you for looking it over.</p>
 </div></section>
 <script src="/assets/review.js?v={{ build.stamp }}" defer></script>
