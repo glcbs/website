@@ -2,7 +2,7 @@
 var C=JSON.parse(document.getElementById('calc-data').textContent),R={B:C.rates.breakfast,L:C.rates.lunch,D:C.rates.dinner,N:C.rates.night},T={B:'Breakfast',L:'Lunch',D:'Dinner'},DAYS=C.days,M=[];
 DAYS.forEach(function(d,i){d.meals.split('').forEach(function(t){M.push({i:M.length,day:i,t:t})})});
 var mi=function(day,t){for(var k=0;k<M.length;k++)if(M[k].day===day&&M[k].t===t)return k;return 0};
-var P=[['First weekend',0,Math.min(mi(2,'B'),M.length-1)],['Through Monday',0,mi(3,'B')],['Through Tuesday',0,mi(4,'B')]],people=[],host=document.getElementById('calc-people');
+var P=[['First weekend',0,mi(1,'L')],['Through Monday',0,mi(3,'B')],['Through Tuesday',0,mi(4,'B')]],people=[],host=document.getElementById('calc-people');
 function money(n){return '$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
 function comp(a,d){var c={B:0,L:0,D:0};for(var i=a;i<=d;i++)c[M[i].t]++;var n=M[d].day-M[a].day;return {c:c,n:n,cost:c.B*R.B+c.L*R.L+c.D*R.D+n*R.N}}
 function opts(sel){return M.map(function(m){return '<option value="'+m.i+'"'+(m.i===sel?' selected':'')+'>'+DAYS[m.day].label+', '+T[m.t]+'</option>'}).join('')}
