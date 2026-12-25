@@ -45,8 +45,8 @@ cta: false
 <div class="rv-s" id="june">
 <span class="rv-k">Start here</span>
 <h2>The five changes you asked for in June</h2>
-<p>All five are in the new form. Each one is shown in its place further down.</p>
-<ul class="rv-q rv-ok"><li>Sponsor name if under 18: asked when no parent or guardian is attending.</li><li>Arrival and departure for part-time: arriving meal and last meal.</li><li>First weekend only: its own choice.</li><li>Meals only: its own choice, with no room questions.</li><li>Automatic totals: per meal and per night, for each person and the household.</li></ul>
+<p>Here is where each one stands. Each is shown in its place further down.</p>
+<ul class="rv-q rv-ok"><li>Sponsor name if under 18: asked when no parent or guardian is attending.</li><li>Arrival and departure for part-time: arriving meal and last meal.</li><li>First weekend only: its own choice.</li><li>Meals only: its own choice, with no room questions.</li><li>Automatic totals: done for the full week. For shorter stays the form counts meals and nights, and the price is sent to the family later.</li></ul>
 {{ note("june", "Your June list") }}
 </div>
 
@@ -76,19 +76,15 @@ cta: false
 <h2>How long they are staying</h2>
 <div class="rv-f">
 <div class="rv-b"><strong>Full week</strong>Tuition by age.</div>
-<div class="rv-b"><strong>Part of the week</strong>Arriving day and first meal, leaving day and last meal. Meals and nights are counted.</div>
+<div class="rv-b"><strong>Part of the week</strong>Arriving day and first meal, leaving day and last meal. Meals and nights are recorded.</div>
 <div class="rv-b"><strong>First weekend only</strong>Saturday dinner to Sunday lunch, one night.</div>
 <div class="rv-b"><strong>Meals only</strong>Tick each meal. No room questions.</div>
 </div>
 <div class="rv-t"><table>
 <thead><tr><th>Full week tuition</th><th class="n">Price</th></tr></thead>
 <tbody>{% for t in site.tuition %}<tr><td>{{ t.ages }}</td><td class="n">{{ t.price }}</td></tr>{% endfor %}</tbody>
-</table>
-<table>
-<thead><tr><th>Part of the week</th><th class="n">Price</th></tr></thead>
-<tbody><tr><td>Breakfast</td><td class="n">${{ rt.breakfast }}</td></tr><tr><td>Lunch or dinner</td><td class="n">${{ rt.lunch }}</td></tr><tr><td>Each night</td><td class="n">${{ rt.night }}</td></tr><tr><td>First weekend only</td><td class="n">${{ rt.dinner + rt.breakfast + rt.lunch + rt.night }}</td></tr></tbody>
 </table></div>
-<p class="rv-p">These are the 2027 prices. A part week never costs more than the full week for that age, and under 5 is always free.</p>
+<p class="rv-p">These are the 2027 full-week prices. For part of the week, the first weekend or meals only, the form shows no price, and the family is sent their price later.</p>
 {{ note("stay", "Form step 2: Length of stay and prices") }}
 </div>
 
@@ -103,8 +99,8 @@ cta: false
 <div class="rv-s" id="review">
 <span class="rv-k">Form · Step 3</span>
 <h2>Review, total and payment</h2>
-<ul class="rv-q"><li>Each person's cost, line by line, and the household total</li><li>Ask about financial assistance</li><li>Anything else the registrar should know</li></ul>
-<p>After sending, the family sees their total and the exact items to choose on the Zeffy payment page, so the amounts match. They can mail a check instead. If they asked about financial assistance, the treasurer contacts them before they pay.</p>
+<ul class="rv-q"><li>Each person's stay, line by line, with full-week tuition and the household total</li><li>Shorter stays marked “price sent later”</li><li>Ask about financial assistance</li><li>Anything else the registrar should know</li></ul>
+<p>After sending, a family staying the full week sees their total and the exact items to choose on the Zeffy payment page, so the amounts match. They can mail a check instead. A family with a shorter stay is told their price will be sent later. If they asked about financial assistance, the treasurer contacts them before they pay.</p>
 {{ note("review", "Form step 3: Review, total and payment") }}
 </div>
 
