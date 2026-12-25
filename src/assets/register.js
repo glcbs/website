@@ -8,6 +8,7 @@ var WK=F.weekend,WA=mi(WK.from_day,DAYS[WK.from_day].meals.charAt(0)),WD=mi(WK.t
 var BANDS=D.tuition.map(function(t){var n=(t.ages.match(/\d+/g)||[]).map(Number),p=/free/i.test(t.price)?0:+String(t.price).replace(/[^0-9.]/g,'');return {lo:n[0],hi:n.length>1?n[1]:999,price:p,label:t.ages}});
 function band(age){for(var i=0;i<BANDS.length;i++)if(age>=BANDS[i].lo&&age<=BANDS[i].hi)return BANDS[i];return BANDS[BANDS.length-1]}
 function ticket(b){return 'Ages '+b.lo+(b.hi>=999?'+':'-'+b.hi)}
+function amt(n){return n===null?'Price sent later':money(n)}
 function money(n){return '$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function pl(n,w){return n+' '+w+(n===1?'':(w==='lunch'?'es':'s'))}
@@ -33,10 +34,12 @@ function price(p){
     var bits=[];if(c.B)bits.push(pl(c.B,'breakfast'));if(c.L)bits.push(pl(c.L,'lunch'));if(c.D)bits.push(pl(c.D,'dinner'));if(n)bits.push(pl(n,'night'));
     out.stayText=(p.stay==='meals'?'Meals only':p.stay==='weekend'?'First weekend':'Part week')+(bits.length?': '+bits.join(', '):'');
     if(full===0){base=0;out.items.push([ticket(b),1,0])}
+    else if(F.later_for_short_stays){out.later=true}
     else if(F.addons.cap_at_full_week&&base>=full){out.capped=base>full;base=full;out.items.push([ticket(b),1,full])}
     else{if(c.B)out.items.push(['Breakfast',c.B,R.B]);if(c.L)out.items.push(['Lunch',c.L,R.L]);if(c.D)out.items.push(['Dinner',c.D,R.D]);if(n)out.items.push(['Overnight',n,R.N])}
   }
   out.counts=c;out.nights=n;
+  if(out.later){out.lines.push([out.stayText,null]);if(overnight(p)&&p.linens==='Yes')out.lines.push(['Linens',null]);if(overnight(p)&&p.fridge==='Yes')out.lines.push(['Medical fridge',null]);out.total=0;return out}
   out.lines.push([out.stayText+(out.capped?' (capped at the full week price)':''),base]);
   if(overnight(p)&&p.linens==='Yes'){out.lines.push(['Linens',F.addons.linens]);out.items.push(['Linen Pack',1,F.addons.linens])}
   if(overnight(p)&&p.fridge==='Yes'){out.lines.push(['Medical fridge',F.addons.fridge]);out.items.push(['Medical fridge',1,F.addons.fridge])}
@@ -95,7 +98,7 @@ function refresh(){
     rm.innerHTML=others.length?'<p class="rg-hint">Room with someone in your household?</p><div class="rg-ck">'+others.map(function(o){return '<label><input type="checkbox" data-room="'+o.id+'"'+(p.roomWith[o.id]?' checked':'')+'> '+esc(name(o,people.indexOf(o)))+'</label>'}).join('')+'</div>':'';
     var pr=price(p);total+=pr.total;if(overnight(p))over++;
     el.querySelector('.rg-cost span').textContent=age===null?'Choose their age to see the cost':pr.lines.map(function(l){return l[0]}).join(' + ');
-    el.querySelector('.rg-cost b').textContent=money(pr.total)});
+    el.querySelector('.rg-cost b').textContent=pr.later?'Price sent later':money(pr.total)});
   document.getElementById('rg-adjoin').hidden=over<2;
   document.getElementById('rg-run').textContent=money(total);return total}
 
@@ -121,36 +124,36 @@ form.querySelectorAll('[data-go]').forEach(function(b){b.addEventListener('click
 
 function collect(){var items={},rows=[],total=0,hhv={};['contact_first','contact_last','email','phone','street','city','state','zip','country','country_other','ecclesia','emergency_name','emergency_phone'].forEach(function(k){hhv[k]=E(k).value.trim()});
   ['first_time','adjoining','financial_assistance'].forEach(function(k){var x=form.querySelector('[name='+k+']:checked');hhv[k]=x?x.value:''});hhv.other_needs=E('other_needs').value.trim();
-  people.forEach(function(p,i){var pr=price(p),r=range(p);total+=pr.total;pr.items.forEach(function(it){var key=it[0]+'|'+it[2];items[key]=items[key]||[it[0],0,it[2]];items[key][1]+=it[1]});
+  var later=[];people.forEach(function(p,i){var pr=price(p),r=range(p);total+=pr.total;if(pr.later)later.push(name(p,i));pr.items.forEach(function(it){var key=it[0]+'|'+it[2];items[key]=items[key]||[it[0],0,it[2]];items[key][1]+=it[1]});
     var on=function(o){return Object.keys(o).filter(function(k){return o[k]})};
     rows.push({'Household email':hhv.email,'Contact':hhv.contact_first+' '+hhv.contact_last,'Phone':hhv.phone,'First name':p.first,'Last name':p.last,'Age':F.ages[+p.age].label,'Gender':p.gender,'Ecclesia':hhv.ecclesia,'Baptized':p.baptized,'T-shirt':p.shirt,
       'Stay':pr.stayText,'Arrives':p.stay==='meals'?'':mealLabel(r[0]),'Leaves after':p.stay==='meals'?'':mealLabel(r[1]),'Nights':p.stay==='meals'?0:pr.nights,'Breakfasts':pr.counts.B,'Lunches':pr.counts.L,'Dinners':pr.counts.D,
       'Linens':overnight(p)?p.linens:'No','Fridge':overnight(p)?p.fridge:'No','Room with':overnight(p)?on(p.roomWith).map(function(id){var o=people.filter(function(x){return x.id==id})[0];return o?name(o,people.indexOf(o)):''}).concat(p.roomOther?[p.roomOther]:[]).join('; '):'',
       'Accessible room':overnight(p)&&p.access==='Yes'?(p.accessNote||'Yes'):'','Adjoining rooms':hhv.adjoining,'Parent attending':ageMin(p)<18?p.guardian:'','Sponsor':ageMin(p)<18&&p.guardian==='No'?p.sponsor:'','Sponsor email':ageMin(p)<18&&p.guardian==='No'?p.sponsorEmail:'',
       'Dietary':on(p.diet).concat(p.dietOther?[p.dietOther]:[]).join('; '),'Volunteer':on(p.vol).concat(p.volOther?[p.volOther]:[]).join('; '),'Activities':on(p.acts).join('; '),
-      'Cost':pr.total,'Household total':0,'Financial assistance':hhv.financial_assistance,'First time':hhv.first_time,'Emergency contact':hhv.emergency_name+' '+hhv.emergency_phone,'Country':hhv.country==='Other'?hhv.country_other:hhv.country})});
+      'Cost':pr.later?null:pr.total,'Household total':0,'Financial assistance':hhv.financial_assistance,'First time':hhv.first_time,'Emergency contact':hhv.emergency_name+' '+hhv.emergency_phone,'Country':hhv.country==='Other'?hhv.country_other:hhv.country})});
   rows.forEach(function(r){r['Household total']=total});
-  return {hh:hhv,rows:rows,total:total,items:Object.keys(items).map(function(k){return items[k]})}}
+  return {hh:hhv,rows:rows,total:total,later:later,items:Object.keys(items).map(function(k){return items[k]})}}
 function csv(rows){if(!rows.length)return '';var cols=Object.keys(rows[0]),q=function(v){v=String(v==null?'':v);return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};return [cols.map(q).join(',')].concat(rows.map(function(r){return cols.map(function(c){return q(r[c])}).join(',')})).join('\n')}
 function itemsHtml(items){return '<table><tr><th>On the payment page, add</th><th>Quantity</th><th>Amount</th></tr>'+items.map(function(it){return '<tr><td>'+esc(it[0])+'</td><td>'+it[1]+'</td><td>'+money(it[1]*it[2])+'</td></tr>'}).join('')+'</table>'}
 
 function review(){var c=collect(),h='';
-  people.forEach(function(p,i){var pr=price(p);h+='<div class="rg-rv"><b>'+esc(name(p,i))+'</b><ul>'+pr.lines.map(function(l){return '<li><span>'+esc(l[0])+'</span><span>'+money(l[1])+'</span></li>'}).join('')+'</ul></div>'});
-  h+='<div class="rg-run"><span>Total due for your household</span><b>'+money(c.total)+'</b></div>';
+  people.forEach(function(p,i){var pr=price(p);h+='<div class="rg-rv"><b>'+esc(name(p,i))+'</b><ul>'+pr.lines.map(function(l){return '<li><span>'+esc(l[0])+'</span><span>'+amt(l[1])+'</span></li>'}).join('')+'</ul></div>'});
+  h+='<div class="rg-run"><span>'+(c.later.length?'Total due now':'Total due for your household')+'</span><b>'+money(c.total)+'</b></div>'+(c.later.length?'<p class="rg-hint">The price for '+esc(c.later.join(', '))+' will be sent to you later.</p>':'');
   document.getElementById('rg-review').innerHTML=h}
 
 form.addEventListener('submit',function(e){e.preventDefault();if(!check(3))return;var c=collect(),btn=document.getElementById('rg-send');
   E('people_count').value=people.length;E('total').value=c.total.toFixed(2);E('payment_items').value=c.items.map(function(it){return it[1]+' x '+it[0]+' ('+money(it[2])+')'}).join('; ');
-  E('summary').value=c.rows.map(function(r){return r['First name']+' '+r['Last name']+' ('+r['Age']+'): '+r['Stay']+', '+money(r['Cost'])}).join('\n')+'\nTotal: '+money(c.total);
+  E('summary').value=c.rows.map(function(r){return r['First name']+' '+r['Last name']+' ('+r['Age']+'): '+r['Stay']+', '+amt(r['Cost'])}).join('\n')+'\nTotal: '+money(c.total);
   E('attendees_csv').value=csv(c.rows);E('attendees_json').value=JSON.stringify(c.rows);
   var live=/(^|\.)glcbs\.org$|netlify\.app$/.test(location.hostname);btn.disabled=true;
   (live?fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(form)).toString()}).then(function(r){if(!r.ok)throw 0}):Promise.resolve()).then(function(){done(c,live)},function(){btn.disabled=false;msg(form.querySelector('[data-step="3"]'),'Sorry, the registration did not send. Please try again, or email '+F.registrar_email+'.')})});
 
 function done(c,live){form.hidden=true;document.querySelector('.rg-steps').hidden=true;var d=document.getElementById('rg-done');
   var pay=F.payment_url?'<div class="br"><a class="b bd" target="_blank" rel="noopener" href="'+esc(F.payment_url)+'">'+esc(F.payment_label)+'</a></div>':'<p class="note">The 2027 payment page is not set up yet. In the live form this button opens it.</p>';
-  d.innerHTML='<div class="hd"><h2>Thank you, your registration is in</h2><p>We sent the details to the registrar'+(F.test&&!live?' (not in this test copy)':'')+'. Your total is <b>'+money(c.total)+'</b>.</p></div>'+
-  (c.total>0?'<h3>Pay online</h3><p>Open the payment page and add these items. They add up to your total.</p>'+itemsHtml(c.items)+pay+'<p class="rg-hint">Prefer to send a check? Mail it to '+esc(D.check.join(', '))+'.'+(c.hh.financial_assistance==='Yes'?' You asked about financial assistance, so the treasurer will contact you before you pay.':'')+'</p>':'<p>There is nothing to pay for your household.</p>')+
+  d.innerHTML='<div class="hd"><h2>Thank you, your registration is in</h2><p>We sent the details to the registrar'+(F.test&&!live?' (not in this test copy)':'')+'. '+(c.later.length?'Your total due now is <b>'+money(c.total)+'</b>. We will send the price for '+esc(c.later.join(', '))+' later.':'Your total is <b>'+money(c.total)+'</b>.')+'</p></div>'+
+  (c.total>0?'<h3>Pay online</h3><p>Open the payment page and add these items. They add up to your total.</p>'+itemsHtml(c.items)+pay+'<p class="rg-hint">Prefer to send a check? Mail it to '+esc(D.check.join(', '))+'.'+(c.hh.financial_assistance==='Yes'?' You asked about financial assistance, so the treasurer will contact you before you pay.':'')+'</p>':(c.later.length?'<p>There is nothing to pay yet. We will send your price later.</p>':'<p>There is nothing to pay for your household.</p>'))+
   (F.test?'<details class="rg-more" open><summary>Test only: what the registrar receives (one row per person)</summary><div class="tw">'+table(c.rows)+'</div></details>':'');
   d.hidden=false;d.scrollIntoView({block:'start'})}
-function table(rows){var cols=Object.keys(rows[0]);return '<table class="rg-x-t"><tr>'+cols.map(function(c){return '<th>'+esc(c)+'</th>'}).join('')+'</tr>'+rows.map(function(r){return '<tr>'+cols.map(function(c){return '<td>'+esc(c==='Cost'||c==='Household total'?money(r[c]):r[c])+'</td>'}).join('')+'</tr>'}).join('')+'</table>'}
+function table(rows){var cols=Object.keys(rows[0]);return '<table class="rg-x-t"><tr>'+cols.map(function(c){return '<th>'+esc(c)+'</th>'}).join('')+'</tr>'+rows.map(function(r){return '<tr>'+cols.map(function(c){return '<td>'+esc(c==='Cost'||c==='Household total'?amt(r[c]):r[c])+'</td>'}).join('')+'</tr>'}).join('')+'</table>'}
 })();

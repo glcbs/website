@@ -4,6 +4,8 @@ test: true
 form_name: registration-2027-test
 payment_url: ''
 payment_label: Pay on Zeffy
+# Part week, first weekend and meals only show no price; the treasurer sends it later (Nicolas, Dec 25 2026).
+later_for_short_stays: true
 addons:
   linens: 25
   fridge: 40
