@@ -12,6 +12,19 @@ module.exports = function (cfg) {
   cfg.addFilter("json", (v) => JSON.stringify(v).replace(/</g, "\\u003c"));
   cfg.addFilter("strip", strip);
   cfg.addFilter("plain", (s) => strip(md.renderInline(String(s || ""))));
+  // Lowest and highest tuition from site.yml ("Free" counts as 0), for the Event offer.
+  const prices = (t) => (t || []).map((x) => (/free/i.test(x.price) ? 0 : Number(String(x.price).replace(/[^0-9.]/g, "")))).filter((n) => !isNaN(n));
+  cfg.addFilter("tuitionLow", (t) => Math.min(...prices(t)));
+  cfg.addFilter("tuitionHigh", (t) => Math.max(...prices(t)));
+  // "January 1, 2027" -> "2027-01-01" for the Event offer's validFrom; empty when it can't be read.
+  const MONTHS = ["january","february","march","april","may","june","july","august","september","october","november","december"];
+  cfg.addFilter("isoDate", (s) => {
+    const m = String(s || "").trim().match(/^([A-Za-z]+)\s+(\d{1,2}),?\s+(\d{4})$/);
+    if (!m) return "";
+    const mo = MONTHS.indexOf(m[1].toLowerCase()) + 1, d = Number(m[2]);
+    if (!mo || d < 1 || d > 31) return "";
+    return `${m[3]}-${String(mo).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
+  });
   cfg.addFilter("slug", (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60));
   return { dir: { input: "src", output: "_site", includes: "_includes", data: "_data" }, htmlTemplateEngine: "njk", markdownTemplateEngine: "njk" };
 };

@@ -16,11 +16,12 @@ content:
       - {name: welcome, label: Welcome, type: text, readonly: true}
       - {name: signing_in, label: 1. Signing in, type: text, readonly: true}
       - {name: finding, label: 2. Finding a page, type: text, readonly: true}
-      - {name: editing, label: 3. Making a change, type: text, readonly: true}
-      - {name: saving, label: 4. Saving and going live, type: text, readonly: true}
-      - {name: photos, label: 5. Photos, type: text, readonly: true}
-      - {name: careful, label: 6. Things to be careful with, type: text, readonly: true}
-      - {name: questions, label: 7. Questions, type: text, readonly: true}
+      - {name: edit_mode, label: 3. Edit buttons on the website, type: text, readonly: true}
+      - {name: editing, label: 4. Making a change, type: text, readonly: true}
+      - {name: saving, label: 5. Saving and going live, type: text, readonly: true}
+      - {name: photos, label: 6. Photos, type: text, readonly: true}
+      - {name: careful, label: 7. Things to be careful with, type: text, readonly: true}
+      - {name: questions, label: 8. Questions, type: text, readonly: true}
   - name: site
     label: Site settings
     type: file
@@ -43,7 +44,7 @@ content:
         type: object
         fields:
           - {name: open, label: Registration is open (shows the form and payment links), type: boolean, description: 'Turn on when registration opens. The home page, Registration page and buttons switch over by themselves.'}
-          - {name: opens, label: 'Opening date shown before it opens (for example January 1, 2027)', type: string}
+          - {name: opens, label: 'Opening date shown before it opens (for example January 1, 2027)', type: string, description: 'Write it as month, day and year, like January 1, 2027. Google also reads this date as when registration opens.'}
           - {name: form_url, label: Registration form link, type: string, description: 'Full web address starting with https://.'}
           - {name: payment_url, label: Tuition payment link, type: string, description: 'Full web address starting with https://.'}
       - name: event
@@ -118,6 +119,29 @@ content:
       - {name: support_text, label: Donations text, type: text}
       - {name: check_address, label: Mailing address for checks, type: string, list: true, description: 'One line of the address per box.'}
       - {name: tax_status, label: Tax status paragraphs, type: text, list: true, description: 'Update the year and the Fair Market Value each year.'}
+  - name: donate_page
+    label: Donate page
+    type: file
+    path: src/_data/donate.yml
+    fields:
+      - {name: intro, label: Introduction, type: text, description: 'Use **two stars** around words for bold, and [text](https://address) for a link. The donation link itself is in Site settings.'}
+      - {name: button_label, label: Donate button label, type: string}
+      - {name: status_line, label: Line under the Donate buttons, type: string}
+      - {name: give_heading, label: What your gift does heading, type: string}
+      - name: give_cards
+        label: What your gift does cards
+        type: object
+        list: true
+        fields:
+          - {name: title, label: Title, type: string}
+          - {name: text, label: Text, type: text}
+      - {name: when_heading, label: Give any time heading, type: string}
+      - {name: when_text, label: Give any time text, type: text}
+      - {name: check_text, label: Check note (the mailing address is on the Registration page), type: text}
+      - {name: tax_heading, label: Nonprofit status heading, type: string}
+      - {name: tax_text, label: Nonprofit status text, type: text}
+      - {name: other_heading, label: Other ways to help heading, type: string}
+      - {name: other_text, label: Other ways to help text, type: text}
   - name: contact_page
     label: Contact page (other ways to reach us)
     type: file
@@ -506,7 +530,6 @@ content:
           - {name: title, label: Title, type: string}
           - {name: speaker, label: Speaker, type: string}
       - {name: live_url, label: YouTube link, type: string, description: 'Full web address starting with https://.'}
-      - {name: volunteers, label: Volunteers text, type: text}
       - name: info_cards
         label: Extra information cards
         type: object

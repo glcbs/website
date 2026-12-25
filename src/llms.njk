@@ -1,0 +1,29 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# {{ site.name }} ({{ site.short_name }})
+
+> {{ home.description }}
+
+{{ site.description }}
+
+## Key facts
+
+- Next school: GLCBS {{ site.event.year }}, {{ site.event.dates }} ({{ site.event.dates_note }})
+- Place: {{ location.venue }}, {{ location.address }}
+- Registration: {% if site.registration.open %}open now at {{ site.url }}/registration/{% else %}opens {{ site.registration.opens }}{% endif %}
+- Tuition: {% for t in site.tuition %}{{ t.ages }} {{ t.price }}{% if not loop.last %}; {% endif %}{% endfor %}
+- Teachers for {{ site.event.year }}: {% for t in site.teachers %}{{ t.name }} ({{ t.from }}){% if not loop.last %}, {% endif %}{% endfor %}
+- Theme verse for {{ site.event.year }}: {{ site.theme.reference }}
+- Contact: {% for c in contacts %}{{ c.role }} {{ c.email }}{% if not loop.last %}; {% endif %}{% endfor %}
+
+## Pages
+{% for p in collections.all | sort(false, false, "url") %}{% if p.url and not p.data.noindex and p.url.endsWith("/") %}
+- [{{ p.data.seo_title or p.data.title }}]({{ site.url }}{{ p.url }}){% if p.data.description %}: {{ p.data.description }}{% endif %}{% endif %}{% endfor %}
+
+## Questions and answers
+{% for g in faq %}{% for f in g.items %}
+### {{ f.q }}
+{{ f.a | plain }}
+{% endfor %}{% endfor %}

@@ -12,6 +12,16 @@ The same notes are inside the editor: open **Start here: how to edit** at the to
 
 If you do not have a @glcbs.org account, Nicolas can invite your own email instead, and you sign in with **Continue with email** and the code it sends.
 
+## Edit buttons on the website
+
+You can start from the live page instead of the editor.
+
+1. Open any page of glcbs.org and add `?edit` to the end of the address, for example `www.glcbs.org/?edit` or `www.glcbs.org/location/?edit`.
+2. Each part of the page you can change shows an orange **Edit** button. It opens the right entry in Pages CMS in a new tab, and its small print names the boxes to change.
+3. Edit mode stays on in that browser as you move around the site. Press **Turn off edit mode** at the bottom of the page, or add `?edit=off` to an address, to turn it off.
+
+Visitors never see the buttons. Text with no Edit button is part of the page design; ask Nicolas to change it.
+
 ## Making a change
 
 1. Pick a section on the left, for example **Site settings** or **Home page**.
@@ -33,6 +43,7 @@ Every save is kept, so a mistake can always be put back. If something looks wron
 | Donation and newsletter links | Site settings | Donation link, Newsletter signup link |
 | Home page wording | Home page | |
 | Registration notes, check address, tax note | Registration page | |
+| Donate page wording | Donate page | |
 | Committee emails | Committee contacts | |
 | Rides and photo emails | Contact page | |
 | Questions and answers | Questions and answers (FAQ page) | |
