@@ -4,14 +4,14 @@ url: https://www.glcbs.org
 description: A week of Bible study and fellowship for the whole family, every summer since 1968. Hosted at Manchester University, North Manchester, Indiana.
 banner:
   show: false
-  text: Registration for GLCBS 2027 opens soon.
+  text: Registration for GLCBS 2027 is open.
   button_label: Get an email when it does
   button_url: https://www.zeffy.com/en-US/newsletter-form/subscribe-to-get-notified-about-new-events-77826
 registration:
-  open: false
+  open: true
   opens: January 1, 2027
-  form_url: ''
-  payment_url: https://www.zeffy.com/en-US/ticketing/glcbs--2026
+  form_url: https://docs.google.com/forms/d/e/1FAIpQLSeN8G4UC7Q7DXPMSFk1FC1Z3pxVoNBlwZ-T_beETFYydmj8Wg/viewform
+  payment_url: https://www.zeffy.com/en-US/ticketing/glcbs--2027
 event:
   year: 2027
   dates: July 3 to 10, 2027
@@ -29,7 +29,7 @@ theme:
   - And I will appoint You as a covenant to the people,
   - As a light to the nations.
 newsletter_url: https://www.zeffy.com/en-US/newsletter-form/subscribe-to-get-notified-about-new-events-77826
-donate_url: https://www.zeffy.com/en-US/donation-form/glcbs--2026
+donate_url: https://www.zeffy.com/en-US/donation-form/glcbs-2027-donation
 facebook_url: https://www.facebook.com/profile.php?id=100064912985543
 instagram_url: https://www.instagram.com/greatlakescbs
 youtube_url: https://www.youtube.com/@glcbs/featured
