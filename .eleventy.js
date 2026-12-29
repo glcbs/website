@@ -25,6 +25,11 @@ module.exports = function (cfg) {
     if (!mo || d < 1 || d > 31) return "";
     return `${m[3]}-${String(mo).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
   });
+  // Recordings list: links the class name to that year's recordings and leaves a trailing "(Slides)" link as it is.
+  cfg.addFilter("linkTalk", (s, url) => {
+    const m = String(s || "").match(/^([^<]+?)(\s*\(<a[\s\S]*)?$/);
+    return m && url ? `<a target="_blank" rel="noopener" href="${String(url).replace(/&(?!amp;)/g, "&amp;")}">${m[1]}</a>${m[2] || ""}` : s;
+  });
   cfg.addFilter("slug", (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60));
   return { dir: { input: "src", output: "_site", includes: "_includes", data: "_data" }, htmlTemplateEngine: "njk", markdownTemplateEngine: "njk" };
 };

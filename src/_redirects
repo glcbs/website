@@ -3,3 +3,6 @@ https://glcbs.netlify.app/* https://www.glcbs.org/:splat 301!
 /home-old-version / 301
 /archive/what-to-bring /what-to-bring/ 301
 /index.aspx / 301
+/extras.aspx /archive/ 301
+/Extras.aspx /archive/ 301
+/PDFfiles/2023/* /archive/ 301
