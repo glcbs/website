@@ -5,3 +5,4 @@
 .ro{margin:26px 0 0;padding:24px 26px 26px;background:var(--tint);border-radius:12px;max-width:520px}
 .ro h3{font-size:26px;color:var(--on-tint)}.ro p{margin:8px 0 0;color:var(--on-tint)}.ro .br{margin-top:18px}.ro .bo{border-color:var(--on-tint);color:var(--on-tint)}
 @media(max-width:600px){.ro-k{margin-bottom:14px}.hero.home .ro-b{flex:1 1 100%}.ro{padding:22px 20px 22px}.ro .b{flex:1 1 auto;text-align:center}}
+.hero.home .br:has(.ro-b){align-items:center}
