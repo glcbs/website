@@ -263,3 +263,15 @@ footer .soc{list-style:none;margin:20px 0 0;padding:0;display:flex;gap:12px}foot
 .ro h3{font-size:26px;color:var(--on-tint)}.ro p{margin:8px 0 0;color:var(--on-tint)}.ro .br{margin-top:18px}.ro .bo{border-color:var(--on-tint);color:var(--on-tint)}
 @media(max-width:600px){.ro-k{margin-bottom:14px}.hero.home .ro-b{flex:1 1 100%}.ro{padding:22px 20px 22px}.ro .b{flex:1 1 auto;text-align:center}}
 .hero.home .br:has(.ro-b){align-items:center}
+
+/* tighter spacing across the site (Dec 30, 2026): about a quarter less white space */
+section{padding:clamp(40px,5vw,60px) 0}
+.hd{margin-bottom:22px}.br{margin-top:18px}
+.hero{min-height:260px;padding:42px 0 54px}.hero.home{min-height:470px;padding:42px 0 54px}.hero .l{margin-top:12px}.hero .br{margin-top:22px}
+.pt{padding:36px 0 2px}.pt+section{padding-top:24px}.pt+section.fq-bar{padding-top:18px}.pt+section:not(.wh):not(.fq-bar){margin-top:24px;padding-top:40px}
+.pt:has(.pt-has){padding-bottom:30px}
+section.day{padding:40px 0}.fq-bar{padding:24px 0}.fq-g{margin-bottom:32px}.phr{margin-top:22px}.tr>li{padding:18px 0}
+.up{gap:28px 56px}.up-v{margin-top:20px;padding:24px 26px}.up-s{margin-top:16px}.ro{margin-top:18px;padding:20px 24px 22px}.ro .br{margin-top:14px}
+.theme{padding:56px 0}.cta{padding:44px 0}
+footer{padding:42px 0 22px}.fb{margin-top:28px;padding-top:16px}
+@media(max-width:600px){section,.cta{padding:34px 0}.hd{margin-bottom:18px}.hero{min-height:210px;padding:32px 0 44px}.hero.home{min-height:0;padding:38px 0 50px}.hero.home .br{margin-top:18px}.pt{padding-top:26px}.pt+section:not(.wh):not(.fq-bar){margin-top:20px;padding-top:32px}section.day{padding:30px 0}.up{gap:24px}.ro{padding:18px 18px 20px}footer{padding:34px 0 18px}footer .r{gap:22px 20px}.fb{margin-top:20px}}
