@@ -6,3 +6,4 @@ https://glcbs.netlify.app/* https://www.glcbs.org/:splat 301!
 /extras.aspx /archive/ 301
 /Extras.aspx /archive/ 301
 /PDFfiles/2023/* /archive/ 301
+/homepage-copy/* / 301

@@ -5,16 +5,17 @@ permalink: /
 title: Great Lakes Christadelphian Bible School
 eleventyComputed:
   description: "{{ home.description }}"
-cta: false
+cta: true
 ---
-<header class="hero home" data-cms="home:tagline,week_heading site:name"><div class="w"><h1>{{ site.name }}</h1><p class="l">{{ home.tagline }}</p><div class="br"><a class="b bs" href="#upcoming">GLCBS {{ site.event.year }}</a><a class="b bg" href="#week">{{ home.week_heading }}</a></div></div></header>
+<header class="hero home" data-cms="home:tagline,week_heading site:name,registration,event"><div class="w">{% if site.registration.open %}<p class="ro-k">Registration is open</p>{% endif %}<h1>{{ site.name }}</h1><p class="l">{{ home.tagline }}</p>{% if site.registration.open %}<p class="ro-d">{{ site.event.dates }} at {{ site.event.place }}</p>{% endif %}<div class="br">{% if site.registration.open %}<a class="b bs ro-b" href="/registration/">Register for GLCBS {{ site.event.year }}</a>{% else %}<a class="b bs" href="#upcoming">GLCBS {{ site.event.year }}</a>{% endif %}<a class="b bg" href="#week">{{ home.week_heading }}</a></div></div></header>
 
 <section class="wh" id="upcoming"><div class="w"><div class="up"><div data-cms="site:event,registration,newsletter_url home:year_label">
 {% if home.year_label %}<p class="up-k">{{ home.year_label }}</p>{% endif %}
 <h2>GLCBS {{ site.event.year }}</h2>
 <p class="up-d s">{{ site.event.dates }}</p>
-<p class="up-p">{{ site.event.dates_note }} at {{ site.event.place }}, {{ site.event.place_note }}. {% if site.registration.open %}Registration is open.{% else %}Registration opens {{ site.registration.opens }}.{% endif %}</p>
-<div class="br">{% if site.registration.open %}<a class="b bd" href="/registration/">Register now</a>{% else %}<a class="b bd" target="_blank" rel="noopener" href="{{ site.newsletter_url }}">Get registration updates</a>{% endif %}<a class="b bo" href="/schedule/">See the schedule</a></div>
+<p class="up-p">{{ site.event.dates_note }} at {{ site.event.place }}, {{ site.event.place_note }}. {% if not site.registration.open %}Registration opens {{ site.registration.opens }}.{% endif %}</p>
+{% if site.registration.open %}<div class="ro"><h3>Registration is open</h3><p>Each person who is coming fills in their own form, children and babies included.</p><div class="br"><a class="b bd" href="/registration/">Register now</a><a class="b bo" href="/schedule/">See the schedule</a></div></div>
+{% else %}<div class="br"><a class="b bd" target="_blank" rel="noopener" href="{{ site.newsletter_url }}">Get registration updates</a><a class="b bo" href="/schedule/">See the schedule</a></div>{% endif %}
 <p class="up-s">Plan ahead: <a href="/registration/">registration</a>, <a href="/location/">location</a>, <a href="/what-to-bring/">what to bring</a> and <a href="/faq/">questions</a>.</p>
 </div><div data-cms="site:teachers,theme">
 <h3>Teachers</h3>
